@@ -1,0 +1,43 @@
+{
+  "name": "nye2026",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "NYE 2026 Trivia: an accountless, phone-first party game for the last night of the year.",
+  "scripts": {
+    "questions": "node scripts/bundle-questions.mjs",
+    "validate": "node scripts/validate-questions.mjs",
+    "build": "node scripts/bundle-questions.mjs && vite build",
+    "typecheck": "node scripts/bundle-questions.mjs && tsc --noEmit && tsc --noEmit -p worker/tsconfig.json",
+    "dev": "wrangler dev --port 8787",
+    "dev:web": "vite --host 0.0.0.0 --port 5173",
+    "deploy": "wrangler deploy",
+    "deploy:check": "wrangler deploy --dry-run",
+    "playthrough": "node scripts/playthrough.mjs"
+  },
+  "dependencies": {
+    "@misty-step/manaburn": "github:misty-step/manaburn#master",
+    "cuelume": "^0.2.2",
+    "effect": "3.22.1",
+    "lucide-react": "^1.98.0",
+    "parlor": "github:misty-step/parlor#master",
+    "qrcode.react": "4.2.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261229.1",
+    "@types/node": "26.0.0",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "@vitejs/plugin-react": "^6.0.0",
+    "playwright": "1.62.1",
+    "typescript": "7.0.2",
+    "vite": "^8.0.0",
+    "wrangler": "^4.151.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "packageManager": "pnpm@10.34.5"
+}

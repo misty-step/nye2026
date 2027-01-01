@@ -1,0 +1,13 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2024"],
+    "types": ["@cloudflare/workers-types"],
+    "paths": {
+      "@parlor/core": ["../node_modules/parlor/packages/core/src/index.ts"],
+      "@parlor/auth": ["../node_modules/parlor/packages/auth/src/index.ts"],
+      "@parlor/auth/server": ["./parlor-auth-server.d.ts"]
+    }
+  },
+  "include": ["./**/*.ts", "../shared/**/*.ts"]
+}

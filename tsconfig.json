@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noUnusedLocals": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "verbatimModuleSyntax": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "types": ["node", "vite/client"],
+    "paths": {
+      "@parlor/core": ["./node_modules/parlor/packages/core/src/index.ts"],
+      "@parlor/auth": ["./node_modules/parlor/packages/auth/src/index.ts"],
+      "@parlor/auth/server": ["./node_modules/parlor/packages/auth/src/server.ts"],
+      "@parlor/web": ["./node_modules/parlor/packages/web/src/index.ts"],
+      "@parlor/react": ["./node_modules/parlor/packages/react/src/index.ts"]
+    }
+  },
+  "include": ["src", "shared", "vite.config.ts"],
+  "references": []
+}
