@@ -1,0 +1,8 @@
+node_modules
+.parlor
+.wrangler
+dist
+public/kit-init.js
+worker/bank.json
+.dev.vars*
+.env*

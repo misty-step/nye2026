@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" class="mb" data-register="midnight-rush">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Midnight Rush — New Year’s Eve Trivia 2026</title>
+    <meta
+      name="description"
+      content="Race the clock with your friends in a live New Year’s Eve trivia party. One room code, up to 12 guests, all of 2026."
+    />
+    <link rel="icon" href="/rush.webp" />
+    <script>
+      try {
+        // Manaburn represents an explicit System preference by removing its key.
+        if (!localStorage.getItem("rush.visited")) {
+          if (!localStorage.getItem("manaburn.theme")) localStorage.setItem("manaburn.theme", "dark");
+          localStorage.setItem("rush.visited", "yes");
+        }
+      } catch {}
+    </script>
+    <script src="/kit-init.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

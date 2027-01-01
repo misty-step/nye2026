@@ -1,0 +1,464 @@
+{
+  "categoryId": "starter-2026",
+  "categoryName": "Year in Review",
+  "accentIcon": "✦",
+  "tagline": "From the red carpet to the far side of the Moon.",
+  "questions": [
+    {
+      "id": "nye-starter-halftime",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Music"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Who headlined the Super Bowl LX halftime show?",
+      "choices": [
+        "Bruno Mars",
+        "Bad Bunny",
+        "Lady Gaga",
+        "Drake"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Bad Bunny turned the Bay Area into a little slice of Puerto Rico.",
+      "sourceNote": "https://www.nfl.com/news/super-bowl-lx-event-info-overview"
+    },
+    {
+      "id": "nye-starter-stadium",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Sports"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Which stadium hosted Super Bowl LX?",
+      "choices": [
+        "Allegiant Stadium",
+        "SoFi Stadium",
+        "MetLife Stadium",
+        "Levi’s Stadium"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Santa Clara got the big game again, ten years after Super Bowl 50.",
+      "sourceNote": "https://www.nfl.com/news/super-bowl-lx-event-info-overview"
+    },
+    {
+      "id": "nye-starter-nations",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Sports"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "How many national teams kicked off the expanded 2026 men’s World Cup?",
+      "choices": [
+        "48",
+        "32",
+        "64",
+        "40"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Sixteen extra teams joined the party. That made for 104 matches!",
+      "sourceNote": "https://gpcustomersupportfwc2026.tickets.fifa.com/hc/en-gb/articles/28783291386653-1-When-and-where-is-the-FIFA-World-Cup-2026-being-held"
+    },
+    {
+      "id": "nye-starter-hosts",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Sports"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "Canada and the US shared the 2026 World Cup with which country?",
+      "choices": [
+        "Brazil",
+        "Costa Rica",
+        "Mexico",
+        "Argentina"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Three countries, one trophy. The men’s World Cup had never had three hosts before.",
+      "sourceNote": "https://gpcustomersupportfwc2026.tickets.fifa.com/hc/en-gb/articles/28783291386653-1-When-and-where-is-the-FIFA-World-Cup-2026-being-held"
+    },
+    {
+      "id": "nye-starter-canada",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Sports"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-06",
+      "prompt": "Which pair of Canadian cities hosted 2026 World Cup games?",
+      "choices": [
+        "Toronto & Ottawa",
+        "Toronto & Vancouver",
+        "Calgary & Toronto",
+        "Vancouver & Montreal"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "A coast-to-almost-coast double act for Canada, with three time zones between the venues.",
+      "sourceNote": "https://gpcustomersupportfwc2026.tickets.fifa.com/hc/en-gb/articles/28783291386653-1-When-and-where-is-the-FIFA-World-Cup-2026-being-held"
+    },
+    {
+      "id": "nye-starter-games",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Sports"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-07",
+      "prompt": "How many matches made up the whole 2026 men’s World Cup?",
+      "choices": [
+        "96",
+        "108",
+        "80",
+        "104"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "From June 11 to July 19, fans could catch more than a hundred games.",
+      "sourceNote": "https://gpcustomersupportfwc2026.tickets.fifa.com/hc/en-gb/articles/28783291386653-1-When-and-where-is-the-FIFA-World-Cup-2026-being-held"
+    },
+    {
+      "id": "nye-starter-country",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Sports"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Which country hosted the 2026 Winter Olympics?",
+      "choices": [
+        "Italy",
+        "Switzerland",
+        "France",
+        "Canada"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Milan and Cortina shared the spotlight, from the city to the slopes.",
+      "sourceNote": "https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-Olympic-Winter-Games.pdf"
+    },
+    {
+      "id": "nye-starter-stoats",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Sports"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-02",
+      "prompt": "What animals were Milo and Tina, the 2026 Winter Games mascots?",
+      "choices": [
+        "Arctic foxes",
+        "Mountain hares",
+        "Stoats",
+        "Otters"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "These stoat siblings got their names from Milano and Cortina.",
+      "sourceNote": "https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-Olympic-Winter-Games.pdf"
+    },
+    {
+      "id": "nye-starter-skimo",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Sports"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "What sport made its Winter Olympic debut in 2026?",
+      "choices": [
+        "Ice climbing",
+        "Ski mountaineering",
+        "Snow volleyball",
+        "Speed skiing"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "In skimo, athletes have to race UP the mountain, too.",
+      "sourceNote": "https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-Olympic-Winter-Games.pdf"
+    },
+    {
+      "id": "nye-starter-picture",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Film"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Which film took Best Picture at the 2026 Oscars?",
+      "choices": [
+        "Sinners",
+        "Hamnet",
+        "Marty Supreme",
+        "One Battle after Another"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "One Battle after Another also scored a directing Oscar for Paul Thomas Anderson.",
+      "sourceNote": "https://www.oscars.org/oscars/ceremonies/2026"
+    },
+    {
+      "id": "nye-starter-mc",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Film"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Who was back behind the mic as host of the 98th Oscars?",
+      "choices": [
+        "Conan O’Brien",
+        "Jimmy Kimmel",
+        "Trevor Noah",
+        "Nikki Glaser"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Conan returned to the Dolby Theatre for a second year running.",
+      "sourceNote": "https://www.oscars.org/oscars/ceremonies/2026"
+    },
+    {
+      "id": "nye-starter-actor",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Film"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Who won the 2026 Best Actor Oscar for Sinners?",
+      "choices": [
+        "Leonardo DiCaprio",
+        "Wagner Moura",
+        "Michael B. Jordan",
+        "Timothée Chalamet"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Two roles, one trophy. Jordan played both twins, Smoke and Stack.",
+      "sourceNote": "https://www.oscars.org/oscars/ceremonies/2026"
+    },
+    {
+      "id": "nye-starter-song",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Film"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Which color was in the title of the 2026 Oscar winner for Original Song?",
+      "choices": [
+        "Blue",
+        "Gold",
+        "Red",
+        "Purple"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "“Golden” struck gold, and KPop Demon Hunters took Animated Feature too.",
+      "sourceNote": "https://www.oscars.org/oscars/ceremonies/2026"
+    },
+    {
+      "id": "nye-starter-casting",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Film"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-03",
+      "prompt": "Which craft got its own competitive Oscar for the first time in 2026?",
+      "choices": [
+        "Stunts",
+        "Choreography",
+        "Title design",
+        "Casting"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "One Battle after Another landed the very first casting statuette.",
+      "sourceNote": "https://www.oscars.org/oscars/ceremonies/2026"
+    },
+    {
+      "id": "nye-starter-album",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Music"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "What language made Grammy history with an Album of the Year win in 2026?",
+      "choices": [
+        "Korean",
+        "French",
+        "Spanish",
+        "Portuguese"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Bad Bunny’s DeBÍ TiRAR MáS FOToS broke the barrier for Spanish-language albums.",
+      "sourceNote": "https://www.grammy.com/awards/68th-annual-grammy-awards-2025/"
+    },
+    {
+      "id": "nye-starter-record",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Music"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Who teamed up with Kendrick Lamar on “luther,” the 2026 Grammy Record of the Year?",
+      "choices": [
+        "SZA",
+        "Rihanna",
+        "Doechii",
+        "Beyoncé"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Kendrick and SZA took home one of the night’s biggest prizes on February 1.",
+      "sourceNote": "https://www.grammy.com/awards/68th-annual-grammy-awards-2025/"
+    },
+    {
+      "id": "nye-starter-moon",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Space"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Where did the Artemis II crew fly in April 2026?",
+      "choices": [
+        "Around Mars",
+        "Around the Moon",
+        "To Venus",
+        "To the space station"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The first crewed lunar flyby in over half a century launched on April Fools’ Day. Seriously.",
+      "sourceNote": "https://www.nasa.gov/mission/artemis-ii/"
+    },
+    {
+      "id": "nye-starter-ship",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Space"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Which spacecraft carried the Artemis II astronauts?",
+      "choices": [
+        "Dragon",
+        "Starliner",
+        "Discovery",
+        "Orion"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Orion rode NASA’s enormous Space Launch System rocket out of Florida.",
+      "sourceNote": "https://www.nasa.gov/mission/artemis-ii/"
+    },
+    {
+      "id": "nye-starter-crew",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Space"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "Which country did Jeremy Hansen represent aboard Artemis II?",
+      "choices": [
+        "Australia",
+        "UK",
+        "Canada",
+        "New Zealand"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "One Canadian and three Americans made the trip around the Moon.",
+      "sourceNote": "https://www.nasa.gov/mission/artemis-ii/"
+    },
+    {
+      "id": "nye-starter-total",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Space"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-08",
+      "prompt": "Which month brought 2026’s total solar eclipse?",
+      "choices": [
+        "August",
+        "June",
+        "March",
+        "December"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "August 12 was the big blackout. February’s solar eclipse was a ring of fire instead.",
+      "sourceNote": "https://eclipse.gsfc.nasa.gov/OH/OH2026.html"
+    },
+    {
+      "id": "nye-starter-eclipses",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Space"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-ALL",
+      "prompt": "Solar and lunar combined, how many eclipses did Earth get in 2026?",
+      "choices": [
+        "Three",
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Two of each! February and March brought one pair, then August delivered a double bill.",
+      "sourceNote": "https://eclipse.gsfc.nasa.gov/OH/OH2026.html"
+    },
+    {
+      "id": "nye-starter-zodiac",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Culture"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Which animal charged in at Lunar New Year in 2026?",
+      "choices": [
+        "Dragon",
+        "Snake",
+        "Tiger",
+        "Horse"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The Year of the Horse galloped in on February 17.",
+      "sourceNote": "https://www.timeanddate.com/calendar/chinese-zodiac-signs.html"
+    },
+    {
+      "id": "nye-starter-element",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Culture"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Which element paired with the Horse in the 2026 Chinese zodiac?",
+      "choices": [
+        "Water",
+        "Wood",
+        "Fire",
+        "Metal"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "A Fire Horse year only comes around once every 60 years.",
+      "sourceNote": "https://www.timeanddate.com/calendar/chinese-zodiac-signs.html"
+    },
+    {
+      "id": "nye-starter-birthday",
+      "categoryId": "starter-2026",
+      "tags": [
+        "Culture"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "How many candles were on America’s birthday cake on July 4, 2026?",
+      "choices": [
+        "250",
+        "200",
+        "300",
+        "225"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "A quarter millennium since 1776. Try saying “semiquincentennial” before midnight!",
+      "sourceNote": "https://america250.org/"
+    }
+  ]
+}

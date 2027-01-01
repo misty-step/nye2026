@@ -1,0 +1,51 @@
+{
+  "name": "midnight-trivia",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.34.5",
+  "scripts": {
+    "postinstall": "node scripts/prepare.mjs && node scripts/bank.mjs",
+    "build": "node scripts/bank.mjs && vite build",
+    "check": "tsc --noEmit",
+    "dev": "wrangler dev --port 8793",
+    "playthrough": "node scripts/playthrough.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@misty-step/manaburn": "github:misty-step/manaburn#master",
+    "@parlor/auth": "link:.parlor/packages/auth",
+    "@parlor/cloudflare": "link:.parlor/integrations/cloudflare",
+    "@parlor/core": "link:.parlor/packages/core",
+    "@parlor/react": "link:.parlor/packages/react",
+    "@parlor/web": "link:.parlor/packages/web",
+    "canvas-confetti": "^1.9.4",
+    "convex": "1.48.0",
+    "cuelume": "0.2.2",
+    "effect": "3.22.1",
+    "fflate": "0.8.3",
+    "lucide-react": "^0.560.0",
+    "parlor": "github:misty-step/parlor#master",
+    "qrcode.react": "4.2.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261229.1",
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "playwright": "^1.57.0",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.0",
+    "wrangler": "^4.100.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "workerd",
+      "sharp"
+    ]
+  }
+}
