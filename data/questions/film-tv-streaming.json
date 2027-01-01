@@ -1,0 +1,1856 @@
+{
+  "categoryId": "film-tv-streaming",
+  "categoryName": "Film, TV & Streaming",
+  "accentIcon": "film",
+  "tagline": "Blockbusters, flops, finales and one pizza wearing sunglasses.",
+  "questions": [
+    {
+      "id": "fts-001",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "oscars"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "What won Best Picture at the 2026 Oscars?",
+      "choices": [
+        "One Battle After Another",
+        "Sentimental Value",
+        "Sinners",
+        "Marty Supreme"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It won six Oscars, and the title doubles as a description of this year.",
+      "sourceNote": "Wikipedia: 98th Academy Awards"
+    },
+    {
+      "id": "fts-002",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "oscars",
+        "sinners",
+        "records"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "How many Oscar nominations did Sinners earn to set the all-time record?",
+      "choices": [
+        "11",
+        "14",
+        "16",
+        "21"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It beat the old mark of 14. Vampires famously can't come in unless they're invited, and the Academy invited them 16 times.",
+      "sourceNote": "Wikipedia: 98th Academy Awards"
+    },
+    {
+      "id": "fts-003",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "oscars",
+        "michael-b-jordan"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Who won the Best Actor Oscar in March?",
+      "choices": [
+        "Timothée Chalamet",
+        "Leonardo DiCaprio",
+        "Michael B. Jordan",
+        "Ethan Hawke"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "He won for playing twins in Sinners, and technically only one of them thanked Mom.",
+      "sourceNote": "Wikipedia: 98th Academy Awards; USA TODAY, Dec 23 2026"
+    },
+    {
+      "id": "fts-004",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "oscars",
+        "hamnet"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Who won Best Actress at the 2026 Oscars for Hamnet?",
+      "choices": [
+        "Jessie Buckley",
+        "Rose Byrne",
+        "Renate Reinsve",
+        "Kate Hudson"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "She played Mrs. Shakespeare, finally giving Agnes a better award record than Will.",
+      "sourceNote": "Wikipedia: 98th Academy Awards"
+    },
+    {
+      "id": "fts-005",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "oscars",
+        "horror"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Who won an Oscar for playing creepy Aunt Gladys in Weapons?",
+      "choices": [
+        "Margo Martindale",
+        "Amy Madigan",
+        "Frances Conroy",
+        "Laurie Metcalf"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "It had been 40 years since her first nomination. Good things come to those who terrify an entire suburb.",
+      "sourceNote": "Wikipedia: 98th Academy Awards"
+    },
+    {
+      "id": "fts-006",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "oscars",
+        "sean-penn"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Which 2026 acting Oscar winner didn't show up to collect the trophy?",
+      "choices": [
+        "Michael B. Jordan",
+        "Sean Penn",
+        "Amy Madigan",
+        "Jessie Buckley"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Presenter Kieran Culkin explained that he \"couldn't be here this evening or didn't want to.\"",
+      "sourceNote": "Vogue, March 16 2026"
+    },
+    {
+      "id": "fts-007",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "oscars",
+        "records"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-03",
+      "prompt": "Which category ended in a rare tie at the 2026 Oscars?",
+      "choices": [
+        "Costume Design",
+        "Documentary Feature",
+        "Film Editing",
+        "Live Action Short"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "\"It's a tie. I'm not joking,\" pleaded presenter Kumail Nanjiani, a professional joker.",
+      "sourceNote": "CNN and Us Weekly, March 16 2026"
+    },
+    {
+      "id": "fts-008",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "oscars",
+        "shorts"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Which of these titles actually won an Oscar in 2026?",
+      "choices": [
+        "Three Strangers Sharing Soup",
+        "Two People Exchanging Saliva",
+        "My Elbow, My Enemy",
+        "The Man Who Married a Ferry"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "It shared its win in a tie, because exchanging things is kind of its whole deal.",
+      "sourceNote": "Wikipedia: 98th Academy Awards"
+    },
+    {
+      "id": "fts-009",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "oscars",
+        "firsts"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "What brand-new category debuted at the 2026 Oscars?",
+      "choices": [
+        "Best Stunt Design",
+        "Best Voice Acting",
+        "Best Casting",
+        "Best Trailer"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "One Battle After Another won the first one, and casting directors finally got cast in something.",
+      "sourceNote": "Wikipedia: 98th Academy Awards"
+    },
+    {
+      "id": "fts-010",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "oscars",
+        "sinners",
+        "firsts"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-03",
+      "prompt": "Who became the first woman to win the Oscar for Best Cinematography?",
+      "choices": [
+        "Ari Wegner",
+        "Autumn Durald Arkapaw",
+        "Charlotte Bruus Christensen",
+        "Rachel Morrison"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "She shot Sinners and ended a drought of nearly a century. Nice of the Academy to finally adjust its focus.",
+      "sourceNote": "Wikipedia: 98th Academy Awards"
+    },
+    {
+      "id": "fts-011",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "oscars",
+        "conan-obrien"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Conan O'Brien opened the 2026 Oscars dressed as which movie character?",
+      "choices": [
+        "Marty from Marty Supreme",
+        "The Creature from Frankenstein",
+        "Aunt Gladys from Weapons",
+        "Rumi from KPop Demon Hunters"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The kids from Weapons chased him into the theater, then mercifully allowed a monologue.",
+      "sourceNote": "TIME and Rotten Tomatoes, March 2026"
+    },
+    {
+      "id": "fts-012",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "oscars",
+        "conan-obrien"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-03",
+      "prompt": "Conan joked at the Oscars that F1 would get a sequel with what title?",
+      "choices": [
+        "Num Lock",
+        "Escape",
+        "Caps Lock",
+        "Page Down"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Somewhere, a dad in row Z stood and applauded for eleven minutes.",
+      "sourceNote": "Rotten Tomatoes, March 15 2026"
+    },
+    {
+      "id": "fts-013",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "oscars",
+        "animation"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "What won the 2026 Oscar for Best Animated Feature?",
+      "choices": [
+        "Ne Zha 2",
+        "Zootopia 2",
+        "KPop Demon Hunters",
+        "The Bad Guys 2"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It won Best Original Song too. They were golden, and your kids have not let you forget it.",
+      "sourceNote": "Wikipedia: 98th Academy Awards"
+    },
+    {
+      "id": "fts-014",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "timothee-chalamet",
+        "backlash"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Timothée Chalamet caused an uproar by saying \"no one cares\" about which art forms?",
+      "choices": [
+        "Jazz and poetry",
+        "Ballet and opera",
+        "Pottery and weaving",
+        "Mime and puppetry"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Conan roasted him at the Oscars. A plié for mercy was not enough.",
+      "sourceNote": "Variety, March 7 2026"
+    },
+    {
+      "id": "fts-015",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "timothee-chalamet",
+        "opera"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-03",
+      "prompt": "Which company clapped back at Timothée Chalamet with a 14% ticket discount using the code TIMOTHEE?",
+      "choices": [
+        "English National Opera",
+        "Paris Opera",
+        "Los Angeles Opera",
+        "Seattle Opera"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "He'd quipped that the comment cost him \"14 cents in viewership,\" so they gave the change back.",
+      "sourceNote": "Variety, March 7 2026; TODAY, March 9 2026"
+    },
+    {
+      "id": "fts-016",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "golden-globes",
+        "leonardo-dicaprio"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "What did Leonardo DiCaprio send Nikki Glaser after she roasted him at the Golden Globes?",
+      "choices": [
+        "A signed Titanic poster",
+        "A very small iceberg",
+        "A framed Teen Beat cover",
+        "Three baskets of pasta"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "She'd unearthed a 1991 interview in which his favorite food was \"pasta, pasta and more pasta.\"",
+      "sourceNote": "BBC News, Dec 5 2026"
+    },
+    {
+      "id": "fts-017",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "golden-globes",
+        "podcasts"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "Which show won the first-ever Golden Globe for Best Podcast?",
+      "choices": [
+        "Good Hang With Amy Poehler",
+        "Armchair Expert",
+        "Call Her Daddy",
+        "SmartLess"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "A cheerfully, self-admittedly high Snoop Dogg handed it over. Good hang indeed.",
+      "sourceNote": "The Hollywood Reporter and USA TODAY, Jan 12 2026"
+    },
+    {
+      "id": "fts-018",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "golden-globes"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-01",
+      "prompt": "What won the Golden Globe for best film drama in January?",
+      "choices": [
+        "Sinners",
+        "The Secret Agent",
+        "Frankenstein",
+        "Hamnet"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "One Battle After Another won for comedy or musical, so the evening's funniest film was the one with all the explosions.",
+      "sourceNote": "The Hollywood Reporter, Jan 12 2026"
+    },
+    {
+      "id": "fts-019",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "razzies",
+        "ice-cube"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Which Ice Cube movie \"won\" five Razzies, including Worst Picture?",
+      "choices": [
+        "Friday the 14th",
+        "Are We Dead Yet?",
+        "War of the Worlds",
+        "Anaconda"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "He fights an alien invasion without leaving his desk. Remote work has gone too far.",
+      "sourceNote": "BBC News, March 14 2026"
+    },
+    {
+      "id": "fts-020",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "razzies",
+        "snow-white"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Who \"won\" the Razzie for Worst Supporting Actor in 2026?",
+      "choices": [
+        "A talking rideshare car",
+        "Seven computer-made dwarfs",
+        "Ice Cube's webcam",
+        "One very fake snake"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "They won Worst Screen Combo as well, leaving them Grumpy, Grumpy, Grumpy, Grumpy, Grumpy, Grumpy and Grumpy.",
+      "sourceNote": "The Razzies, 46th awards; BBC News, March 14 2026"
+    },
+    {
+      "id": "fts-021",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "razzies"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-03",
+      "prompt": "How much do the Razzies say their gold spray-painted trophy is worth?",
+      "choices": [
+        "$19.99",
+        "$4.97",
+        "$50.00",
+        "$0.25"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "So War of the Worlds took home just under $25 in prizes. Invest wisely, Ice Cube.",
+      "sourceNote": "The Razzies, 46th awards"
+    },
+    {
+      "id": "fts-022",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "razzies",
+        "rebel-wilson"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-03",
+      "prompt": "Rebel Wilson's Razzie-winning action role in Bride Hard featured what weapon?",
+      "choices": [
+        "Cake knives",
+        "Champagne corks",
+        "Curling irons",
+        "Poisoned bouquets"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The Razzies called her action hero \"not-quite-believable,\" which is rude to curling irons everywhere.",
+      "sourceNote": "The Razzies and NPR, March 14 2026"
+    },
+    {
+      "id": "fts-023",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "box-office",
+        "spider-man"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "What was the highest-grossing movie released in 2026?",
+      "choices": [
+        "The Odyssey",
+        "The Super Mario Galaxy Movie",
+        "Avengers: Doomsday",
+        "Spider-Man: Brand New Day"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "It made over $2.5 billion, and Peter Parker still can't make rent.",
+      "sourceNote": "Box Office Mojo and IMDb, Dec 31 2026"
+    },
+    {
+      "id": "fts-024",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "box-office",
+        "records"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-08",
+      "prompt": "Which film did Spider-Man: Brand New Day dethrone as the biggest ever at the U.S.-Canada box office?",
+      "choices": [
+        "Top Gun: Maverick",
+        "Avengers: Endgame",
+        "Star Wars: The Force Awakens",
+        "Avatar: The Way of Water"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The Force held that title for over a decade. Then a kid from Queens stuck to it.",
+      "sourceNote": "E! News, Dec 14 2026; Wikipedia: 2026 in film"
+    },
+    {
+      "id": "fts-025",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "spider-man",
+        "x-men"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "Sadie Sink turned out to be playing which Marvel mutant in Spider-Man: Brand New Day?",
+      "choices": [
+        "Jean Grey",
+        "Rogue",
+        "Emma Frost",
+        "Kitty Pryde"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "A famous redhead cast as a famous redhead, and somehow the studio kept calling it a mystery.",
+      "sourceNote": "Variety, July 30 2026"
+    },
+    {
+      "id": "fts-026",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "avengers",
+        "marvel"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "Robert Downey Jr. returned to Marvel in December as which villain?",
+      "choices": [
+        "Doctor Doom",
+        "Mister Sinister",
+        "Norman Osborn",
+        "Mephisto"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "He gave up one metal suit, rested for a few years, and came back in another metal suit.",
+      "sourceNote": "Marvel.com, Dec 8 2026"
+    },
+    {
+      "id": "fts-027",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "box-office",
+        "avengers"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-12",
+      "prompt": "What was the record U.S.-Canada opening weekend for Avengers: Doomsday?",
+      "choices": [
+        "$310 million",
+        "$260 million",
+        "$475 million",
+        "$365 million"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "It beat Spider-Man's five-month-old record by $5 million, otherwise known as four popcorns and a commemorative bucket.",
+      "sourceNote": "Variety, Dec 20 2026"
+    },
+    {
+      "id": "fts-028",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "box-office",
+        "memes"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "What nickname did fans give the same-day release of the new Dune and Avengers movies?",
+      "choices": [
+        "Dunesday",
+        "Sandvengers",
+        "Arrakisgeddon",
+        "Doomdune"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It was Barbenheimer for people who own a cape. Combined, they set a weekend moviegoing record.",
+      "sourceNote": "AP News, Dec 20 2026"
+    },
+    {
+      "id": "fts-029",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "dune",
+        "imax"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-12",
+      "prompt": "Which movie had a three-week exclusive hold on U.S. IMAX screens starting December 18?",
+      "choices": [
+        "Dune: Part Three",
+        "Jumanji: Open World",
+        "Avengers: Doomsday",
+        "The Odyssey"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "He who controls the giant screens controls the universe. Doctor Doom had to settle for everywhere else.",
+      "sourceNote": "Deadline, Dec 21 2026"
+    },
+    {
+      "id": "fts-030",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "the-odyssey",
+        "christopher-nolan"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "What filmmaking first did Christopher Nolan's The Odyssey achieve?",
+      "choices": [
+        "Performed in ancient Greek",
+        "Filmed in a single take",
+        "Shot entirely on IMAX film",
+        "Made with no written script"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The cameras were so heavy that a helicopter had to hoist them up cliffs, which is a very Nolan problem.",
+      "sourceNote": "Vanity Fair, July 14 2026"
+    },
+    {
+      "id": "fts-031",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "the-odyssey",
+        "travis-scott"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "Travis Scott appeared in The Odyssey as what?",
+      "choices": [
+        "A Cyclops",
+        "A river god",
+        "A palace guard",
+        "A bard"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Nolan was drawing a line from ancient oral poetry to rap. Homer: the original SoundCloud.",
+      "sourceNote": "Vanity Fair, July 14 2026"
+    },
+    {
+      "id": "fts-032",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "the-odyssey",
+        "zendaya"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "Which character did Zendaya play in The Odyssey?",
+      "choices": [
+        "Circe",
+        "Athena",
+        "Penelope",
+        "Calypso"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "She was the goddess protecting Tom Holland's dad. That's just being a good in-law.",
+      "sourceNote": "AP News and NBC Insider, July 2026"
+    },
+    {
+      "id": "fts-033",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "the-odyssey",
+        "lupita-nyongo"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-07",
+      "prompt": "Lupita Nyong'o played which two sisters in The Odyssey?",
+      "choices": [
+        "Athena and Artemis",
+        "Helen and Clytemnestra",
+        "Penelope and Cassandra",
+        "Circe and Calypso"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "One face launched a thousand ships, and the other launched a separate tragedy entirely.",
+      "sourceNote": "Vanity Fair, July 14 2026"
+    },
+    {
+      "id": "fts-034",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "the-odyssey",
+        "reviews"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "In a viral pan of The Odyssey, translator Emily Wilson said there were no sex scenes and what else?",
+      "choices": [
+        "The gods need haircuts",
+        "The boats look rented",
+        "The horse is too small",
+        "The food looks horrible"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Twenty years from home and not one decent snack. No wonder everyone was in a mood.",
+      "sourceNote": "The A.V. Club, Dec 22 2026"
+    },
+    {
+      "id": "fts-035",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "box-office",
+        "records"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-12",
+      "prompt": "Which film did The Odyssey pass to become the highest-grossing R-rated movie ever?",
+      "choices": [
+        "Joker",
+        "Oppenheimer",
+        "The Matrix Reloaded",
+        "Deadpool & Wolverine"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Finally, a movie your English teacher and your weirdest cousin both saw in theaters.",
+      "sourceNote": "Wikipedia: 2026 in film"
+    },
+    {
+      "id": "fts-036",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "the-odyssey",
+        "matt-damon"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "Matt Damon compared acting beside an IMAX camera to having what running next to his face?",
+      "choices": [
+        "A garbage disposal",
+        "A blender",
+        "A leaf blower",
+        "A jet engine"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "You try yearning for Ithaca while someone makes a margarita in your ear.",
+      "sourceNote": "Vanity Fair, July 14 2026"
+    },
+    {
+      "id": "fts-037",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "toy-story",
+        "pixar"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "What newfangled gadget threatens the toys in Toy Story 5?",
+      "choices": [
+        "A robot vacuum",
+        "A frog-shaped tablet",
+        "A smart speaker",
+        "A virtual reality headset"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Her name is Lilypad, and every parent in the theater felt personally subpoenaed.",
+      "sourceNote": "The Hollywood Reporter, June 23 2026"
+    },
+    {
+      "id": "fts-038",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "toy-story",
+        "bad-bunny"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Which Toy Story 5 character did Bad Bunny voice?",
+      "choices": [
+        "Señor Slinky",
+        "DJ Rubber Duck",
+        "Taco the Astronaut",
+        "Pizza With Sunglasses"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Album of the Year, the Super Bowl, and a pepperoni slice in shades. That's range.",
+      "sourceNote": "The Hollywood Reporter, June 23 2026"
+    },
+    {
+      "id": "fts-039",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "toy-story",
+        "conan-obrien"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-06",
+      "prompt": "Conan O'Brien voices what sort of toy in Toy Story 5?",
+      "choices": [
+        "A potty-training gadget",
+        "A haunted jack-in-the-box",
+        "A broken karaoke machine",
+        "A talking calculator"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "His name is Smarty Pants. Harvard must be so proud.",
+      "sourceNote": "Pixar.com; The Hollywood Reporter, June 23 2026"
+    },
+    {
+      "id": "fts-040",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "michael",
+        "biopics"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "How is Michael star Jaafar Jackson related to Michael Jackson?",
+      "choices": [
+        "Godson",
+        "Grandson",
+        "Son",
+        "Nephew"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "It was his acting debut, and the movie made over $1 billion. Most of us debuted as Tree #2.",
+      "sourceNote": "BBC News, April 27 2026; Wikipedia: 2026 in film"
+    },
+    {
+      "id": "fts-041",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "box-office",
+        "biopics"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Michael passed which movie to become the highest-grossing biopic of all time?",
+      "choices": [
+        "Bohemian Rhapsody",
+        "Elvis",
+        "Catch Me If You Can",
+        "Oppenheimer"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The Moonwalk outgrossed the atom bomb.",
+      "sourceNote": "Wikipedia: 2026 in film"
+    },
+    {
+      "id": "fts-042",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "super-mario",
+        "voice-cast"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Who voiced Yoshi in The Super Mario Galaxy Movie?",
+      "choices": [
+        "Ryan Reynolds",
+        "Donald Glover",
+        "Kevin Hart",
+        "Ke Huy Quan"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "One of the most gifted writers of his generation, and he gets paid to say \"Yoshi.\"",
+      "sourceNote": "Variety, March 31 2026"
+    },
+    {
+      "id": "fts-043",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "super-mario",
+        "voice-cast"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "Glen Powell joined The Super Mario Galaxy Movie as which Nintendo hero?",
+      "choices": [
+        "Donkey Kong Jr.",
+        "Captain Falcon",
+        "Link",
+        "Fox McCloud"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "He announced it with \"Born to Barrel Roll.\" From Top Gun to top fox.",
+      "sourceNote": "Deadline, March 27 2026"
+    },
+    {
+      "id": "fts-044",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "devil-wears-prada",
+        "cameos"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-05",
+      "prompt": "Which pop star performs during Milan Fashion Week in The Devil Wears Prada 2?",
+      "choices": [
+        "Lady Gaga",
+        "Katy Perry",
+        "Dua Lipa",
+        "Rihanna"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "She also has a frosty face-off with Miranda Priestly, a rare fair fight.",
+      "sourceNote": "The Hollywood Reporter, May 9 2026"
+    },
+    {
+      "id": "fts-045",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "devil-wears-prada"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "What job brings Andy Sachs back to Runway in The Devil Wears Prada 2?",
+      "choices": [
+        "Podcast producer",
+        "Features editor",
+        "Chief of staff",
+        "Miranda's lawyer"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Twenty years later she's back helping Miranda survive the decline of print. Groundbreaking.",
+      "sourceNote": "The Hollywood Reporter, May 9 2026"
+    },
+    {
+      "id": "fts-046",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "project-hail-mary"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "How was Ryan Gosling's alien buddy Rocky mostly created on the Project Hail Mary set?",
+      "choices": [
+        "A tennis ball on a stick",
+        "A puppet team",
+        "A stuntman in a rock suit",
+        "A trained octopus"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Puppeteer James Ortiz voiced him too, and then everyone cried over a boulder with legs.",
+      "sourceNote": "Variety, March 20 and Nov 20 2026"
+    },
+    {
+      "id": "fts-047",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "obsession",
+        "horror"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "What was the approximate budget of horror smash Obsession, which grossed over $500 million?",
+      "choices": [
+        "$5 million",
+        "$750,000",
+        "$30 million",
+        "$12 million"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "They shot it in 20 days. Your kitchen renovation cost more and has worse reviews.",
+      "sourceNote": "NBC News, May 25 2026; Wikipedia: Obsession"
+    },
+    {
+      "id": "fts-048",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "obsession",
+        "horror"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "What's the cursed novelty toy in Obsession called?",
+      "choices": [
+        "One Wish Willow",
+        "The Yes Tree",
+        "Monkey's Claw Jr.",
+        "Cupid's Cactus"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It even has a customer service line, and it is exactly as helpful as yours.",
+      "sourceNote": "Wikipedia: Obsession (2025 film)"
+    },
+    {
+      "id": "fts-049",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "obsession",
+        "the-simpsons"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "Obsession's director credits an episode of which show as an inspiration for the movie?",
+      "choices": [
+        "The Twilight Zone",
+        "Goosebumps",
+        "The Simpsons",
+        "SpongeBob SquarePants"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It was the Halloween episode with the monkey's paw. Half a billion dollars, and the turkey's a little dry.",
+      "sourceNote": "Wikipedia: Obsession (theatrical release May 15 2026)"
+    },
+    {
+      "id": "fts-050",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "backrooms",
+        "a24"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "How old was Backrooms director Kane Parsons when his movie opened at No. 1?",
+      "choices": [
+        "17",
+        "31",
+        "20",
+        "25"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "He's the youngest director ever to top the box office, and he still can't legally toast it in America.",
+      "sourceNote": "Variety, June 1 2026"
+    },
+    {
+      "id": "fts-051",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "backrooms",
+        "a24"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "In Backrooms, the endless yellow hallways are found beneath what kind of business?",
+      "choices": [
+        "A dental office",
+        "A mattress outlet",
+        "A bowling alley",
+        "A furniture store"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Anyone who has ever tried to leave an IKEA recognized this as a documentary.",
+      "sourceNote": "Variety, June 1 2026"
+    },
+    {
+      "id": "fts-052",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "james-bond"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "Who was announced as the new James Bond in November?",
+      "choices": [
+        "Jack Lowden",
+        "Robert Pattinson",
+        "Jacob Elordi",
+        "Callum Turner"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "A vampire, a Batman and now a spy: three jobs, all nights.",
+      "sourceNote": "BBC News, Nov 16 2026"
+    },
+    {
+      "id": "fts-053",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "james-bond"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "Which director is making the next James Bond movie?",
+      "choices": [
+        "Edward Berger",
+        "Denis Villeneuve",
+        "Christopher Nolan",
+        "Danny Boyle"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "From Dune to double-oh. Expect the martini to be shaken, slowly, by a 40-story machine.",
+      "sourceNote": "About Amazon, Nov 16 2026"
+    },
+    {
+      "id": "fts-054",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "james-bond",
+        "royals"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "Whose Instagram greeted the new Bond with \"Welcome to His Majesty's Secret Service\"?",
+      "choices": [
+        "The real MI6",
+        "Aston Martin",
+        "The Royal Family",
+        "Daniel Craig"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "When your new job comes with a note from the actual Majesty, you can skip HR orientation.",
+      "sourceNote": "CBC News, Nov 16 2026"
+    },
+    {
+      "id": "fts-055",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "documentary",
+        "nathan-fielder"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-10",
+      "prompt": "Nathan Fielder's surprise hit You Can See Everything follows which notorious figure?",
+      "choices": [
+        "Elizabeth Holmes",
+        "Anna Delvey",
+        "Billy McFarland",
+        "Martin Shkreli"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "He spent the weeks before her prison sentence in her rented beach house, the most Fielder sentence imaginable.",
+      "sourceNote": "BBC Culture, Dec 21 2026"
+    },
+    {
+      "id": "fts-056",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "documentary",
+        "amanda-seyfried"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "Which star's secret role was the twist fans tried not to spoil in You Can See Everything?",
+      "choices": [
+        "Anne Hathaway",
+        "Julia Garner",
+        "Emma Stone",
+        "Amanda Seyfried"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "She already had an Emmy for playing Elizabeth Holmes, and then it got much, much weirder.",
+      "sourceNote": "The A.V. Club, Dec 22 2026; BBC Culture, Dec 21 2026"
+    },
+    {
+      "id": "fts-057",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "flops",
+        "tom-cruise"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-10",
+      "prompt": "Which star's oddball satire Digger became one of Hollywood's biggest-ever flops?",
+      "choices": [
+        "Johnny Depp",
+        "Brad Pitt",
+        "Tom Cruise",
+        "Matt Damon"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "He's jumped off cliffs, planes and buildings, but this was the drop that hurt.",
+      "sourceNote": "BBC Culture, Dec 1 2026"
+    },
+    {
+      "id": "fts-058",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "flops",
+        "tom-cruise"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-10",
+      "prompt": "What does Tom Cruise's character do in Digger?",
+      "choices": [
+        "Digs graves in Texas",
+        "Hunts for dinosaur bones",
+        "Drives a runaway bulldozer",
+        "Runs an oil empire"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "He's an eccentric tycoon under elaborate prosthetics, and audiences mostly left him in the ground.",
+      "sourceNote": "Screen Rant, Dec 16 2026; ScreenCrush, Dec 11 2026"
+    },
+    {
+      "id": "fts-059",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "looney-tunes",
+        "hollywood"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-08",
+      "prompt": "Which aptly silly company rescued Coyote vs. Acme after Warner Bros. shelved it?",
+      "choices": [
+        "Ketchup Entertainment",
+        "Pickle Street Films",
+        "Relish Studios",
+        "Mustard Pictures"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "They paid $50 million for a movie about a guy whose purchases always explode, and this one didn't.",
+      "sourceNote": "The Hollywood Reporter, Aug 12 2026"
+    },
+    {
+      "id": "fts-060",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "looney-tunes",
+        "casting"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-08",
+      "prompt": "Who plays the lawyer defending Acme in Coyote vs. Acme?",
+      "choices": [
+        "Will Forte",
+        "Dwayne Johnson",
+        "Ryan Reynolds",
+        "John Cena"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Forte is the coyote's lawyer. Naturally, a coyote with that case history can't see Cena coming.",
+      "sourceNote": "The Hollywood Reporter, Aug 12 2026"
+    },
+    {
+      "id": "fts-061",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "focker-in-law",
+        "ariana-grande"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "In Focker In-Law, what was the former job of Ariana Grande's character?",
+      "choices": [
+        "Navy helicopter pilot",
+        "Celebrity divorce lawyer",
+        "FBI hostage negotiator",
+        "CIA polygraph examiner"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "She passes the lie detector and wins over De Niro, so Ben Stiller is the only hostage left.",
+      "sourceNote": "NBC Insider, Nov 23 2026"
+    },
+    {
+      "id": "fts-062",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "wuthering-heights"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "What's unusual about the official styling of Emerald Fennell's Wuthering Heights title?",
+      "choices": [
+        "It ends with a question mark",
+        "It's spelled backward",
+        "It has no vowels",
+        "It's in quotation marks"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "She said you can only make \"a version\" of it, so the movie arrived pre-air-quoted.",
+      "sourceNote": "Wikipedia: Wuthering Heights (2026 film)"
+    },
+    {
+      "id": "fts-063",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "star-wars",
+        "voice-cast"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Which actor voiced Jabba's son in The Mandalorian and Grogu?",
+      "choices": [
+        "Jeremy Allen White",
+        "Glen Powell",
+        "Barry Keoghan",
+        "Austin Butler"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "From \"Yes, Chef\" to yes, Hutt.",
+      "sourceNote": "StarWars.com, May 21 2026"
+    },
+    {
+      "id": "fts-064",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "box-office"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-12",
+      "prompt": "In 2026, the U.S.-Canada box office passed what milestone for the first time since 2019?",
+      "choices": [
+        "$10 billion",
+        "$15 billion",
+        "$25 billion",
+        "$5 billion"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Movie theaters are back, and roughly nine billion of that was the large soda.",
+      "sourceNote": "USA TODAY, Dec 31 2026"
+    },
+    {
+      "id": "fts-065",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "emmys",
+        "widows-bay"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "Which haunted-island hit set a new record for Emmys won by a comedy in one year?",
+      "choices": [
+        "Widow's Bay",
+        "Only Murders in the Building",
+        "The Studio",
+        "Ghosts"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It won 14 Emmys, and the mayor is still insisting the beaches are perfectly safe.",
+      "sourceNote": "Television Academy, Sept 14 2026"
+    },
+    {
+      "id": "fts-066",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "emmys",
+        "matthew-rhys"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "Who made history by winning two lead-acting Emmys on the same night?",
+      "choices": [
+        "Jason Bateman",
+        "Mark Ruffalo",
+        "Matthew Rhys",
+        "Noah Wyle"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "He won for Widow's Bay and The Beast in Me, then promised celebrations that were \"at times wild.\"",
+      "sourceNote": "Television Academy and AP News, Sept 14 2026"
+    },
+    {
+      "id": "fts-067",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "emmys",
+        "host"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-09",
+      "prompt": "Who hosted the 2026 Primetime Emmys?",
+      "choices": [
+        "Nate Bargatze",
+        "Jean Smart",
+        "Mariska Hargitay",
+        "Kristen Bell"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "In the criminal justice system, an acceptance speech that runs long is considered especially heinous.",
+      "sourceNote": "Television Academy, Sept 14 2026"
+    },
+    {
+      "id": "fts-068",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "emmys",
+        "the-pitt"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "Which show won its second straight Emmy for Best Drama in 2026?",
+      "choices": [
+        "Severance",
+        "Slow Horses",
+        "Pluribus",
+        "The Pitt"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "It's the first to win for both of its first two seasons since Mad Men, which had far fewer chest tubes.",
+      "sourceNote": "Television Academy, Sept 14 2026"
+    },
+    {
+      "id": "fts-069",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "emmys",
+        "hacks"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-09",
+      "prompt": "Who became the first performer to win an Emmy for every season of a series?",
+      "choices": [
+        "Jean Smart",
+        "Bryan Cranston",
+        "Julia Louis-Dreyfus",
+        "Allison Janney"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Five seasons of Hacks, five wins. Deborah Vance would still complain about the lighting.",
+      "sourceNote": "Television Academy, Sept 14 2026"
+    },
+    {
+      "id": "fts-070",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "the-bear",
+        "finales"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "How many Michelin stars did the restaurant earn in The Bear's series finale?",
+      "choices": [
+        "Three",
+        "Two",
+        "None",
+        "One"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Sydney asked if they got a star, and Carmy said, \"You got two.\" Everyone ugly-cried into their Italian beef.",
+      "sourceNote": "TVLine, Dec 20 2026; Tom's Guide, Dec 31 2026"
+    },
+    {
+      "id": "fts-071",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "hacks",
+        "finales"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "In the Hacks finale, Deborah and Ava took a farewell trip to which city?",
+      "choices": [
+        "New York",
+        "Paris",
+        "Rome",
+        "London"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "It looked like goodbye, until trading jokes about dying convinced Deborah she had too much material left to quit.",
+      "sourceNote": "Tom's Guide, Dec 31 2026"
+    },
+    {
+      "id": "fts-072",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "the-pitt",
+        "music"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "What did Mel and Santos scream at karaoke after The Pitt's season 2 finale?",
+      "choices": [
+        "You Oughta Know",
+        "Since U Been Gone",
+        "Bring Me to Life",
+        "Before He Cheats"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Fifteen hours in the ER, one Alanis song. That's a treatment plan.",
+      "sourceNote": "TVLine, Dec 20 2026"
+    },
+    {
+      "id": "fts-073",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "the-boys",
+        "finales"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "What did Butcher use to kill Homelander in The Boys series finale?",
+      "choices": [
+        "A crowbar",
+        "A flagpole",
+        "A laser baby",
+        "A milkshake"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The most powerful being on Earth was ended by something from aisle 12.",
+      "sourceNote": "TV Insider, May 20 2026"
+    },
+    {
+      "id": "fts-074",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "late-night",
+        "colbert"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-05",
+      "prompt": "Which music legend was the last guest on The Late Show with Stephen Colbert?",
+      "choices": [
+        "Bruce Springsteen",
+        "Billy Joel",
+        "Paul McCartney",
+        "Stevie Wonder"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "They closed with \"Hello, Goodbye\" in the same theater where the Beatles played The Ed Sullivan Show.",
+      "sourceNote": "AP News, May 21 2026"
+    },
+    {
+      "id": "fts-075",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "late-night",
+        "colbert"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "After a wormhole swallowed the theater, what was left of Colbert's Late Show in the final scene?",
+      "choices": [
+        "A coffee mug",
+        "A cue card",
+        "A snow globe",
+        "A parking ticket"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It sat on the sidewalk playing the theme song while his dog, Benny, gave it a sniff.",
+      "sourceNote": "The Hollywood Reporter, May 22 2026"
+    },
+    {
+      "id": "fts-076",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "late-night",
+        "colbert"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "In a gag on Colbert's finale, the \"Pope\" refused to come out over a lack of what?",
+      "choices": [
+        "Hot dogs",
+        "Deep-dish pizza",
+        "Holy water",
+        "Root beer"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "You can take the pontiff out of Chicago. Thankfully, a Beatle was \"just in the area.\"",
+      "sourceNote": "AP News, May 21 2026; The Hollywood Reporter, May 22 2026"
+    },
+    {
+      "id": "fts-077",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "late-night",
+        "colbert"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "Where did Colbert turn up the day after his CBS finale?",
+      "choices": [
+        "QVC",
+        "The Weather Channel",
+        "Michigan public access",
+        "A cruise ship lounge"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "He took over Only in Monroe, with Eminem and Jeff Daniels along for the ride. The pay cut was worth it.",
+      "sourceNote": "The A.V. Club, Dec 22 2026"
+    },
+    {
+      "id": "fts-078",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "netflix",
+        "live-tv"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "Which skyscraper did Alex Honnold climb without ropes live on Netflix?",
+      "choices": [
+        "Taipei 101",
+        "Burj Khalifa",
+        "Empire State Building",
+        "Shanghai Tower"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "He did it in about an hour and a half, while viewers got sweaty palms holding a remote.",
+      "sourceNote": "Variety, Jan 26 2026"
+    },
+    {
+      "id": "fts-079",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "netflix",
+        "alex-honnold"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "How did Alex Honnold say his kids reacted to his live ropeless skyscraper climb?",
+      "choices": [
+        "They asked to go next",
+        "They thought it was fake",
+        "They cried the whole time",
+        "They weren't really watching"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "\"They didn't care,\" he told E! News. He can conquer 1,667 feet, but not a toddler's attention span.",
+      "sourceNote": "E! News, Dec 14 2026"
+    },
+    {
+      "id": "fts-080",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "survivor",
+        "mrbeast"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Which celebrity's coin flip doubled the Survivor 50 prize to $2 million?",
+      "choices": [
+        "Jimmy Fallon",
+        "Snoop Dogg",
+        "MrBeast",
+        "Mark Cuban"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Rick Devens risked elimination on a coin toss, a strategy most of us reserve for picking dinner.",
+      "sourceNote": "Tom's Guide, Dec 31 2026"
+    },
+    {
+      "id": "fts-081",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "the-traitors",
+        "reality-tv"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "What peace offering did Traitors winner Rob Rausch give Maura Higgins after betraying her?",
+      "choices": [
+        "A handwritten poem",
+        "Half the prize money",
+        "A Birkin bag",
+        "A pet snake"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Therapy takes years, but Hermès takes one episode of Watch What Happens Live.",
+      "sourceNote": "E! News, Dec 14 2026"
+    },
+    {
+      "id": "fts-082",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "dancing-with-the-stars"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "What happened to Ezra Frech mid-freestyle in the Dancing With the Stars finale?",
+      "choices": [
+        "The music cut out completely",
+        "His prosthetic leg came off",
+        "His partner lost a shoe",
+        "The mirrorball fell down"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "He kept dancing, popped it back on, lifted his partner overhead and won. You pulled a muscle sneezing.",
+      "sourceNote": "TVLine, Dec 20 2026; Tom's Guide, Dec 31 2026"
+    },
+    {
+      "id": "fts-083",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "harry-potter",
+        "hbo"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "On which holiday did HBO premiere its new Harry Potter series?",
+      "choices": [
+        "Boxing Day",
+        "Christmas Day",
+        "Halloween",
+        "Thanksgiving"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "It was HBO's biggest series debut ever, and a great way to avoid talking to your uncle.",
+      "sourceNote": "Skydance, Dec 28 2026"
+    },
+    {
+      "id": "fts-084",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "harry-potter",
+        "casting"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Who plays Dumbledore in HBO's Harry Potter series?",
+      "choices": [
+        "Gary Oldman",
+        "Ian McKellen",
+        "Mark Rylance",
+        "John Lithgow"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "An American headmaster! Somewhere, 3rd Rock from the Sun is taking 50 points for Gryffindor.",
+      "sourceNote": "Skydance, Dec 28 2026"
+    },
+    {
+      "id": "fts-085",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "streaming",
+        "ratings"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-12",
+      "prompt": "Which show was the most-watched entertainment series of 2026, per Variety's ranking?",
+      "choices": [
+        "Reacher",
+        "Bridgerton",
+        "Landman",
+        "His & Hers"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The Netflix thriller drew 25.6 million viewers, at least half of whom guessed wrong out loud.",
+      "sourceNote": "Variety, Dec 31 2026"
+    },
+    {
+      "id": "fts-086",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "ted-lasso"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-08",
+      "prompt": "In season 4, Ted Lasso returned to coach what?",
+      "choices": [
+        "A women's team",
+        "A kids' team",
+        "A rugby team",
+        "Team USA"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Season 3 was supposed to be the end, but football is life and so are renewals.",
+      "sourceNote": "ABC News, Aug 5 2026"
+    },
+    {
+      "id": "fts-087",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "snl-uk"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Who hosted the first-ever episode of Saturday Night Live UK?",
+      "choices": [
+        "Tina Fey",
+        "Hugh Grant",
+        "James Corden",
+        "Ricky Gervais"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Britain launched its own SNL by importing an American, which is a pretty good first joke.",
+      "sourceNote": "BBC News, March 16 2026"
+    },
+    {
+      "id": "fts-088",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "heated-rivalry"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "Heated Rivalry made the whole planet obsessed with romance in which sport?",
+      "choices": [
+        "Tennis",
+        "Hockey",
+        "Curling",
+        "Figure skating"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Nikki Glaser said it proved American audiences were ready for more shows about... hockey.",
+      "sourceNote": "NBC News, Dec 15 2026; The Hollywood Reporter, Jan 12 2026"
+    },
+    {
+      "id": "fts-089",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "adults",
+        "comedy"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-08",
+      "prompt": "What animal famously crashed a bedroom scene on FX's Adults?",
+      "choices": [
+        "A raccoon",
+        "A goose",
+        "A possum",
+        "A ferret"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It climbed right onto Issa's shoulder. Respect to the only one in the room without commitment issues.",
+      "sourceNote": "TVLine, Dec 20 2026"
+    },
+    {
+      "id": "fts-090",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "the-gilded-age"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "On The Gilded Age, what humble dish did Agnes serve to President Cleveland?",
+      "choices": [
+        "Shepherd's pie",
+        "Irish stew",
+        "Chicken soup",
+        "Corned beef hash"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "He'd just been offered foie gras ice cream, so this was less a victory than a rescue.",
+      "sourceNote": "Tom's Guide, Dec 31 2026"
+    },
+    {
+      "id": "fts-091",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "hollywood",
+        "mergers"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "Which studio joined Paramount under the Skydance banner in a $110 billion October deal?",
+      "choices": [
+        "Warner Bros.",
+        "Lionsgate",
+        "Universal",
+        "Sony Pictures"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Batman and SpongeBob are now coworkers. HR has scheduled a mandatory icebreaker.",
+      "sourceNote": "NBC News, Dec 15 2026"
+    },
+    {
+      "id": "fts-092",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "viral",
+        "ai"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "AI-generated characters of what kind starred in a viral Love Island parody?",
+      "choices": [
+        "Fruit",
+        "Farm animals",
+        "Houseplants",
+        "Shoes"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Joe Jonas went on record as \"worried about watermelina.\" We're all a bit worried, Joe.",
+      "sourceNote": "The Hollywood Reporter, Dec 21 2026"
+    },
+    {
+      "id": "fts-093",
+      "categoryId": "film-tv-streaming",
+      "tags": [
+        "ai",
+        "live-tv"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-12",
+      "prompt": "During a Piers Morgan interview, AI \"actress\" Tilly Norwood malfunctioned and did what?",
+      "choices": [
+        "Recited a banana bread recipe",
+        "Called him \"Mum\"",
+        "Began reciting Hamlet",
+        "Answered in Cantonese"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Honestly, more people should try that when interviewed by Piers Morgan.",
+      "sourceNote": "BBC News, Dec 5 2026"
+    }
+  ]
+}

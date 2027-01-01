@@ -1,0 +1,1808 @@
+{
+  "categoryId": "pop-culture-music",
+  "categoryName": "Pop Culture & Music",
+  "accentIcon": "music",
+  "tagline": "Grammys, feuds, stadium tours and one very expensive mechanical bird.",
+  "questions": [
+    {
+      "id": "pcm-001",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "grammys",
+        "bad-bunny"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Which album made history as the first Spanish-language winner of the Album of the Year Grammy?",
+      "choices": [
+        "Un Verano Sin Ti",
+        "Mañana Será Bonito",
+        "El Mal Querer",
+        "Debí Tirar Más Fotos"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Bad Bunny covered his face for about 20 seconds, and the internet decided he'd just been asked to hop on a quick call.",
+      "sourceNote": "BBC News, Dec 5 2026; Wikipedia: 68th Annual Grammy Awards"
+    },
+    {
+      "id": "pcm-002",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "grammys",
+        "cher",
+        "live-tv"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Presenting Record of the Year at the Grammys, Cher mistakenly announced which late singer as the winner?",
+      "choices": [
+        "Luther Vandross",
+        "Marvin Gaye",
+        "Barry White",
+        "Otis Redding"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The actual winner was \"Luther\" by Kendrick Lamar and SZA. If only she could turn back time.",
+      "sourceNote": "BBC News Grammys highlights, Feb 2 2026"
+    },
+    {
+      "id": "pcm-003",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "grammys",
+        "justin-bieber"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "What was Justin Bieber wearing when he performed \"Yukon\" at the Grammys?",
+      "choices": [
+        "A bathrobe and Crocs",
+        "A full hockey uniform",
+        "Boxers and socks",
+        "A tuxedo and ski mask"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Host Trevor Noah joked that one more move would have put the show on OnlyFans.",
+      "sourceNote": "BBC News Grammys highlights, Feb 2 2026"
+    },
+    {
+      "id": "pcm-004",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "grammys",
+        "olivia-dean"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Who beat Sombr, Addison Rae and Alex Warren to win Best New Artist at the 2026 Grammys?",
+      "choices": [
+        "Lola Young",
+        "Olivia Dean",
+        "Leon Thomas",
+        "Katseye"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "She was the first British winner since Dua Lipa, so apparently the man she needed was named Grammy.",
+      "sourceNote": "Wikipedia: 68th Annual Grammy Awards"
+    },
+    {
+      "id": "pcm-005",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "grammys",
+        "host"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Who hosted the Grammys for the sixth and final time in 2026?",
+      "choices": [
+        "Trevor Noah",
+        "Nikki Glaser",
+        "Jimmy Kimmel",
+        "Conan O'Brien"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "On his way out he tried to coax a contractually silenced Bad Bunny into performing. What was CBS going to do, fire him?",
+      "sourceNote": "BBC News Grammys highlights, Feb 2 2026"
+    },
+    {
+      "id": "pcm-006",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "grammys",
+        "egot"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Which Hollywood heavyweight completed an EGOT with a win at the 2026 Grammys?",
+      "choices": [
+        "Martin Scorsese",
+        "Tom Hanks",
+        "Ron Howard",
+        "Steven Spielberg"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "He won for producing the documentary Music by John Williams, which is a very classy way to thank the guy who did your shark noises.",
+      "sourceNote": "Wikipedia: 68th Annual Grammy Awards"
+    },
+    {
+      "id": "pcm-007",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "grammys",
+        "kendrick-lamar"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "At the 2026 Grammys, Kendrick Lamar passed which rapper to become hip-hop's most-awarded artist?",
+      "choices": [
+        "Dr. Dre",
+        "Kanye West",
+        "Eminem",
+        "Jay-Z"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Kendrick left with five more trophies, including Best Rap Album for GNX. His shelf has filed a grievance.",
+      "sourceNote": "Wikipedia: 68th Annual Grammy Awards"
+    },
+    {
+      "id": "pcm-008",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "grammys",
+        "sabrina-carpenter"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Sabrina Carpenter turned the Grammys stage into what for her performance of \"Manchild\"?",
+      "choices": [
+        "A car wash",
+        "A drive-in theater",
+        "A wedding chapel",
+        "A busy airport"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "She played the pilot, strutted past the baggage carousels and finished with a dove. TSA had questions.",
+      "sourceNote": "AP News, Feb 2 2026"
+    },
+    {
+      "id": "pcm-009",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "grammys",
+        "album-art"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "What won the first-ever Grammy for Best Album Cover?",
+      "choices": [
+        "Moisturizer",
+        "Man's Best Friend",
+        "Chromakopia",
+        "Mayhem"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Tyler, the Creator took the inaugural prize, proof that we really do judge records by their covers.",
+      "sourceNote": "Wikipedia: 68th Annual Grammy Awards"
+    },
+    {
+      "id": "pcm-010",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "grammys",
+        "kpop"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Which track became the first K-pop song to win a Grammy?",
+      "choices": [
+        "Dynamite",
+        "Gnarly",
+        "Pink Venom",
+        "Golden"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Real-life K-pop had been trying for years, then a cartoon girl group strolled in and took it.",
+      "sourceNote": "Wikipedia: 68th Annual Grammy Awards"
+    },
+    {
+      "id": "pcm-011",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "grammys",
+        "billie-eilish"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-02",
+      "prompt": "Which song won Song of the Year at the 2026 Grammys?",
+      "choices": [
+        "Abracadabra",
+        "Manchild",
+        "Wildflower",
+        "Anxiety"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It was a record third win in the category for both Billie Eilish and Finneas. Thanksgiving must be unbearable.",
+      "sourceNote": "Wikipedia: 68th Annual Grammy Awards"
+    },
+    {
+      "id": "pcm-012",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "grammys",
+        "ozzy-osbourne"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-02",
+      "prompt": "Who sang \"War Pigs\" with Slash and Duff McKagan in the Grammys' Ozzy Osbourne tribute?",
+      "choices": [
+        "Dave Grohl",
+        "Yungblud",
+        "Jelly Roll",
+        "Post Malone"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Chad Smith and Andrew Watt filled out the band. No bats were harmed.",
+      "sourceNote": "Wikipedia: 68th Annual Grammy Awards, performers"
+    },
+    {
+      "id": "pcm-013",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "super-bowl",
+        "bad-bunny"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "What real-life event took place during Bad Bunny's Super Bowl halftime show?",
+      "choices": [
+        "A baptism",
+        "A wedding",
+        "A quinceañera",
+        "A gender reveal"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The couple had mailed him a spare invitation, and he countered by offering them the Super Bowl.",
+      "sourceNote": "Variety, Feb 9 2026; ABC News, Feb 8 2026"
+    },
+    {
+      "id": "pcm-014",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "super-bowl",
+        "staging"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Why did Bad Bunny's halftime show dress about 380 people up as tall grass?",
+      "choices": [
+        "The real plants wilted",
+        "Customs seized the sugarcane",
+        "The NFL limited field carts",
+        "It hid the camera crew"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Only 25 carts were allowed on the turf, so the plants walked on by themselves, and a top Halloween costume was born.",
+      "sourceNote": "WIRED, Feb 8 2026; Variety, Feb 9 2026"
+    },
+    {
+      "id": "pcm-015",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "super-bowl",
+        "lady-gaga"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Which superstar popped up in Bad Bunny's halftime show to sing a salsa \"Die With a Smile\"?",
+      "choices": [
+        "Lady Gaga",
+        "Karol G",
+        "Jennifer Lopez",
+        "Gloria Estefan"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "There was a real wedding happening on the same field. Your cousin's wedding DJ has never felt so inadequate.",
+      "sourceNote": "ABC News, Feb 8 2026"
+    },
+    {
+      "id": "pcm-016",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "super-bowl",
+        "ricky-martin"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-02",
+      "prompt": "Which Bad Bunny song did Ricky Martin perform at the Super Bowl halftime show?",
+      "choices": [
+        "Baile Inolvidable",
+        "Me Porto Bonito",
+        "Lo Que Le Pasó a Hawaii",
+        "Tití Me Preguntó"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It's a plea for Puerto Rico to keep its identity, sung by the man who already taught America to shake its bon-bon.",
+      "sourceNote": "Variety, Feb 9 2026"
+    },
+    {
+      "id": "pcm-017",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "billboard",
+        "country",
+        "ella-langley"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "Who recorded \"Choosin' Texas,\" the longest-running No. 1 in Billboard Hot 100 history?",
+      "choices": [
+        "Ella Langley",
+        "Kacey Musgraves",
+        "Megan Moroney",
+        "Lainey Wilson"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "She's from Alabama, which makes this the greatest tourism campaign Texas never paid for.",
+      "sourceNote": "NBC News, Dec 15 2026; Billboard, Nov 30 2026"
+    },
+    {
+      "id": "pcm-018",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "billboard",
+        "country",
+        "records"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "How many weeks did \"Choosin' Texas\" spend at No. 1 on the Hot 100 in 2026?",
+      "choices": [
+        "30",
+        "19",
+        "41",
+        "22"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "That's more than half the year. Some people didn't commit to a gym membership that long.",
+      "sourceNote": "Billboard, Nov 30 2026"
+    },
+    {
+      "id": "pcm-019",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "billboard",
+        "records"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "\"Choosin' Texas\" broke the all-time Hot 100 record by passing which song?",
+      "choices": [
+        "Old Town Road",
+        "All I Want for Christmas Is You",
+        "I Want to Hold Your Hand",
+        "A Bar Song (Tipsy)"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Mariah waited until December, defrosted, and took the top spot right back.",
+      "sourceNote": "Wikipedia: Hot 100 number ones of 2026; Billboard, Sept 22 2026"
+    },
+    {
+      "id": "pcm-020",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "country",
+        "songwriting"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "Which country star co-wrote and co-produced the record-smashing hit \"Choosin' Texas\"?",
+      "choices": [
+        "Carrie Underwood",
+        "Reba McEntire",
+        "Shania Twain",
+        "Miranda Lambert"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Lambert is an actual Texan, so at least somebody in the room had jurisdiction.",
+      "sourceNote": "CMA Awards winners release, Nov 18 2026"
+    },
+    {
+      "id": "pcm-021",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "cma-awards",
+        "records"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "Ella Langley's six CMA wins broke a one-night record first set in 1969 by whom?",
+      "choices": [
+        "Loretta Lynn",
+        "Johnny Cash",
+        "Merle Haggard",
+        "Glen Campbell"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Three other acts had tied the Man in Black's five since then, but nobody had beaten it.",
+      "sourceNote": "Billboard, Nov 18 2026"
+    },
+    {
+      "id": "pcm-022",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "cma-awards",
+        "records"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "Stephen Wilson Jr. became the oldest-ever CMA New Artist of the Year at what age?",
+      "choices": [
+        "39",
+        "58",
+        "47",
+        "43"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Good news for everyone in this room still planning to get discovered.",
+      "sourceNote": "Billboard, Nov 18 2026"
+    },
+    {
+      "id": "pcm-023",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "taylor-swift",
+        "wedding"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "Where did Taylor Swift and Travis Kelce get married?",
+      "choices": [
+        "Madison Square Garden",
+        "The Plaza Hotel",
+        "Rhode Island mansion",
+        "Arrowhead Stadium"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Most couples worry about filling the dance floor. They booked an arena.",
+      "sourceNote": "NBC News, Dec 15 2026"
+    },
+    {
+      "id": "pcm-024",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "taylor-swift",
+        "wedding"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "Which comedian officiated Taylor Swift and Travis Kelce's wedding?",
+      "choices": [
+        "Jimmy Fallon",
+        "Will Ferrell",
+        "Adam Sandler",
+        "Kevin Hart"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The Wedding Singer got promoted.",
+      "sourceNote": "NBC News, Dec 15 2026"
+    },
+    {
+      "id": "pcm-025",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "taylor-swift",
+        "wedding"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "What message lit up the screens outside Taylor and Travis's wedding?",
+      "choices": [
+        "JUST&T MARRIED",
+        "END ZONE, END GAME",
+        "MR. & MRS. 87",
+        "LOVER STORY"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It worked as a wedding pun and, accidentally, as the world's most romantic phone plan.",
+      "sourceNote": "The Hollywood Reporter, Dec 21 2026"
+    },
+    {
+      "id": "pcm-026",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "taylor-swift",
+        "wedding"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "Who stood beside Taylor Swift as her \"man of honor\"?",
+      "choices": [
+        "Ed Sheeran",
+        "Austin Swift",
+        "Jason Kelce",
+        "Jack Antonoff"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Her brother got the title, while Jason Kelce was Travis's best man. His shirt status remains unconfirmed.",
+      "sourceNote": "NBC News, Dec 15 2026"
+    },
+    {
+      "id": "pcm-027",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "taylor-swift",
+        "travis-kelce"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "What did Travis Kelce jokingly call the best part of his wedding?",
+      "choices": [
+        "The guest list",
+        "The air conditioning",
+        "The open bar",
+        "The late-night tacos"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "\"The AC was cookin', baby,\" said a man who understands New York in July.",
+      "sourceNote": "E! News, Dec 14 2026"
+    },
+    {
+      "id": "pcm-028",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "taylor-swift",
+        "toy-story"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "Which Taylor Swift song from Toy Story 5 hit No. 1 in June?",
+      "choices": [
+        "Opalite",
+        "You Belong With Me, Buzz",
+        "I Knew It, I Knew You",
+        "Patient Zero"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It was Pixar's first Hot 100 chart-topper. Randy Newman is somewhere, humming.",
+      "sourceNote": "Billboard, June 15 2026; Wikipedia: Hot 100 number ones of 2026"
+    },
+    {
+      "id": "pcm-029",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "taylor-swift",
+        "billboard"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-10",
+      "prompt": "How many different Taylor Swift songs spent time at No. 1 on the Hot 100 in 2026?",
+      "choices": [
+        "Two",
+        "Four",
+        "One",
+        "Seven"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Ophelia, Opalite, a Pixar ballad and Patient Zero. She also planned a wedding. What did you do?",
+      "sourceNote": "Wikipedia: Hot 100 number ones of 2026"
+    },
+    {
+      "id": "pcm-030",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "vmas",
+        "taylor-swift"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "At the 2026 VMAs, Taylor Swift broke a tie with whom to become the show's most-awarded artist?",
+      "choices": [
+        "Lady Gaga",
+        "Beyoncé",
+        "Eminem",
+        "Madonna"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "They had been level at 30 apiece. Somewhere, 2009 Kanye is clearing his throat.",
+      "sourceNote": "AP News, Sept 27 2026"
+    },
+    {
+      "id": "pcm-031",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "madonna",
+        "albums"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "What did Madonna call her 2026 return to the dance floor?",
+      "choices": [
+        "Confessions II",
+        "Vogue: The Album",
+        "Erotica II",
+        "Ray of Light 2.0"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Arriving 21 years after the original, it gave her a 10th Billboard 200 No. 1. She has a lot to confess.",
+      "sourceNote": "Official Charts, Dec 27 2026; Billboard, July 12 2026"
+    },
+    {
+      "id": "pcm-032",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "vmas",
+        "madonna"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "Who won the most trophies at the 2026 MTV VMAs?",
+      "choices": [
+        "Taylor Swift",
+        "Sabrina Carpenter",
+        "BTS",
+        "Madonna"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "She took seven trophies and gave her first VMA performance in 23 years. The rest of us need a nap after one.",
+      "sourceNote": "Billboard, Sept 27 2026"
+    },
+    {
+      "id": "pcm-033",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "vmas",
+        "rock"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-09",
+      "prompt": "Which band received the Video Vanguard Award at the 2026 VMAs?",
+      "choices": [
+        "Radiohead",
+        "Green Day",
+        "Pearl Jam",
+        "Nirvana"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Here they are now, entertaining us, a mere 35 years after \"Smells Like Teen Spirit.\"",
+      "sourceNote": "Paramount Press Express, Sept 27 2026"
+    },
+    {
+      "id": "pcm-034",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "vmas",
+        "host"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "Who hosted the 2026 MTV VMAs for the first time?",
+      "choices": [
+        "Doja Cat",
+        "Ice-T",
+        "Snoop Dogg",
+        "Ludacris"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "He had somehow done the Olympics, cooking shows and everything else first.",
+      "sourceNote": "NBC Los Angeles, Sept 27 2026"
+    },
+    {
+      "id": "pcm-035",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "coachella",
+        "sabrina-carpenter"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Which icon crashed Sabrina Carpenter's second Coachella weekend to sing \"Vogue\"?",
+      "choices": [
+        "Cher",
+        "Madonna",
+        "Janet Jackson",
+        "Britney Spears"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "They did \"Like a Prayer\" too. Short n' Sweet met Long n' Legendary.",
+      "sourceNote": "Rolling Stone, April 2026"
+    },
+    {
+      "id": "pcm-036",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "coachella",
+        "justin-bieber"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "What did Justin Bieber famously do during his Coachella headlining set?",
+      "choices": [
+        "Took song requests by fax",
+        "Played goalie in full pads",
+        "Cut a fan's hair onstage",
+        "Sang to old YouTube clips"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Millions of dollars of stage, one laptop, and somehow everyone over 25 cried.",
+      "sourceNote": "Official Charts, Dec 27 2026; Consequence, April 13 2026"
+    },
+    {
+      "id": "pcm-037",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "coachella",
+        "karol-g"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Who became the first Latina to headline Coachella?",
+      "choices": [
+        "Karol G",
+        "Rosalía",
+        "Shakira",
+        "Becky G"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "She brought a three-story cave, an all-women mariachi group and Colombia's entire supply of charisma.",
+      "sourceNote": "Rolling Stone, April 13 2026"
+    },
+    {
+      "id": "pcm-038",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "coachella",
+        "sabrina-carpenter"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "Which Oscar winner played an older Sabrina Carpenter in a seven-minute Coachella monologue?",
+      "choices": [
+        "Jessica Lange",
+        "Jane Fonda",
+        "Susan Sarandon",
+        "Helen Mirren"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The punchline was that she'd been delivering the whole thing to a drive-thru.",
+      "sourceNote": "Rolling Stone, April 15 2026"
+    },
+    {
+      "id": "pcm-039",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "coachella",
+        "cameos"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Who appeared in Sabrina Carpenter's Coachella set as a handyman fixing the lights?",
+      "choices": [
+        "Jack Black",
+        "Danny DeVito",
+        "Nick Offerman",
+        "Will Ferrell"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "He reconnected two giant plugs and muttered \"Typical Coachella,\" the most accurate review of the weekend.",
+      "sourceNote": "Rolling Stone, April 15 2026"
+    },
+    {
+      "id": "pcm-040",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "coachella",
+        "billie-eilish"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Who melted down onstage as Bieber's \"One Less Lonely Girl\" at Coachella?",
+      "choices": [
+        "Camila Cabello",
+        "Addison Rae",
+        "Billie Eilish",
+        "Olivia Rodrigo"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The Grammy-hoarding superstar dropped to her knees at least three times. You can take the girl out of the fandom...",
+      "sourceNote": "Rolling Stone, April 2026"
+    },
+    {
+      "id": "pcm-041",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "spotify",
+        "justin-bieber"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-12",
+      "prompt": "Bieber's Coachella nostalgia trip helped send which oldie into Spotify's global top five songs of 2026?",
+      "choices": [
+        "Never Say Never",
+        "Boyfriend",
+        "Sorry",
+        "Beauty and a Beat"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "A song from 2012 finished fourth in 2026. Nicki Minaj's verse aged like fine wine coolers.",
+      "sourceNote": "Spotify Newsroom, Dec 2 2026; Official Charts, Dec 27 2026"
+    },
+    {
+      "id": "pcm-042",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "drake",
+        "albums"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-05",
+      "prompt": "How many albums did Drake release on the same day in May?",
+      "choices": [
+        "Seven",
+        "Three",
+        "Five",
+        "Two"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "He dropped 43 songs at midnight, because apparently editing is for people with fewer feelings.",
+      "sourceNote": "Rolling Stone, May 15 2026"
+    },
+    {
+      "id": "pcm-043",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "drake",
+        "stunts"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Where did Drake hide the release date for Iceman?",
+      "choices": [
+        "Under the Raptors' court",
+        "Inside a giant ice sculpture",
+        "On a Zamboni's license plate",
+        "In a CN Tower elevator"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Fans attacked it with pickaxes and blowtorches, making it the first album rollout to need a safety briefing.",
+      "sourceNote": "CBC Music, May 14 2026"
+    },
+    {
+      "id": "pcm-044",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "drake",
+        "toronto"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "How did Drake's giant album stunt in downtown Toronto finally meet its end?",
+      "choices": [
+        "Kendrick fans toppled it",
+        "Firefighters hosed it down",
+        "Raccoons chewed through it",
+        "A streetcar crashed into it"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The city cited public safety, a phrase rarely needed at a listening party.",
+      "sourceNote": "CBC Music, May 14 2026; Rolling Stone, May 15 2026"
+    },
+    {
+      "id": "pcm-045",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "drake",
+        "albums"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Which of these was NOT one of Drake's three surprise-day albums?",
+      "choices": [
+        "Habibti",
+        "Best Man",
+        "Iceman",
+        "Maid of Honour"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "He released a Maid of Honour but left the groom's side completely unrepresented.",
+      "sourceNote": "Pitchfork, May 15 2026"
+    },
+    {
+      "id": "pcm-046",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "drake",
+        "billboard"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-05",
+      "prompt": "Which very real Drake song debuted at No. 1 in May?",
+      "choices": [
+        "Susan SMH",
+        "Karen LOL",
+        "Brenda BRB",
+        "Janice STFU"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "To every Janice in the room tonight: we're sorry, and also, please.",
+      "sourceNote": "Billboard, May 26 2026"
+    },
+    {
+      "id": "pcm-047",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "bts",
+        "albums"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "What did BTS title their big reunion album?",
+      "choices": [
+        "Permission to Land",
+        "Seoul Mates",
+        "Arirang",
+        "Borahae"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Named for Korea's beloved folk song, it opened with 641,000 units after nearly four years apart. ARMY kept the receipts.",
+      "sourceNote": "Wikipedia: Billboard 200 number ones of 2026; Billboard, March 25 2026"
+    },
+    {
+      "id": "pcm-048",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "bts",
+        "streaming"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Who livestreamed BTS's comeback concert from Seoul to 18.4 million viewers?",
+      "choices": [
+        "YouTube",
+        "Prime Video",
+        "Netflix",
+        "Disney+"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The streamer that once mailed DVDs now delivers all seven members at once.",
+      "sourceNote": "About Netflix, March 24 2026"
+    },
+    {
+      "id": "pcm-049",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "touring",
+        "bts"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Who had the top-grossing tour of 2026 on both Billboard's and Pollstar's year-end charts?",
+      "choices": [
+        "Bruno Mars",
+        "The Weeknd",
+        "Bad Bunny",
+        "BTS"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Pollstar had Bruno Mars just a couple million behind on a $771 million total, which is basically one parking garage.",
+      "sourceNote": "Pollstar, Dec 20 2026; Billboard Year in Touring 2026"
+    },
+    {
+      "id": "pcm-050",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "world-cup",
+        "halftime"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "Which TV character introduced Justin Bieber at the World Cup final's halftime show?",
+      "choices": [
+        "Homer Simpson",
+        "Ted Lasso",
+        "SpongeBob SquarePants",
+        "Kermit the Frog"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Jason Sudeikis put the mustache back to work, two weeks before the show itself returned.",
+      "sourceNote": "Variety, July 19 2026"
+    },
+    {
+      "id": "pcm-051",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "world-cup",
+        "muppets"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "Who joined conductor Gustavo Dudamel for \"Seven Nation Army\" at the World Cup halftime show?",
+      "choices": [
+        "The Wiggles",
+        "The Muppets",
+        "Blue Man Group",
+        "The Jonas Brothers"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Soccer purists feared a circus, and FIFA said, \"How about felt?\"",
+      "sourceNote": "Variety and Billboard, July 19 2026"
+    },
+    {
+      "id": "pcm-052",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "world-cup",
+        "wayne-rooney"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "What did Wayne Rooney call the best part of the World Cup final halftime show?",
+      "choices": [
+        "Miss Piggy",
+        "The snack break",
+        "When it finished",
+        "The fireworks"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The England legend has found his second career, and it's one-star reviews.",
+      "sourceNote": "BBC News, Dec 5 2026"
+    },
+    {
+      "id": "pcm-053",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "world-cup",
+        "shakira"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-07",
+      "prompt": "Who teamed with Shakira on the official 2026 World Cup song, \"Dai Dai\"?",
+      "choices": [
+        "Burna Boy",
+        "Wizkid",
+        "J Balvin",
+        "Pitbull"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Shakira has now soundtracked so many World Cups she should get a squad number.",
+      "sourceNote": "Billboard, July 19 2026"
+    },
+    {
+      "id": "pcm-054",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "my-chemical-romance",
+        "billboard"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "Which emo classic finally hit No. 1 in the U.S. 20 years after its release?",
+      "choices": [
+        "Riot!",
+        "Infinity on High",
+        "American Idiot",
+        "The Black Parade"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "It was the longest wait ever for a No. 1 album. When it was a young boy, its father took it to No. 2.",
+      "sourceNote": "Billboard, Nov 1 2026"
+    },
+    {
+      "id": "pcm-055",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "my-chemical-romance",
+        "trivia"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "My Chemical Romance finally hit No. 1 this fall. Which soundtrack blocked the same album 20 years earlier?",
+      "choices": [
+        "Hannah Montana",
+        "Kidz Bop 10",
+        "High School Musical",
+        "The Cheetah Girls"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Twenty years later, the emos have been avenged. She got the best of both worlds; they got a reissue.",
+      "sourceNote": "Billboard, Nov 6 2026"
+    },
+    {
+      "id": "pcm-056",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "metal",
+        "billboard"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Which metal band scored its first No. 1 album after nearly 40 years on the chart, then said it was done?",
+      "choices": [
+        "Anthrax",
+        "Judas Priest",
+        "Slayer",
+        "Megadeth"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Dave Mustaine says the self-titled record is the last. That's called leaving on a high scream.",
+      "sourceNote": "Billboard, Feb 1 2026"
+    },
+    {
+      "id": "pcm-057",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "metal",
+        "megadeth"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-01",
+      "prompt": "Which Metallica song did Megadeth record for its farewell album?",
+      "choices": [
+        "Ride the Lightning",
+        "Enter Sandman",
+        "Seek & Destroy",
+        "Master of Puppets"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Dave Mustaine co-wrote it before Metallica fired him, making this the pettiest and sweetest bonus track of 2026.",
+      "sourceNote": "Billboard, Feb 13 2026"
+    },
+    {
+      "id": "pcm-058",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "soundtracks",
+        "gta"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "Which video game produced the first game soundtrack ever to top the Billboard 200?",
+      "choices": [
+        "EA Sports FC 27",
+        "Mario Kart World",
+        "Fortnite",
+        "Grand Theft Auto VI"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Lana Del Rey, Morgan Wallen and SZA on one album: the world's least predictable carjacking.",
+      "sourceNote": "Billboard, Nov 29 2026"
+    },
+    {
+      "id": "pcm-059",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "gta",
+        "carly-rae-jepsen"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "GTA VI revived which Carly Rae Jepsen song, sending it into the UK Top 40 for the first time?",
+      "choices": [
+        "Run Away With Me",
+        "I Really Like You",
+        "Call Me Maybe",
+        "Cut to the Feeling"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It took 11 years and a fictional crime spree, but the saxophone finally got justice.",
+      "sourceNote": "Official Charts, Dec 27 2026"
+    },
+    {
+      "id": "pcm-060",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "olivia-rodrigo",
+        "albums"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "Which of these is the real title of Olivia Rodrigo's third album?",
+      "choices": [
+        "You Look Pretty Calm for a Guy I Just Keyed",
+        "I Cried at Your Party and Stayed for Cake",
+        "Sorry I Ghosted You, I Was Healing Wrong",
+        "You Seem Pretty Sad for a Girl So in Love"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "It debuted with 485,000 units and spent more weeks at No. 1 than any other album in 2026.",
+      "sourceNote": "Wikipedia: Billboard 200 number ones of 2026"
+    },
+    {
+      "id": "pcm-061",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "festivals",
+        "olivia-rodrigo"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-08",
+      "prompt": "What did Olivia Rodrigo name the all-women music festival she launched in August?",
+      "choices": [
+        "Good 4 Her Fest",
+        "Sour Patch Park",
+        "Daisy Chain Fields",
+        "Lilith Unfair"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The lineup ran from Chappell Roan to Stevie Nicks, a spectrum known as \"every mother-daughter group chat.\"",
+      "sourceNote": "Variety, June 22 2026; AP News, Aug 30 2026"
+    },
+    {
+      "id": "pcm-062",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "festivals",
+        "philanthropy"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-08",
+      "prompt": "Who matched $10 million to double the haul from Olivia Rodrigo's festival?",
+      "choices": [
+        "Melinda French Gates",
+        "Oprah Winfrey",
+        "MacKenzie Scott",
+        "Selena Gomez"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "That brought the total to $20 million for groups supporting women and girls. Good 4 them, sincerely.",
+      "sourceNote": "Variety, Aug 30 2026"
+    },
+    {
+      "id": "pcm-063",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "harry-styles",
+        "albums"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Complete the Harry Styles album title: Kiss All the Time. ____, Occasionally.",
+      "choices": [
+        "Brunch",
+        "Disco",
+        "Floss",
+        "Tango"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "It's both a chart-topping record and a completely workable New Year's resolution.",
+      "sourceNote": "Billboard, March 15 2026"
+    },
+    {
+      "id": "pcm-064",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "harry-styles",
+        "touring"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-08",
+      "prompt": "How many nights did Harry Styles book at Madison Square Garden in 2026?",
+      "choices": [
+        "75",
+        "8",
+        "30",
+        "17"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It was his only U.S. stop, so for two months Penn Station was mostly feather boas.",
+      "sourceNote": "MSG Entertainment, Aug 26 2026"
+    },
+    {
+      "id": "pcm-065",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "harry-styles",
+        "touring"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-06",
+      "prompt": "Which country-pop queen opened for Harry Styles at Wembley Stadium?",
+      "choices": [
+        "Shania Twain",
+        "Trisha Yearwood",
+        "Faith Hill",
+        "LeAnn Rimes"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Let's go, girls. All several hundred thousand of you.",
+      "sourceNote": "Live Nation tour announcement, Jan 22 2026"
+    },
+    {
+      "id": "pcm-066",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "festivals",
+        "glastonbury"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "Why was there no Glastonbury Festival in 2026?",
+      "choices": [
+        "Organizers lost the permits",
+        "The farm needed a year off",
+        "Oasis booked the same field",
+        "The stage sank in the mud"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "It was a planned fallow year so the grass could recover and the cows could reclaim the place from people named Tarquin.",
+      "sourceNote": "The Standard, June 18 2026; BBC News"
+    },
+    {
+      "id": "pcm-067",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "eurovision"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "What was the title of the winning song at Eurovision 2026?",
+      "choices": [
+        "Boomshakala",
+        "Bangaranga",
+        "Zumbalaya",
+        "Kablamova"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "DARA won by 173 points, the contest's biggest-ever margin. Nobody can define a bangaranga, but everybody felt it.",
+      "sourceNote": "Eurovision.com, May 17 2026"
+    },
+    {
+      "id": "pcm-068",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "eurovision"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Which country won Eurovision for the first time in 2026?",
+      "choices": [
+        "Croatia",
+        "Bulgaria",
+        "Australia",
+        "Romania"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "After skipping three contests, it came back and won the whole thing. We should all take more time off.",
+      "sourceNote": "Eurovision.com, May 17 2026"
+    },
+    {
+      "id": "pcm-069",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "eurovision",
+        "uk"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "How many points did the United Kingdom score at Eurovision 2026?",
+      "choices": [
+        "One",
+        "Zero",
+        "Twenty-six",
+        "Nine"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Thank you, Ukrainian jury. Members of Parliament announced they would look into it, as if it were a crime scene.",
+      "sourceNote": "BBC News, May 17 and Dec 5 2026"
+    },
+    {
+      "id": "pcm-070",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "eurovision",
+        "uk"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "Under what name did the UK's last-place 2026 Eurovision act perform?",
+      "choices": [
+        "Look Mum No Computer",
+        "Sorry Nan No Signal",
+        "Cheers Dave No Worries",
+        "Please Sir No Encore"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The song was \"Eins, Zwei, Drei,\" which is three numbers and therefore two more than it scored.",
+      "sourceNote": "BBC News, May 17 2026"
+    },
+    {
+      "id": "pcm-071",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "uk-charts",
+        "robbie-williams"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "In January, Robbie Williams passed which act for the most UK No. 1 albums ever?",
+      "choices": [
+        "ABBA",
+        "Queen",
+        "The Beatles",
+        "The Rolling Stones"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The record-breaker was called BRITPOP. Liverpool has asked for a recount.",
+      "sourceNote": "Official Charts, Dec 27 2026"
+    },
+    {
+      "id": "pcm-072",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "uk-charts",
+        "christmas"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-12",
+      "prompt": "Which Irish singer helped Elton John take \"Step Into Christmas\" to UK No. 1, 53 years after its release?",
+      "choices": [
+        "Sharon Corr",
+        "Hozier",
+        "CMAT",
+        "Dermot Kennedy"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "That's the longest-ever journey to the top of the UK singles chart. Santa's been carrying that one since 1973.",
+      "sourceNote": "Official Charts, Dec 27 2026"
+    },
+    {
+      "id": "pcm-073",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "uk-charts",
+        "christmas"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "Which song became the UK's Christmas No. 1 for a record third time in 2026?",
+      "choices": [
+        "Last Christmas",
+        "Driving Home for Christmas",
+        "Fairytale of New York",
+        "Merry Xmas Everybody"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Last Christmas, they gave it the chart. The very next year... Well, actually, they skipped a year.",
+      "sourceNote": "Official Charts, Dec 27 2026"
+    },
+    {
+      "id": "pcm-074",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "uk-charts",
+        "records"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-07",
+      "prompt": "Which duet broke a 73-year-old record to become the UK's longest-running No. 1 single?",
+      "choices": [
+        "Raindance",
+        "Babydoll",
+        "Rein Me In",
+        "Stateside"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Sam Fender and Olivia Dean dethroned Frankie Laine's 1953 run, devastating the nation's 90-year-olds.",
+      "sourceNote": "Official Charts, Dec 27 2026"
+    },
+    {
+      "id": "pcm-075",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "spotify",
+        "bad-bunny"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "Who was Spotify's most-streamed artist in the world for a record fifth time in 2026?",
+      "choices": [
+        "Bad Bunny",
+        "Taylor Swift",
+        "The Weeknd",
+        "Drake"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "He pulled 19.5 billion streams, and at least a few were your aunt learning the choreography.",
+      "sourceNote": "Spotify Newsroom, Dec 2 2026"
+    },
+    {
+      "id": "pcm-076",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "spotify",
+        "djo"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Spotify's No. 1 global song of 2026, \"End of Beginning,\" is by which Stranger Things star?",
+      "choices": [
+        "Finn Wolfhard",
+        "Gaten Matarazzo",
+        "Charlie Heaton",
+        "Joe Keery"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "He records as Djo. Steve Harrington went from babysitter to the biggest song on Earth.",
+      "sourceNote": "Spotify Newsroom, Dec 2 2026"
+    },
+    {
+      "id": "pcm-077",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "kelly-clarkson",
+        "feuds"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-10",
+      "prompt": "Kelly Clarkson feuded with a Brooklyn shop in October over what item?",
+      "choices": [
+        "A vintage pinball machine",
+        "A six-foot nutcracker",
+        "A singing mechanical bird",
+        "A haunted accordion"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The bird's name is Molly, there was security footage, and it was the best news week of the year.",
+      "sourceNote": "NBC News, Oct 14 2026; RNZ timeline"
+    },
+    {
+      "id": "pcm-078",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "kelly-clarkson",
+        "feuds"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "The $15,000 item at the center of Kelly Clarkson's shop feud was jokingly repriced at what?",
+      "choices": [
+        "$16,000",
+        "$150,000",
+        "$15 million",
+        "$1 billion"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "\"Due to popular demand,\" said the owner, who understands both magic tricks and markets.",
+      "sourceNote": "RNZ timeline, Nov 3 2026; NBC News, Oct 14 2026"
+    },
+    {
+      "id": "pcm-079",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "kelly-clarkson",
+        "movies"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "Kelly Clarkson said a Brooklyn shop treated her like the lead character in which movie?",
+      "choices": [
+        "Confessions of a Shopaholic",
+        "Pretty Woman",
+        "Mean Girls",
+        "Clueless"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The visit lasted four minutes and 50 seconds. Big mistake. Big. Huge.",
+      "sourceNote": "RNZ timeline, Nov 3 2026"
+    },
+    {
+      "id": "pcm-080",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "coachella",
+        "katy-perry"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Which former world leader was photographed eating noodles on a curb at Coachella?",
+      "choices": [
+        "Boris Johnson",
+        "Justin Trudeau",
+        "Barack Obama",
+        "David Cameron"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "He was there with girlfriend Katy Perry, in a backwards cap. Canada needed a minute.",
+      "sourceNote": "BuzzFeed, June 17 2026; Glamour, April 12 2026"
+    },
+    {
+      "id": "pcm-081",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "beckhams",
+        "feuds"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "Brooklyn Beckham's viral January statement accused which relative of dancing \"inappropriately\" at his wedding?",
+      "choices": [
+        "Romeo Beckham",
+        "Cruz Beckham",
+        "David Beckham",
+        "Victoria Beckham"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "She kept a dignified silence, which is a very Posh way to handle a million memes.",
+      "sourceNote": "BBC News, Dec 5 2026"
+    },
+    {
+      "id": "pcm-082",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "met-gala",
+        "beyonce"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Beyoncé returned to the Met Gala after 10 years dressed as what?",
+      "choices": [
+        "A gilded birdcage",
+        "A melting candle",
+        "A marble statue",
+        "A glittering skeleton"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Only she could make everyone jealous of someone's actual bones.",
+      "sourceNote": "CNN, May 4 2026"
+    },
+    {
+      "id": "pcm-083",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "met-gala",
+        "eileen-gu"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "What did skier Eileen Gu's Met Gala dress do on the red carpet?",
+      "choices": [
+        "Blew real bubbles",
+        "Unfolded into skis",
+        "Played her own anthem",
+        "Changed color with heat"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It carried 15,000 glass bubbles plus live ones, which makes it half couture and half toddler party.",
+      "sourceNote": "HELLO! Magazine, May 4 2026"
+    },
+    {
+      "id": "pcm-084",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "touring",
+        "slang"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "What did music fans mean by \"blue dot fever\" in 2026?",
+      "choices": [
+        "Tours with unsold seats",
+        "Festival glow-stick rashes",
+        "Phones blocking the stage",
+        "Obsession with BTS lightsticks"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Named for the empty seats on Ticketmaster maps, it's the only fever you can diagnose by zooming in on Section 304.",
+      "sourceNote": "Digital Music News, May 6 2026"
+    },
+    {
+      "id": "pcm-085",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "rock-hall",
+        "rick-rubin"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "How did the Red Hot Chili Peppers honor Rick Rubin at the Rock Hall ceremony?",
+      "choices": [
+        "Performed while lying down",
+        "Wore long wigs and beards",
+        "Wore only tube socks",
+        "Meditated for a full minute"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Four Rick Rubins played \"Give It Away\" to one real Rick Rubin, who presumably told them to remove the bass.",
+      "sourceNote": "Billboard, 2026 Rock Hall ceremony recap"
+    },
+    {
+      "id": "pcm-086",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "mercury-prize",
+        "raye"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-10",
+      "prompt": "Who won the 2026 Mercury Prize?",
+      "choices": [
+        "Fontaines D.C.",
+        "Wolf Alice",
+        "RAYE",
+        "PinkPantheress"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The album is titled This Music May Contain Hope, a genuinely shocking ingredient for 2026.",
+      "sourceNote": "Official Charts, Dec 27 2026"
+    },
+    {
+      "id": "pcm-087",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "charli-xcx",
+        "soundtracks"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Who followed a neon-green era by making the Wuthering Heights album?",
+      "choices": [
+        "Troye Sivan",
+        "Charli xcx",
+        "Billie Eilish",
+        "Lorde"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "From Brat summer to brooding-on-a-moor winter in under two years.",
+      "sourceNote": "Official Charts, Dec 27 2026; Deadline, Feb 13 2026"
+    },
+    {
+      "id": "pcm-088",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "katseye",
+        "girl-groups"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Which group gave 2026 a song called \"Hootie Frutti\"?",
+      "choices": [
+        "Katseye",
+        "Twice",
+        "Blackpink",
+        "Le Sserafim"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "They were also Spotify's first Global Breakthrough Artist, so laugh all you want while you hum it.",
+      "sourceNote": "Official Charts, Dec 27 2026; Spotify Newsroom, Dec 2 2026"
+    },
+    {
+      "id": "pcm-089",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "brit-awards"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-02",
+      "prompt": "Which city hosted the first BRIT Awards ever held outside London?",
+      "choices": [
+        "Manchester",
+        "Glasgow",
+        "Birmingham",
+        "Liverpool"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It only took them a few decades to notice where Oasis came from.",
+      "sourceNote": "Official Charts, Dec 27 2026"
+    },
+    {
+      "id": "pcm-090",
+      "categoryId": "pop-culture-music",
+      "tags": [
+        "viral",
+        "nostalgia"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "Which year did the internet decide 2026 was the sequel to?",
+      "choices": [
+        "1999",
+        "2006",
+        "2012",
+        "2016"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The dog filter, skinny jeans and the Mannequin Challenge all came back. Nobody asked your knees.",
+      "sourceNote": "The Hollywood Reporter, Dec 21 2026"
+    }
+  ]
+}
