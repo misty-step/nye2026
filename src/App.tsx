@@ -3,8 +3,9 @@ import { normalizeRoomCode, useGuestCredential, useWakeLock } from "@parlor/reac
 import { useCallback, useEffect, useRef, useState } from "react";
 import { CHEER_FACES } from "../shared/protocol";
 import { api } from "./api";
+import { mountFeel } from "./feel";
 import { Fx, fx } from "./fx";
-import { play, useMedia } from "./kit";
+import { cue, play, useMedia } from "./kit";
 import { Home } from "./screens/Home";
 import { Phone } from "./screens/Phone";
 import { Stage } from "./screens/Stage";
@@ -29,6 +30,7 @@ export function App() {
     const mounted = (toast.current = mountToast(toastHost.current!, { duration: 4_500 }));
     return () => { mounted.destroy(); toastHost.current?.replaceChildren(); };
   }, []);
+  useEffect(mountFeel, []);
   const notice = useCallback((message: string) => toast.current?.show(message), []);
   const go = useCallback((path: string) => {
     history.pushState(null, "", path);
@@ -63,7 +65,8 @@ function RoomPage({ code, screen, token, go, notice, onExpired }: {
     const key = next.current++;
     setCheers((now) => [...now.slice(-14), { ...message, key, x: 6 + Math.random() * 84 }]);
     window.setTimeout(() => setCheers((now) => now.filter((cheer) => cheer.key !== key)), 2_600);
-    play("tap", { i: 5 + (key % 5), v: 0.5 });
+    if (message.kind === "clink") cue.clink(key); else play("tap", { i: 5 + (key % 5), v: 0.5 });
+    if (message.kind === "fire") fx.gold(innerWidth * (0.1 + Math.random() * 0.8), innerHeight * 0.9, 24, 0.9);
     if (message.kind === "confetti") fx.confetti(26);
   }, []);
   const { view, line, fatal, send } = useRoom({ code, token, screen, onCheer, onNotice: notice, onExpired });
@@ -75,9 +78,9 @@ function RoomPage({ code, screen, token, go, notice, onExpired }: {
     return (
       <main className="middle">
         <img src={corkerFlat} alt="" width="200" />
-        <h1 className="headline">No party here.</h1>
-        <p className="lede">Room {code} isn’t open. Check the code on the TV, or start your own.</p>
-        <Button kind="gold" big onClick={() => go("/")}>Enter another code</Button>
+        <h1 className="headline">No party at {code}.</h1>
+        <p className="lede">Check the four letters on the TV, or open a room of your own.</p>
+        <Button kind="gold" big onClick={() => go("/")}>Back to the front door</Button>
       </main>
     );
   }
@@ -86,7 +89,7 @@ function RoomPage({ code, screen, token, go, notice, onExpired }: {
   return (
     <>
       {big ? <Stage view={view} send={send} go={go} /> : <Phone view={view} send={send} go={go} />}
-      {line === "lost" && <p className="lost" role="status">Reconnecting…</p>}
+      {line === "lost" && <p className="lost" role="status">Reconnecting. Your score is safe.</p>}
       <div className="cheers" data-big={big || undefined} aria-hidden="true">
         {cheers.map((cheer) => (
           <span key={cheer.key} style={{ left: `${cheer.x}%` }}><i>{CHEER_FACES[cheer.kind].face}</i>{big && <small>{cheer.name}</small>}</span>

@@ -59,7 +59,7 @@ export default {
         randomBytes: letterBytes,
         isAvailable: (candidate) => room(candidate).claim(candidate, guest),
       });
-      return code.ok ? json({ code: code.value }, 201) : json({ error: "No free rooms. Try again." }, 503);
+      return code.ok ? json({ code: code.value }, 201) : json({ error: "Every room is taken. Try again in a second." }, 503);
     }
 
     const match = url.pathname.match(/^\/api\/rooms\/([^/]+)(\/ws)?$/);
@@ -68,7 +68,7 @@ export default {
       if (!code.ok) return json({ error: "Room codes are four letters." }, 400);
       if (match[2]) return room(code.value).fetch(request);
       const found = await room(code.value).peek();
-      return found ? json(found) : json({ error: "No room has that code." }, 404);
+      return found ? json(found) : json({ error: "No party has that code. Check the TV." }, 404);
     }
     return json({ error: "Not found" }, 404);
   },

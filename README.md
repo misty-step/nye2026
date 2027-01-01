@@ -24,6 +24,7 @@ Drop any pack that fits `schema/question-pack.schema.json` into `data/questions/
 
 ## How it plays
 
+- **Thirteen categories.** All of them play until you tap one. Tap more to add them, or use Select all, Clear and Flip. The count of fresh questions follows every tap.
 - **Free-for-all or teams.** A team scores the average of its members, so uneven teams stay fair.
 - **Scoring.** 500 for a right answer, up to 500 more for speed, and 10% more for each right answer in a row, up to 50%.
 - **The Final Countdown.** Bet up to every point you have on the last question.
@@ -53,6 +54,9 @@ pnpm playthrough teams     # create, join, rename, auto-balance, remix
 pnpm playthrough deck      # rematches until the deck is dry
 pnpm playthrough handoff   # a phone drops out, then the TV goes dark
 pnpm playthrough crowd     # a full room of 24
+pnpm playthrough roster    # 2 to 24 players in 2 to 6 teams, all on the TV
+pnpm playthrough rack      # picking categories, on the TV and on a phone
+pnpm playthrough fit       # every question in the bank on seven screens, measured for clipping
 ```
 
-Set `PW_CHANNEL=chrome` to use the Chrome you already have.
+`MOTION=reduce` plays with reduced motion. `EVIDENCE=some/dir` saves the screenshots elsewhere. Set `PW_CHANNEL=chrome` to use the Chrome you already have.

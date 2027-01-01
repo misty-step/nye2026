@@ -94,6 +94,8 @@ interface Room {
   wagers: Record<string, number>;
   results: Record<string, Result>;
   fastestId: string | null;
+  /** Missing in rooms opened before this was kept. */
+  fastestMs?: number | null;
   seen: string[];
   touchedAt: number;
 }
@@ -187,13 +189,13 @@ export class TriviaRoom extends DurableObject<Env> {
     if (message === null || typeof message !== "object") return;
     const room = this.room;
     if (!room) {
-      return this.send(ws, { t: "error", code: "gone", message: "That room has closed.", fatal: true });
+      return this.send(ws, { t: "error", code: "gone", message: "This room has closed. Start a new one.", fatal: true });
     }
     try {
       if (message.t === "hello") await this.hello(ws, room, message);
       else {
         const seat = seatOf(ws);
-        if (!seat) return this.send(ws, { t: "error", code: "auth", message: "Say hello first.", fatal: true });
+        if (!seat) return this.send(ws, { t: "error", code: "auth", message: "This phone lost its seat. Refresh to sit back down.", fatal: true });
         if (message.t === "cheer") return this.cheer(room, seat, message.kind);
         this.touch(ws, seat);
         this.act(room, seat.id, message);
@@ -288,10 +290,10 @@ export class TriviaRoom extends DurableObject<Env> {
     const player = room.players.find((candidate) => candidate.id === id);
     const host = room.hostId === id;
     const hostOnly = () => {
-      if (!host) throw new Refusal("host", "Only the host can do that.");
+      if (!host) throw new Refusal("host", "Only the host can do that. It’s their bottle.");
     };
     const lobbyOnly = () => {
-      if (room.phase !== "lobby") throw new Refusal("phase", "That has to wait for the lobby.");
+      if (room.phase !== "lobby") throw new Refusal("phase", "Hold that until this game is over.");
     };
     switch (message.t) {
       case "join":
@@ -325,14 +327,14 @@ export class TriviaRoom extends DurableObject<Env> {
         return;
       case "team.rename": {
         const team = room.teams.find((candidate) => candidate.id === message.id);
-        if (!team || (!host && player?.teamId !== team.id)) throw new Refusal("team", "Only that team can rename itself.");
+        if (!team || (!host && player?.teamId !== team.id)) throw new Refusal("team", "Only people on that team can rename it.");
         team.name = cleanTeamName(message.name) ?? team.name;
         return;
       }
       case "team.remove":
         hostOnly();
         lobbyOnly();
-        if (room.teams.length <= 2) throw new Refusal("team", "Team Play needs at least two teams.");
+        if (room.teams.length <= 2) throw new Refusal("team", "Keep at least two teams. Somebody has to lose.");
         room.teams = room.teams.filter((team) => team.id !== message.id);
         for (const member of room.players) if (member.teamId === message.id) member.teamId = null;
         return this.seatTeams(room);
@@ -392,7 +394,7 @@ export class TriviaRoom extends DurableObject<Env> {
   }
 
   private seat(room: Room, id: string, name: string) {
-    if (room.players.length >= MAX_PLAYERS) throw new Refusal("full", `This room is full at ${MAX_PLAYERS} players.`);
+    if (room.players.length >= MAX_PLAYERS) throw new Refusal("full", `This room is full at ${MAX_PLAYERS}. Share a phone with someone.`);
     // Parlor rooms stop at 12 seats and a New Year's party may not, so count seats here.
     const taken = new Set(room.players.map((player) => player.seat));
     let seat = 0;
@@ -437,7 +439,7 @@ export class TriviaRoom extends DurableObject<Env> {
   // ---- Teams ---------------------------------------------------------------
 
   private addTeam(room: Room, name?: string): Team {
-    if (room.teams.length >= MAX_TEAMS) throw new Refusal("team", `${MAX_TEAMS} teams is the limit.`);
+    if (room.teams.length >= MAX_TEAMS) throw new Refusal("team", `${MAX_TEAMS} teams is the limit. Join one of these.`);
     const used = new Set(room.teams.map((team) => team.name));
     const hues = new Set(room.teams.map((team) => team.hue));
     let hue = 0;
@@ -472,16 +474,16 @@ export class TriviaRoom extends DurableObject<Env> {
   private isFinal = (room: Room) => room.index === room.deck.length - 1;
 
   private start(room: Room) {
-    if (room.players.length === 0) throw new Refusal("empty", "You need at least one player.");
+    if (room.players.length === 0) throw new Refusal("empty", "Nobody’s in yet. Get one phone in first.");
     if (room.settings.mode === "teams") {
       this.seatTeams(room);
       const filled = new Set(room.players.map((player) => player.teamId));
-      if (filled.size < 2) throw new Refusal("team", "Team Play needs players on at least two teams.");
+      if (filled.size < 2) throw new Refusal("team", "Put someone on a second team first.");
       // An empty team would sit at zero on the board all game.
       room.teams = room.teams.filter((team) => filled.has(team.id));
     }
     const deck = dealGame(room.settings.categories, new Set(room.seen), room.settings.count);
-    if (deck.length === 0) throw new Refusal("dry", "You’ve finished every question here. Add a category or refill the deck.");
+    if (deck.length === 0) throw new Refusal("dry", "You’ve finished every question here. Add a category, or refill the deck.");
     room.deck = deck;
     room.index = 0;
     room.game += 1;
@@ -500,6 +502,7 @@ export class TriviaRoom extends DurableObject<Env> {
     room.results = {};
     room.choices = [];
     room.fastestId = null;
+    room.fastestMs = null;
   }
   private enter(room: Room, phase: Phase, lasts: number | null) {
     const now = Date.now();
@@ -585,6 +588,7 @@ export class TriviaRoom extends DurableObject<Env> {
       if (correct && answer.at < fastest) {
         fastest = answer.at;
         room.fastestId = player.id;
+        room.fastestMs = Math.max(0, answer.at - room.phaseStartedAt);
       }
       const scored = scoreAnswer({
         correct,
@@ -766,6 +770,7 @@ export class TriviaRoom extends DurableObject<Env> {
         source: question.sourceNote,
         month: question.month,
         fastestId: room.fastestId,
+        fastestMs: room.fastestMs ?? null,
       } : null,
       answered: players.filter((player) => player.locked).length,
       expected: players.filter((player) => player.locked || player.presence === "present").length,

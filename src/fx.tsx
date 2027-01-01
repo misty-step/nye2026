@@ -2,9 +2,9 @@ import { mountStage } from "@misty-step/manaburn";
 import { useEffect, useRef } from "react";
 import { quiet } from "./kit";
 
-/** Everything loose in the room: fizz, foam and confetti, on one Manaburn stage. */
+/** Everything loose in the room: fizz, foam, gold leaf and confetti, on one Manaburn stage. */
 interface Bit {
-  kind: "fizz" | "foam" | "paper";
+  kind: "fizz" | "foam" | "paper" | "gold";
   x: number; y: number; vx: number; vy: number;
   size: number; spin: number; angle: number; life: number; age: number; ink: number;
 }
@@ -26,6 +26,24 @@ export const fx = {
     for (let i = 0; i < 70 * strength; i++) {
       const angle = -Math.PI / 2 + between(-0.75, 0.75), speed = between(260, 980) * (0.7 + strength * 0.3);
       add({ kind: "foam", x, y, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed, size: between(3, 11), spin: 0, life: between(0.7, 1.7), ink: Math.random() < 0.7 ? 4 : 0 });
+    }
+    wake();
+  },
+  /** Gold leaf, thrown from a point. It bursts, stalls in the air, then drifts down turning in the light. */
+  gold(x: number, y: number, amount = 60, reach = 1) {
+    if (quiet()) return;
+    for (let i = 0; i < amount; i++) {
+      const angle = between(0, 6.28), speed = between(120, 880) * reach;
+      add({ kind: "gold", x, y, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed - 220 * reach, size: between(2, 6.5), spin: between(5, 13), life: between(1.1, 2.6), ink: i % 4 ? 0 : 4 });
+    }
+    wake();
+  },
+  /** A little foam forced past the cork while it still holds. */
+  spit(x: number, y: number, strength: number) {
+    if (quiet()) return;
+    for (let i = 0; i < 3 + strength * 2; i++) {
+      const side = i % 2 ? 1 : -1;
+      add({ kind: "foam", x: x + side * between(6, 16), y, vx: side * between(50, 130 + strength * 30), vy: -between(60, 190 + strength * 40), size: between(2, 5), spin: 0, life: between(0.35, 0.7), ink: 4 });
     }
     wake();
   },
@@ -74,10 +92,11 @@ function Layer({ side }: { side: keyof typeof layers }) {
           const bit = bits[i]!;
           bit.age += dt;
           if (bit.kind === "paper") { bit.vx *= 1 - 1.5 * dt; bit.vy += (bit.vy > 0 ? 260 : 900) * dt; bit.vy = Math.min(bit.vy, 190); bit.x += Math.sin(bit.age * 3 + bit.angle) * 40 * dt; }
+          if (bit.kind === "gold") { bit.vx *= 1 - 3.1 * dt; bit.vy = bit.vy * (1 - 3.1 * dt) + 330 * dt; }
           if (bit.kind === "foam") { bit.vy += 1_500 * dt; bit.vx *= 1 - 0.9 * dt; }
           bit.x += bit.vx * dt + (bit.kind === "fizz" ? Math.sin(bit.age * bit.spin + bit.angle) * 10 * dt : 0);
           bit.y += bit.vy * dt;
-          bit.angle += bit.kind === "paper" ? bit.spin * dt : 0;
+          bit.angle += bit.kind === "paper" || bit.kind === "gold" ? bit.spin * dt : 0;
           if (bit.age > bit.life || bit.y < -20 || (bit.vy > 0 && bit.y > height + 20)) { bits.splice(i, 1); continue; }
           const fade = Math.min(1, (bit.life - bit.age) * 2.5);
           ctx.fillStyle = ctx.strokeStyle = inks[bit.ink]!;
@@ -88,6 +107,14 @@ function Layer({ side }: { side: keyof typeof layers }) {
           } else if (bit.kind === "foam") {
             ctx.globalAlpha = fade;
             ctx.beginPath(); ctx.arc(bit.x, bit.y, bit.size * (0.5 + 0.5 * fade), 0, 6.29); ctx.fill();
+          } else if (bit.kind === "gold") {
+            // A flake is widest when it faces you, and that is when it shines.
+            const face = Math.abs(Math.cos(bit.angle));
+            ctx.globalAlpha = fade * (0.35 + 0.65 * face);
+            ctx.beginPath();
+            ctx.moveTo(bit.x, bit.y - bit.size); ctx.lineTo(bit.x + bit.size * 0.75 * face + 0.4, bit.y);
+            ctx.lineTo(bit.x, bit.y + bit.size); ctx.lineTo(bit.x - bit.size * 0.75 * face - 0.4, bit.y);
+            ctx.fill();
           } else {
             ctx.globalAlpha = fade;
             ctx.save(); ctx.translate(bit.x, bit.y); ctx.rotate(bit.angle); ctx.scale(1, Math.cos(bit.age * 7 + bit.size));

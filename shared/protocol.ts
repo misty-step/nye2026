@@ -117,6 +117,8 @@ export interface RevealView {
   source: string;
   month: string;
   fastestId: string | null;
+  /** How long the quickest right answer took. */
+  fastestMs: number | null;
 }
 
 export interface YouView {

@@ -80,10 +80,10 @@ export function HouseControls() {
 }
 
 /** A score that rolls to its new value on a spring. */
-export function Count({ value, from = value }: { value: number; from?: number }) {
+export function Count({ value, from = value, signed = false }: { value: number; from?: number; /** Show a plus or a minus. */ signed?: boolean }) {
   const node = useRef<HTMLSpanElement>(null), shown = useRef(from);
   useEffect(() => {
-    const write = (n: number) => { shown.current = n; if (node.current) node.current.textContent = Math.round(n).toLocaleString("en-US"); };
+    const write = (n: number) => { shown.current = n; if (node.current) node.current.textContent = format(n, signed); };
     if (quiet() || shown.current === value) return write(value);
     const spring = springFromRatio(60, 1, shown.current);
     spring.t = value;
@@ -95,8 +95,9 @@ export function Count({ value, from = value }: { value: number; from?: number })
     runSprings(run);
     return () => cancelSpringTask(run);
   }, [value]);
-  return <span ref={node} className="mb-figures">{Math.round(from).toLocaleString("en-US")}</span>;
+  return <span ref={node} className="mb-figures">{format(from, signed)}</span>;
 }
+const format = (n: number, signed: boolean) => (signed ? points(Math.round(n)) : Math.round(n).toLocaleString("en-US"));
 
 export const ordinal = (n: number) => {
   const tail = n % 100 > 10 && n % 100 < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] ?? "th";

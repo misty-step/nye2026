@@ -14,8 +14,19 @@ export const cue = {
   /** Notes climb as the pressure does. */
   tick: (secondsLeft: number) => play("tap", { i: 8 - Math.min(5, secondsLeft), v: 0.9 }),
   lock: () => play("confirm", { v: 1.1 }),
+  /** Two rims touch: a bright pair of notes, a hair apart. Each one in a row rings a step higher. */
+  clink(step = 0) {
+    play("tap", { i: 9 + (step % 6), v: 0.6, pan: -0.3 });
+    later(34, () => play("tap", { i: 12 + (step % 6), v: 0.42, pan: 0.3 }));
+  },
+  /** A cork landing on the table, for someone walking in. */
+  arrive: (step = 0) => { play("settle", { v: 0.8 }); later(60, () => play("tap", { i: 5 + (step % 6), v: 0.6 })); },
+  /** Drumroll: quiet and slow, then neither. Fills `ms`. */
+  roll(ms: number) {
+    for (let n = 0; n < 16; n++) later(ms * (1 - (1 - n / 16) ** 1.7), () => play("settle", { v: 0.35 + n * 0.05 }));
+  },
   pop() {
-    play("settle", { v: 1.2 });
+    play("settle", { v: 1.2, semis: -5 });
     later(70, () => play("tap", { i: 10, v: 1.1 }));
     later(150, () => play("chime", { v: 1.1 }));
     pour(1_100);

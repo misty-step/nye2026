@@ -107,7 +107,7 @@ export function useRoom({ code, token, screen, onCheer, onNotice, onExpired }: {
     const ws = socket.current;
     if (ws?.readyState === WebSocket.OPEN) ws.send(JSON.stringify(message));
     else {
-      handlers.current.onNotice("Reconnecting. Try that again in a second.");
+      handlers.current.onNotice("You dropped off for a second. Try that again.");
       redial.current();
     }
   }, []);

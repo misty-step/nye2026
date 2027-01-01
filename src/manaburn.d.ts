@@ -29,8 +29,10 @@ declare module "@misty-step/manaburn" {
   export function shake(node: Element, options?: { distance?: number; duration?: number }): Animation | null;
   export function spark(node: Element, options?: { count?: number; spread?: number; duration?: number }): Promise<unknown> | null;
   export function stagger(nodes: Iterable<Element>, options?: { gap?: number; distance?: number; duration?: number }): Animation[];
-  export interface Spring { x: number; t: number }
+  export interface Spring { k: number; c: number; x: number; v: number; t: number }
   export function springFromRatio(k: number, zeta: number, x?: number): Spring;
+  export function tuneSpring(spring: Spring, k: number, zeta: number): void;
+  export function snapSpring(spring: Spring, to: number): void;
   export function stepSpring(spring: Spring, dt: number): boolean;
   export function runSprings(task: (dt: number) => boolean): void;
   export function cancelSpringTask(task: (dt: number) => boolean): void;

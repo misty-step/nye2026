@@ -3,7 +3,7 @@ export async function api<T>(path: string, body?: unknown): Promise<T> {
     method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body),
   });
   const result = (await response.json()) as T & { error?: string };
-  if (!response.ok) throw new Error(result.error ?? "Something went wrong. Try again.");
+  if (!response.ok) throw new Error(result.error ?? "That didn’t pour. Try again.");
   return result;
 }
 
