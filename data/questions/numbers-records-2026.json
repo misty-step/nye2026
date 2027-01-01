@@ -1,0 +1,688 @@
+{
+  "categoryId": "numbers-records-2026",
+  "categoryName": "2026 By The Numbers",
+  "accentIcon": "hash",
+  "tagline": "World records, milestone anniversaries, box office & wild 2026 stats",
+  "questions": [
+    {
+      "id": "num-001",
+      "categoryId": "numbers-records-2026",
+      "tags": ["movies", "box-office", "marvel"],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "Approximately how much did 'Spider-Man: Brand New Day' gross worldwide in 2026 to finish as the year's highest-grossing movie?",
+      "choices": [
+        "$1.84 billion",
+        "$2.18 billion",
+        "$2.54 billion",
+        "$2.92 billion"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It hauled in roughly $2.541 billion worldwide, climbing to #3 on the all-time global box-office chart behind only Avatar and Avengers: Endgame.",
+      "sourceNote": "Box office trackers / Wikipedia 2026 film chart"
+    },
+    {
+      "id": "num-002",
+      "categoryId": "numbers-records-2026",
+      "tags": ["movies", "box-office", "records"],
+      "difficulty": "spicy",
+      "month2026": "2026-07",
+      "prompt": "How much did 'Spider-Man: Brand New Day' earn domestically in North America to unseat 'Star Wars: The Force Awakens' as the all-time #1 film?",
+      "choices": [
+        "$968 million",
+        "$912 million",
+        "$1.04 billion",
+        "$889 million"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Boosted by holiday and extended cuts, it reached roughly $968 million in North America—topping The Force Awakens' longtime domestic crown.",
+      "sourceNote": "Media Play News / 2026 domestic box office reports"
+    },
+    {
+      "id": "num-003",
+      "categoryId": "numbers-records-2026",
+      "tags": ["movies", "box-office", "records"],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "In December 2026, 'Avengers: Doomsday' tied 'Spider-Man: Brand New Day' as the fastest movie ever to hit $700 million domestically—how many days did it take?",
+      "choices": [
+        "10 days",
+        "13 days",
+        "16 days",
+        "19 days"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Both Marvel blockbusters blitzed past $700 million in North America in just 13 days flat.",
+      "sourceNote": "Media Play News / December 2026 box office"
+    },
+    {
+      "id": "num-004",
+      "categoryId": "numbers-records-2026",
+      "tags": ["movies", "box-office", "nolan"],
+      "difficulty": "spicy",
+      "month2026": "2026-07",
+      "prompt": "Approximately how much did Christopher Nolan's epic 'The Odyssey' gross worldwide to become Universal's biggest film ever?",
+      "choices": [
+        "$1.28 billion",
+        "$1.49 billion",
+        "$1.64 billion",
+        "$1.81 billion"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Nolan's adaptation sailed to roughly $1.81 billion globally—ranking second only to Spider-Man: Brand New Day among 2026 releases.",
+      "sourceNote": "Wikipedia / 2026 worldwide box office"
+    },
+    {
+      "id": "num-005",
+      "categoryId": "numbers-records-2026",
+      "tags": ["oscars", "movies", "records"],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "At the 98th Academy Awards in March 2026, Ryan Coogler's 'Sinners' set an all-time Oscar record with how many nominations?",
+      "choices": [
+        "13 nominations",
+        "14 nominations",
+        "15 nominations",
+        "16 nominations"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Sinners racked up a record-shattering 16 Oscar nominations and converted 4 into wins, including Michael B. Jordan for Best Actor.",
+      "sourceNote": "Academy Awards (oscars.org), March 15, 2026"
+    },
+    {
+      "id": "num-006",
+      "categoryId": "numbers-records-2026",
+      "tags": ["oscars", "movies"],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "How many Oscars did Paul Thomas Anderson's Best Picture winner 'One Battle After Another' take home at the 98th Academy Awards?",
+      "choices": [
+        "6 Oscars",
+        "4 Oscars",
+        "8 Oscars",
+        "5 Oscars"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It swept 6 statues to lead the night, including Best Picture, Best Director, and the Academy's inaugural Best Casting award.",
+      "sourceNote": "Academy Awards (oscars.org), March 15, 2026"
+    },
+    {
+      "id": "num-007",
+      "categoryId": "numbers-records-2026",
+      "tags": ["gaming", "gta", "records"],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "When 'Grand Theft Auto VI' launched on November 19, 2026, how much did it generate in retail sales on Day One alone?",
+      "choices": [
+        "$1.95 billion",
+        "$2.64 billion",
+        "$3.79 billion",
+        "$4.42 billion"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "GTA VI detonated for an unprecedented $3.79 billion in single-day sales—beating the entire global theatrical run of every movie in 2026.",
+      "sourceNote": "Take-Two Interactive release reports, Nov 2026"
+    },
+    {
+      "id": "num-008",
+      "categoryId": "numbers-records-2026",
+      "tags": ["music", "grammys", "records"],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "After winning 5 trophies at the 68th Grammy Awards in February 2026, how many career Grammys did Kendrick Lamar hold to pass Jay-Z as hip-hop's all-time leader?",
+      "choices": [
+        "24 Grammys",
+        "27 Grammys",
+        "30 Grammys",
+        "32 Grammys"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Winning 5 out of 9 nominations lifted Kendrick Lamar to 27 career Grammys, edging past Jay-Z's mark of 25.",
+      "sourceNote": "Recording Academy (grammy.com), Feb 1, 2026"
+    },
+    {
+      "id": "num-009",
+      "categoryId": "numbers-records-2026",
+      "tags": ["music", "billboard", "records"],
+      "difficulty": "spicy",
+      "month2026": "2026-09",
+      "prompt": "In 2026, Ella Langley's 'Choosin' Texas' broke the all-time Billboard Hot 100 record for most cumulative weeks at #1—how many weeks did it log?",
+      "choices": [
+        "24 weeks",
+        "27 weeks",
+        "30 weeks",
+        "34 weeks"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "After passing Mariah Carey's 22-week mark in September, it stretched its historic Hot 100 reign to 30 non-consecutive weeks at #1.",
+      "sourceNote": "Billboard Hot 100 chart records, 2026"
+    },
+    {
+      "id": "num-010",
+      "categoryId": "numbers-records-2026",
+      "tags": ["music", "spotify", "records"],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "In Spotify Wrapped 2026, Bad Bunny became the first artist ever named Global Top Artist how many times?",
+      "choices": [
+        "5 times",
+        "3 times",
+        "4 times",
+        "6 times"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "He notched a record fifth Global Top Artist crown after racking up over 19.5 billion Spotify streams in 2026 alone.",
+      "sourceNote": "Spotify Wrapped 2026 Newsroom"
+    },
+    {
+      "id": "num-011",
+      "categoryId": "numbers-records-2026",
+      "tags": ["music", "billboard", "records"],
+      "difficulty": "spicy",
+      "month2026": "2026-12",
+      "prompt": "Following his massive 2026 triple-album rollout, Drake broke the record for most simultaneous songs on the Billboard Hot 100 in a single week with how many tracks?",
+      "choices": [
+        "33 songs",
+        "38 songs",
+        "46 songs",
+        "42 songs"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Drake crammed 42 songs onto the Hot 100 in one week while simultaneously holding all three top spots on the Billboard 200.",
+      "sourceNote": "Billboard / Songfacts 2026 chart records"
+    },
+    {
+      "id": "num-012",
+      "categoryId": "numbers-records-2026",
+      "tags": ["music", "spotify"],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Approximately how many streams did Bad Bunny's 'DeBÍ TiRAR MáS FOToS' earn on Spotify in 2026 alone to repeat as the year's #1 global album?",
+      "choices": [
+        "Over 3 billion",
+        "Over 5 billion",
+        "Over 8 billion",
+        "Over 11 billion"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "It racked up over 5 billion streams in 2026—and earlier in the year made Grammy history as the first Spanish-language Album of the Year winner.",
+      "sourceNote": "Spotify Wrapped 2026 Newsroom"
+    },
+    {
+      "id": "num-013",
+      "categoryId": "numbers-records-2026",
+      "tags": ["tech", "markets", "ai"],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "In early October 2026, what record-breaking peak market capitalization did AI chip giant Nvidia reach?",
+      "choices": [
+        "~$4.1 trillion",
+        "~$4.9 trillion",
+        "~$5.8 trillion",
+        "~$6.6 trillion"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Nvidia surged to roughly $5.8 trillion in October 2026 before tumbling sharply in Q4 to finish the year near $3.2 trillion.",
+      "sourceNote": "Investing.com / Wikipedia market cap records, Oct 2026"
+    },
+    {
+      "id": "num-014",
+      "categoryId": "numbers-records-2026",
+      "tags": ["sports", "world-cup", "soccer"],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "With its expansion to 48 teams across Canada, Mexico, and the U.S., how many total matches were played at the 2026 FIFA World Cup?",
+      "choices": [
+        "84 matches",
+        "92 matches",
+        "96 matches",
+        "104 matches"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The 48-team tournament jumped from 64 to a record 104 matches over 39 days, ending with Spain beating Argentina 1–0.",
+      "sourceNote": "FIFA 2026 World Cup official stats"
+    },
+    {
+      "id": "num-015",
+      "categoryId": "numbers-records-2026",
+      "tags": ["sports", "world-cup", "records"],
+      "difficulty": "spicy",
+      "month2026": "2026-07",
+      "prompt": "How many total fans attended matches across the 2026 FIFA World Cup, shattering the previous 1994 U.S. tournament record?",
+      "choices": [
+        "6,810,966 fans",
+        "5,492,310 fans",
+        "7,214,880 fans",
+        "4,985,640 fans"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "A jaw-dropping 6,810,966 fans packed stadiums at 99.7% occupancy—averaging 65,490 spectators per match.",
+      "sourceNote": "FIFA 2026 World Cup official attendance report"
+    },
+    {
+      "id": "num-016",
+      "categoryId": "numbers-records-2026",
+      "tags": ["sports", "world-cup", "soccer"],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "What all-time single-tournament goal record was set across all 104 matches of the 2026 FIFA World Cup?",
+      "choices": [
+        "246 goals",
+        "274 goals",
+        "308 goals",
+        "339 goals"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Players buried 308 goals across the 2026 tournament—an average of 2.96 goals per game—blowing past every prior World Cup.",
+      "sourceNote": "FIFA 2026 World Cup official statistics"
+    },
+    {
+      "id": "num-017",
+      "categoryId": "numbers-records-2026",
+      "tags": ["sports", "world-cup", "records"],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "After winning the Golden Boot with 10 goals in 2026, how many career FIFA World Cup goals did Kylian Mbappé hold to take the all-time men's record?",
+      "choices": [
+        "19 goals",
+        "22 goals",
+        "25 goals",
+        "27 goals"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Mbappé's tally of 4 (2018) + 8 (2022) + 10 (2026) reached 22 career goals, cruising past Miroslav Klose's old record of 16.",
+      "sourceNote": "WorldCupStats / Squawka 2026 records"
+    },
+    {
+      "id": "num-018",
+      "categoryId": "numbers-records-2026",
+      "tags": ["sports", "super-bowl", "business"],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "For Super Bowl LX in February 2026, roughly how much did a standard 30-second commercial cost on NBC?",
+      "choices": [
+        "$5 million",
+        "$6.5 million",
+        "$11.5 million",
+        "$8 million"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Standard 30-second Super Bowl LX ads averaged around $8 million—with late-buying slots stretching as high as $10 million.",
+      "sourceNote": "LA Times / Marketing Dive, Feb 2026"
+    },
+    {
+      "id": "num-019",
+      "categoryId": "numbers-records-2026",
+      "tags": ["sports", "super-bowl", "music"],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "How many average viewers tuned into Bad Bunny's Super Bowl LX halftime show—outdrawing the game itself (125.6 million)?",
+      "choices": [
+        "128.2 million",
+        "118.4 million",
+        "134.9 million",
+        "121.7 million"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Bad Bunny's halftime spectacle averaged 128.2 million viewers across NBC, Peacock, Telemundo, and digital platforms.",
+      "sourceNote": "Nielsen Big Data + Panel report, Feb 2026"
+    },
+    {
+      "id": "num-020",
+      "categoryId": "numbers-records-2026",
+      "tags": ["sports", "olympics", "records"],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "At the Milano Cortina 2026 Winter Olympics, Norway shattered its own all-time record for most medals at a single Winter Games—how many total medals did it win?",
+      "choices": [
+        "35 medals",
+        "38 medals",
+        "41 medals",
+        "45 medals"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Norway piled up 41 total medals—including a record 18 golds—ahead of Team USA (33) and host Italy (30).",
+      "sourceNote": "NBC Olympics / Wikipedia 2026 medal table"
+    },
+    {
+      "id": "num-021",
+      "categoryId": "numbers-records-2026",
+      "tags": ["sports", "running", "records"],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "On April 26, 2026, Kenyan runner Sabastian Sawe broke the official sub-2-hour marathon barrier at the London Marathon with what historic time?",
+      "choices": [
+        "1:58:54",
+        "1:59:30",
+        "1:59:08",
+        "1:59:52"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Sawe clocked a ratified 1:59:30 in London—and runner-up Yomif Kejelcha (1:59:41) dipped under two hours in the very same race!",
+      "sourceNote": "Track & Field News / London Marathon, Apr 2026"
+    },
+    {
+      "id": "num-022",
+      "categoryId": "numbers-records-2026",
+      "tags": ["sports", "food", "july4"],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "How many hot dogs and buns did Joey Chestnut devour on July 4, 2026, to claim his 18th Nathan's Famous Hot Dog Eating Contest title?",
+      "choices": [
+        "58 hot dogs",
+        "62 hot dogs",
+        "71 hot dogs",
+        "66 hot dogs"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Chestnut downed 66 hot dogs and buns in 10 minutes, while Miki Sudo won her 12th women's belt with 38¾.",
+      "sourceNote": "Major League Eating / CBS News, July 4, 2026"
+    },
+    {
+      "id": "num-023",
+      "categoryId": "numbers-records-2026",
+      "tags": ["sports", "f1", "records"],
+      "difficulty": "easy",
+      "month2026": "2026-10",
+      "prompt": "How old was Mercedes driver Kimi Antonelli in 2026 when he became the youngest Formula 1 World Drivers' Champion in history?",
+      "choices": [
+        "20 years old",
+        "18 years old",
+        "19 years old",
+        "21 years old"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "In just his second F1 season, the 20-year-old Italian won 10 Grands Prix and clinched the title with four races to spare.",
+      "sourceNote": "Formula 1 / RacingStatisticsF1 2026 season"
+    },
+    {
+      "id": "num-024",
+      "categoryId": "numbers-records-2026",
+      "tags": ["sports", "nba", "records"],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "In 2026, Thunder star Shai Gilgeous-Alexander broke Wilt Chamberlain's 63-year-old NBA streak for consecutive 20-point games—where did the streak finally stop?",
+      "choices": [
+        "129 games",
+        "135 games",
+        "141 games",
+        "148 games"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "SGA passed Wilt's 126 games in March and pushed it to 141 before respectfully subbing himself out at 17 points against Denver.",
+      "sourceNote": "AP News / NBC Sports, Oct 2026"
+    },
+    {
+      "id": "num-025",
+      "categoryId": "numbers-records-2026",
+      "tags": ["history", "anniversaries", "usa"],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "In July 2026, the United States celebrated its Semiquincentennial—250 years of independence—by sealing 'America's Time Capsule' to be reopened in what year?",
+      "choices": [
+        "2126",
+        "2276",
+        "2176",
+        "2526"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Sealed at Independence National Historical Park in Philadelphia, the time capsule stays locked for 250 more years until 2276.",
+      "sourceNote": "America250.org official Semiquincentennial records"
+    },
+    {
+      "id": "num-026",
+      "categoryId": "numbers-records-2026",
+      "tags": ["history", "anniversaries", "travel"],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "Established on November 11, 1926, which milestone anniversary did iconic U.S. highway Route 66 celebrate in 2026?",
+      "choices": [
+        "75th anniversary",
+        "90th anniversary",
+        "110th anniversary",
+        "100th anniversary"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The 'Mother Road' turned 100 across all eight states from Chicago to Santa Monica with rallies and heritage celebrations all year.",
+      "sourceNote": "Route 66 Centennial Commission, Nov 2026"
+    },
+    {
+      "id": "num-027",
+      "categoryId": "numbers-records-2026",
+      "tags": ["tech", "anniversaries", "apple"],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Founded on April 1, 1976, which milestone anniversary did Apple mark in 2026?",
+      "choices": [
+        "50th anniversary",
+        "45th anniversary",
+        "40th anniversary",
+        "55th anniversary"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Apple hit its golden 50th anniversary in April 2026, celebrating five decades from the Apple I garage days to global tech ubiquity.",
+      "sourceNote": "Apple Newsroom / LA Times, Apr 2026"
+    },
+    {
+      "id": "num-028",
+      "categoryId": "numbers-records-2026",
+      "tags": ["history", "anniversaries", "science"],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "March 10, 2026, marked how many years since Alexander Graham Bell made the first intelligible telephone call ('Mr. Watson, come here')?",
+      "choices": [
+        "125 years",
+        "140 years",
+        "150 years",
+        "160 years"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Just three days after receiving U.S. Patent No. 174,465 on March 7, 1876, Bell placed that historic call exactly 150 years before 2026.",
+      "sourceNote": "Brookings / Bell Legacy 150th anniversary, Mar 2026"
+    },
+    {
+      "id": "num-029",
+      "categoryId": "numbers-records-2026",
+      "tags": ["internet", "anniversaries", "tech"],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "Launched on January 15, 2001, how old did Wikipedia turn in January 2026?",
+      "choices": [
+        "20 years old",
+        "25 years old",
+        "30 years old",
+        "15 years old"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The world's volunteer-powered encyclopedia celebrated its silver 25th birthday with docuseries and global editor events.",
+      "sourceNote": "Wikimedia Foundation, Jan 15, 2026"
+    },
+    {
+      "id": "num-030",
+      "categoryId": "numbers-records-2026",
+      "tags": ["books", "anniversaries", "pop-culture"],
+      "difficulty": "easy",
+      "month2026": "2026-10",
+      "prompt": "First published in London on October 14, 1926, what big birthday did A.A. Milne's original 'Winnie-the-Pooh' book celebrate in 2026?",
+      "choices": [
+        "75th birthday",
+        "90th birthday",
+        "125th birthday",
+        "100th birthday"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The honey-loving bear turned 100 years old in October 2026, marked by Royal Mail stamps, museum displays, and a Google Doodle.",
+      "sourceNote": "Disney / Royal Mail / Google Doodles, Oct 2026"
+    },
+    {
+      "id": "num-031",
+      "categoryId": "numbers-records-2026",
+      "tags": ["space", "nasa", "records"],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "On November 18, 2026, Voyager 1 became the first human-made object to reach one light-day from Earth—roughly how many miles away is that?",
+      "choices": [
+        "16.1 billion miles",
+        "11.4 billion miles",
+        "21.8 billion miles",
+        "27.3 billion miles"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "At roughly 16.1 billion miles out, a radio message now takes 24 hours one way—meaning a round-trip hello takes two full days!",
+      "sourceNote": "NASA Jet Propulsion Laboratory, Nov 18, 2026"
+    },
+    {
+      "id": "num-032",
+      "categoryId": "numbers-records-2026",
+      "tags": ["space", "nasa", "artemis"],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "In April 2026, NASA's Artemis II crew broke Apollo 13's human distance record (248,655 miles)—what farthest distance from Earth did they reach?",
+      "choices": [
+        "249,810 miles",
+        "250,440 miles",
+        "252,756 miles",
+        "256,120 miles"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Orion 'Integrity' looped 252,756 miles from Earth before splashing down safely off San Diego on April 10, 2026.",
+      "sourceNote": "NASA Artemis II mission logs, Apr 2026"
+    },
+    {
+      "id": "num-033",
+      "categoryId": "numbers-records-2026",
+      "tags": ["space", "science", "eclipse"],
+      "difficulty": "medium",
+      "month2026": "2026-08",
+      "prompt": "During the total solar eclipse on August 12, 2026, crossing Iceland and Spain, what was the maximum duration of totality?",
+      "choices": [
+        "1 minute 42 seconds",
+        "2 minutes 18 seconds",
+        "3 minutes 04 seconds",
+        "3 minutes 51 seconds"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Totality peaked at 2 minutes and 18 seconds just off western Iceland, while northern Spain watched an eerie sunset eclipse.",
+      "sourceNote": "Wikipedia / Exploratorium 2026 eclipse data"
+    },
+    {
+      "id": "num-034",
+      "categoryId": "numbers-records-2026",
+      "tags": ["climate", "science", "records"],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "According to Copernicus, November 2026 became the first individual month in recorded history to exceed what temperature threshold above pre-industrial levels?",
+      "choices": [
+        "1.6°C above",
+        "1.8°C above",
+        "2.3°C above",
+        "2.0°C above"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Driven by long-term warming and a strong El Niño, November 2026 averaged 2.05°C above pre-industrial November levels.",
+      "sourceNote": "Copernicus Climate Change Service, Nov 2026"
+    },
+    {
+      "id": "num-035",
+      "categoryId": "numbers-records-2026",
+      "tags": ["architecture", "records", "travel"],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "When the cross atop Barcelona's Sagrada Família was completed in February 2026, what height did it reach to become the world's tallest church?",
+      "choices": [
+        "172.5 meters (566 ft)",
+        "154.0 meters (505 ft)",
+        "188.2 meters (617 ft)",
+        "201.4 meters (661 ft)"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "At 172.5 meters, it passed Germany's Ulm Minster (161.5 m) while staying intentionally shorter than Barcelona's Montjuïc hill (177.7 m).",
+      "sourceNote": "Sagrada Família / Wikipedia, Feb 20, 2026"
+    },
+    {
+      "id": "num-036",
+      "categoryId": "numbers-records-2026",
+      "tags": ["guinness", "weird", "running"],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "Serial record-breaker David Rush ran the May 2026 Famous Idaho Potato Marathon wearing how many T-shirts at the exact same time?",
+      "choices": [
+        "85 T-shirts",
+        "105 T-shirts",
+        "125 T-shirts",
+        "145 T-shirts"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Layered in a whopping 125 T-shirts that stuck his arms straight out to his sides, he completed the full marathon in Boise.",
+      "sourceNote": "Guinness World Records / MyBestRuns, May 16, 2026"
+    },
+    {
+      "id": "num-037",
+      "categoryId": "numbers-records-2026",
+      "tags": ["guinness", "fitness", "records"],
+      "difficulty": "spicy",
+      "month2026": "2026-01",
+      "prompt": "On January 31, 2026, Mexican athlete Enrique Zapata set a Guinness World Record for most pull-ups in 24 hours—what curiously orderly number did he hit?",
+      "choices": [
+        "11,111 pull-ups",
+        "12,345 pull-ups",
+        "13,000 pull-ups",
+        "14,250 pull-ups"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Zapata cranked out 12,345 pull-ups in 24 hours in Querétaro—roughly one pull-up every seven seconds nonstop!",
+      "sourceNote": "Guinness World Records, Jan 31, 2026"
+    },
+    {
+      "id": "num-038",
+      "categoryId": "numbers-records-2026",
+      "tags": ["guinness", "food", "weird"],
+      "difficulty": "spicy",
+      "month2026": "2026-01",
+      "prompt": "In January 2026, chocolatier Andrew Farrugia unveiled the world's longest chocolate sculpture in Milan—how long was the Belgian-chocolate train?",
+      "choices": [
+        "32.40 meters (106 ft)",
+        "44.15 meters (145 ft)",
+        "68.90 meters (226 ft)",
+        "55.27 meters (181 ft)"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Stretching 55.27 meters—longer than an Olympic pool—the edible train included a locomotive and 22 carriages weighing ~2,300 kg.",
+      "sourceNote": "Guinness World Records, Jan 26, 2026"
+    },
+    {
+      "id": "num-039",
+      "categoryId": "numbers-records-2026",
+      "tags": ["money", "markets", "gold"],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "In late January 2026, spot gold shattered psychological barriers to hit roughly what all-time record high per troy ounce?",
+      "choices": [
+        "~$5,600 per oz",
+        "~$4,200 per oz",
+        "~$4,850 per oz",
+        "~$6,300 per oz"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Gold spiked to about $5,598–$5,600/oz in late January 2026 before reversing sharply to stabilize near $3,600 by year-end.",
+      "sourceNote": "Forbes Middle East / US Money Reserve, Jan 2026"
+    },
+    {
+      "id": "num-040",
+      "categoryId": "numbers-records-2026",
+      "tags": ["art", "auctions", "records"],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "In November 2026, Vincent van Gogh's 'Châtaigniers en fleurs' became the year's priciest painting at auction—how much did it sell for at Sotheby's?",
+      "choices": [
+        "$142.8 million",
+        "$190.43 million",
+        "$164.5 million",
+        "$218.9 million"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "It fetched $190.43 million including fees on November 18, 2026—shattering Van Gogh's previous auction record of $117.2 million.",
+      "sourceNote": "Sotheby's New York / Artsy, Nov 18, 2026"
+    }
+  ]
+}

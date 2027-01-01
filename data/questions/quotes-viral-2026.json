@@ -1,0 +1,688 @@
+{
+  "categoryId": "quotes-viral-2026",
+  "categoryName": "Quotes & Viral Moments",
+  "accentIcon": "quote",
+  "tagline": "Hot mics, speeches, catchphrases & unforgettable 2026 moments",
+  "questions": [
+    {
+      "id": "qv-001",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["awards", "golden-globes", "comedy"],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "Opening the January 2026 Golden Globes with a joke about heavily redacted A-lists, host Nikki Glaser awarded 'Best Editing' to whom?",
+      "choices": [
+        "The Academy Board",
+        "The Netflix Algorithm",
+        "The Justice Department",
+        "The Screen Actors Guild"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Glaser swung right out of the gate, leaving a room full of nervous Hollywood publicists laughing through their teeth.",
+      "sourceNote": "83rd Golden Globes monologue, Jan 11, 2026 (AP News / CBS News)"
+    },
+    {
+      "id": "qv-002",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["awards", "golden-globes", "celebrities"],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "Roasting Leonardo DiCaprio's secrecy at the 2026 Golden Globes, Nikki Glaser cited his 1991 Teen Beat interview and asked if his favorite food was still what?",
+      "choices": [
+        "Pasta, pasta, and more pasta",
+        "Pizza, wings, and root beer",
+        "Burgers, fries, and milkshakes",
+        "Tacos, nachos, and mild salsa"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "DiCaprio survived the carb-heavy roast by laughing politely and immediately returning to guarding his remaining lore.",
+      "sourceNote": "83rd Golden Globes monologue, Jan 11, 2026 (Mashable / Scraps from the Loft)"
+    },
+    {
+      "id": "qv-003",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["awards", "golden-globes", "food"],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "Accepting Best Actress for Hamnet at the 2026 Golden Globes, Jessie Buckley praised key grip Tomek for bringing what giant item from Poland to set?",
+      "choices": [
+        "A brass accordion for wrap",
+        "A cedar sauna for night shoots",
+        "A vintage espresso machine",
+        "A cast-iron pot for soup"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Hollywood catering was officially put on notice by a Polish key grip simmering potatoes and onions behind his truck.",
+      "sourceNote": "83rd Golden Globes acceptance speech, Jan 11, 2026 (Mashable / TVP World)"
+    },
+    {
+      "id": "qv-004",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["celebrities", "instagram", "feud"],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "In his viral January 2026 Instagram statement airing family grievances, Brooklyn Beckham claimed Victoria Beckham 'hijacked' what wedding moment?",
+      "choices": [
+        "His vows beside the altar",
+        "His first dance with Nicola",
+        "His cake-cutting photo op",
+        "His farewell champagne toast"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Nothing says quiet family healing like accusing Posh Spice of crashing your romantic Marc Anthony spotlight in front of 500 guests.",
+      "sourceNote": "Brooklyn Beckham Instagram statement, Jan 2026 (Snopes / The Independent)"
+    },
+    {
+      "id": "qv-005",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["tiktok", "ads", "viral-audio"],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "Creator Romeo Bingham's homemade TikTok jingle became a national TV ad during the January 2026 CFP Championship—what were its signature lyrics?",
+      "choices": [
+        "Dr Pepper, baby, it's good and nice",
+        "Dr Pepper, honey, it's cold and sweet",
+        "Dr Pepper, sugar, it hits just right",
+        "Dr Pepper, magic, it snaps with ice"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Proof that you don't need a million-dollar agency to land a championship TV spot—just peak sincerity and 23 flavors.",
+      "sourceNote": "Dr Pepper CFP Championship spot, Jan 19, 2026 (Business Insider / DesignRush)"
+    },
+    {
+      "id": "qv-006",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["memes", "animals", "internet"],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "January 2026's existential 'Nihilist Penguin' meme shows a lone bird marching toward distant Antarctic mountains—whose 2007 documentary did it come from?",
+      "choices": [
+        "David Attenborough",
+        "Morgan Freeman",
+        "Werner Herzog",
+        "Ken Burns"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Leaving the colony to waddle 70 kilometers into pure doom became the internet's favorite metaphor for closing Slack early.",
+      "sourceNote": "Encounters at the End of the World meme surge, Jan 2026 (Wikipedia / Know Your Meme)"
+    },
+    {
+      "id": "qv-007",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["memes", "nostalgia", "tiktok"],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "In early 2026, millions of fed-up social media users flooded feeds with flower-crown filters to proclaim that 2026 was the new what?",
+      "choices": [
+        "2008",
+        "2012",
+        "2019",
+        "2016"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The collective nostalgia hit so hard that grown adults briefly tried to manifest simpler times through grainy selfies and Pokémon GO.",
+      "sourceNote": "#BringBack2016 trend, Jan 2026 (Wikipedia)"
+    },
+    {
+      "id": "qv-008",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["awards", "grammys", "hot-mic"],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Presenting Record of the Year at the February 2026 Grammys, Cher accidentally announced which late legend before correcting herself to Kendrick Lamar?",
+      "choices": [
+        "Marvin Gaye",
+        "Luther Vandross",
+        "Whitney Houston",
+        "Teddy Pendergrass"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "To be fair to Cher, the winning track was literally called 'luther' and sampled him—so she was only one degree off from the truth.",
+      "sourceNote": "68th Grammy Awards broadcast, Feb 1, 2026 (Newsweek / CBS News)"
+    },
+    {
+      "id": "qv-009",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["awards", "grammys", "quotes"],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Winning Album of the Year at the 2026 Grammys, Bad Bunny said: 'We're not savage. We're not animals. We're not aliens. We are humans, and we are...' what?",
+      "choices": [
+        "Artists",
+        "Neighbors",
+        "Americans",
+        "Dreamers"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The first Spanish-language Album of the Year winner brought down the house with a speech that echoed all the way to Super Bowl Sunday.",
+      "sourceNote": "68th Grammy Awards speech, Feb 1, 2026 (Grammy.com / Paste Magazine)"
+    },
+    {
+      "id": "qv-010",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["super-bowl", "music", "quotes"],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "During his February 2026 Super Bowl LX halftime show, Bad Bunny declared 'God bless America' and then surprised viewers by doing what next?",
+      "choices": [
+        "Naming countries across the Americas",
+        "Singing the anthem fully in French",
+        "Calling his mother live on FaceTime",
+        "Reading the Seahawks injury report"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "His follow-up football read 'Together, we are America'—and his pronunciation of 'Canada' instantly fueled a thousand TikTok remixes.",
+      "sourceNote": "Super Bowl LX Halftime Show, Feb 8, 2026 (Mashable / Sojourners)"
+    },
+    {
+      "id": "qv-011",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["super-bowl", "ads", "music"],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "In Pringles' February 2026 Super Bowl LX commercial, Sabrina Carpenter declared she was 'so tired of boys' and built a crisp boyfriend named what?",
+      "choices": [
+        "Pringleromeo",
+        "Pringlebastian",
+        "Pringlechad",
+        "Pringleleo"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Their whirlwind romance ended tragically when fans shattered him on a red carpet—so naturally she grieved by eating the evidence.",
+      "sourceNote": "Pringles Super Bowl LX commercial, Feb 8, 2026 (iSpot / SuperBowl-Ads)"
+    },
+    {
+      "id": "qv-012",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["super-bowl", "tech", "ads"],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "In its Super Bowl LX ad roasting ChatGPT for adding ads, Anthropic opened with 'Betrayal' and closed with: 'Ads are coming to AI. But not to Claude. Keep...' what?",
+      "choices": [
+        "Asking",
+        "Thinking",
+        "Typing",
+        "Building"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Spending roughly $10 million a slot just to subtweet your biggest rival is the kind of petty energy that keeps the Big Game alive.",
+      "sourceNote": "Anthropic Super Bowl LX ad, Feb 8, 2026 (Evening Standard / Inc.)"
+    },
+    {
+      "id": "qv-013",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["super-bowl", "sports", "viral"],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Arriving barefoot for Super Bowl LX, Patriots receiver Mack Hollins wore a red inmate jumpsuit, shackles, and a face mask inspired by which villain?",
+      "choices": [
+        "Michael Myers",
+        "Darth Vader",
+        "Hannibal Lecter",
+        "Leatherface"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Most players show up in tailored linen; Hollins brought prison shackles and zero shoes like he was defending his title as locker-room wildcard.",
+      "sourceNote": "Super Bowl LX pregame arrivals, Feb 8, 2026 (CBS Sports / SI)"
+    },
+    {
+      "id": "qv-014",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["olympics", "sports", "hot-mic"],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "At the 2026 Winter Olympics, a hot mic caught Canadian curler Marc Kennedy telling Sweden's Oskar Eriksson to 'f*** off' during a scandal nicknamed what?",
+      "choices": [
+        "Boopgate",
+        "Hoggate",
+        "Sweepgate",
+        "Stonegate"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Curling spent decades cultivating polite church-basement vibes, then blew it all up in one glorious afternoon over a suspected finger boop.",
+      "sourceNote": "Milano Cortina 2026 curling match, Feb 13, 2026 (OPB / Radio Times)"
+    },
+    {
+      "id": "qv-015",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["memes", "animals", "internet"],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Punch-kun, the viral baby macaque at Japan's Ichikawa City Zoo, won the internet's heart in 2026 by clinging everywhere to an IKEA plush of what animal?",
+      "choices": [
+        "A brown bear",
+        "A giant panda",
+        "A river otter",
+        "An orangutan"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Punch-kun's emotional attachment sparked global sellouts of the DJUNGELSKOG orangutan and turned half the internet into tearful zoo correspondents.",
+      "sourceNote": "Ichikawa City Zoo / Punch-kun viral coverage, Feb–Dec 2026 (Wikipedia / Rolling Stone)"
+    },
+    {
+      "id": "qv-016",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["celebrities", "quotes", "backlash"],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "In a February 2026 CNN/Variety town hall, Timothée Chalamet drew massive backlash for saying 'no one cares anymore' about which two art forms?",
+      "choices": [
+        "Theater and jazz",
+        "Ballet and opera",
+        "Poetry and mime",
+        "Circus and blues"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Saying it while both your mom and sister trained at the School of American Ballet guaranteed the group chat was going to be brutal.",
+      "sourceNote": "CNN & Variety Town Hall, Feb 21, 2026 (The Guardian / Variety)"
+    },
+    {
+      "id": "qv-017",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["celebrities", "viral", "marketing"],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "After Timothée Chalamet joked he lost '14 cents in viewership,' Seattle Opera offered 14% off Carmen tickets using which cheeky promo code?",
+      "choices": [
+        "TIMOTHEE",
+        "NOOPERA14",
+        "CHALAMET",
+        "CARMEN14"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "They even added 'Timmy, you're welcome to use it too'—turning a celebrity foot-in-mouth moment into a genuine box-office bump.",
+      "sourceNote": "Seattle Opera campaign, Mar 2026 (The Wrap / Marketplace)"
+    },
+    {
+      "id": "qv-018",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["awards", "oscars", "comedy"],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Hosting the 98th Oscars in March 2026, Conan O'Brien called himself the 'last human host,' predicting next year's emcee would be what?",
+      "choices": [
+        "A Roomba with a mic",
+        "A Tesla in sunglasses",
+        "A Waymo in a tux",
+        "A Drone on a podium"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Honestly, a self-driving car trying to play off an emotional Best Sound winner would still stall less than the average Oscars telecast.",
+      "sourceNote": "98th Academy Awards monologue, Mar 15, 2026 (Rev / Mashable)"
+    },
+    {
+      "id": "qv-019",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["awards", "oscars", "movies"],
+      "difficulty": "spicy",
+      "month2026": "2026-03",
+      "prompt": "During his 2026 Oscars monologue, Conan O'Brien joked that Best Picture nominees Hamnet and Bugonia sounded like what everyday product?",
+      "choices": [
+        "Discount pasta shapes",
+        "Off-brand lunch meat",
+        "Generic allergy pills",
+        "Flat-pack IKEA stools"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Ask the deli counter for a half-pound of thinly sliced Bugonia and see how fast you get nominated for security removal.",
+      "sourceNote": "98th Academy Awards monologue, Mar 15, 2026 (Rev transcript)"
+    },
+    {
+      "id": "qv-020",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["awards", "oscars", "streaming"],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Spotting Netflix CEO Ted Sarandos at the March 2026 Oscars, Conan O'Brien joked that it was Sarandos's very first time doing what?",
+      "choices": [
+        "Paying for his own popcorn",
+        "Skipping a board meeting",
+        "Watching credits unskipped",
+        "Sitting inside a theater"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Conan imagined Sarandos muttering, 'Why are they all together enjoying themselves? They should be home alone where I can monetize it.'",
+      "sourceNote": "98th Academy Awards monologue, Mar 15, 2026 (The Guardian / Rev)"
+    },
+    {
+      "id": "qv-021",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["music", "coachella", "quotes"],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "When Justin Bieber casually scrolled a laptop during his chill Coachella 2026 headlining set, Katy Perry dropped which instant viral quip?",
+      "choices": [
+        "Thank God he has Premium",
+        "Somebody check his Wi-Fi",
+        "At least he closed his tabs",
+        "Hope he skips the tutorial"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Nothing kills festival aura faster than a mid-chorus unskippable ad for mattress toppers echoing across the desert.",
+      "sourceNote": "Coachella 2026 social media reaction, Apr 2026 (TMZ / Curly Tales)"
+    },
+    {
+      "id": "qv-022",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["memes", "ai", "reality-tv"],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "One of spring 2026's most unhinged AI-video trends cast talking strawberries, bananas, and watermelons in a melodramatic parody of which reality show?",
+      "choices": [
+        "The Bachelor",
+        "Big Brother",
+        "Love Island",
+        "Vanderpump"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Nobody asked for a weeping cantaloupe accused of cheating in Casa Amor, yet humanity collectively lost four hours watching it anyway.",
+      "sourceNote": "AI Fruit Love Island viral trend, Apr 2026 (Mashable)"
+    },
+    {
+      "id": "qv-023",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["fashion", "met-gala", "music"],
+      "difficulty": "easy",
+      "month2026": "2026-05",
+      "prompt": "Just three months after dominating Super Bowl LX, how did Bad Bunny shock the May 2026 Met Gala red carpet under Mike Marino prosthetics?",
+      "choices": [
+        "Painted like a neon cartoon",
+        "Aged 50 years as an old man",
+        "Dressed as a medieval knight",
+        "Wrapped inside giant film reels"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Fans immediately posted, 'Damn, how long ago was that halftime show?' as he strolled up the steps with a cane and white hair.",
+      "sourceNote": "2026 Met Gala coverage, May 4, 2026 (Bored Panda / Indy100)"
+    },
+    {
+      "id": "qv-024",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["fashion", "met-gala", "memes"],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Going all-in on the 2026 Met Gala's 'Fashion is Art' dress code, Heidi Klum arrived painted chalky gray as what museum staple?",
+      "choices": [
+        "A gilded picture frame",
+        "A giant oil portrait",
+        "A melting wax candle",
+        "A carved marble statue"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "While half the guest list wore safe gowns from the back of the closet, Heidi committed hard enough to legally count as a load-bearing column.",
+      "sourceNote": "2026 Met Gala coverage, May 4, 2026 (Russh / 98 Online)"
+    },
+    {
+      "id": "qv-025",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["memes", "pope", "viral"],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "In May 2026, a clip with tens of millions of views showed Pope Leo XIV smiling and joining young Italian pilgrims in performing which viral hand gesture?",
+      "choices": [
+        "The '6-7' scale gesture",
+        "The '4-2' salute gesture",
+        "The '8-9' shrug gesture",
+        "The '2-1' peace gesture"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Gen Alpha slang officially achieved apostolic blessing, leaving millions of exhausted middle-school teachers speechless.",
+      "sourceNote": "Vatican youth meeting clip, May 2026 (Thairath / The Indian Express)"
+    },
+    {
+      "id": "qv-026",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["movies", "cannes", "fashion"],
+      "difficulty": "easy",
+      "month2026": "2026-05",
+      "prompt": "Promoting his directorial debut at Cannes in May 2026, John Travolta went viral for wearing a rotating fleet of berets—claiming he was dressing like what?",
+      "choices": [
+        "A Parisian street painter",
+        "A retired jazz saxophonist",
+        "A beatnik coffeehouse poet",
+        "An old-school auteur director"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Between the cream berets and wire-rimmed glasses, Travolta looked ready to reject your screenplay over a tiny espresso.",
+      "sourceNote": "Cannes Film Festival 2026, May 2026 (The Guardian / Jezebel)"
+    },
+    {
+      "id": "qv-027",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["sports", "wnba", "memes"],
+      "difficulty": "spicy",
+      "month2026": "2026-06",
+      "prompt": "During a tense June 2026 Fever vs. Mercury game, Sophie Cunningham spawned a massive reaction meme by silently doing what at DeWanna Bonner for 22 seconds?",
+      "choices": [
+        "Blowing exaggerated kisses",
+        "Pointing one index finger",
+        "Clapping inches from her face",
+        "Tapping an imaginary watch"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Zero words spoken, maximum sibling-tattling energy—and instantly immortalized as the year's cleanest 'it was them' GIF.",
+      "sourceNote": "Indiana Fever vs. Phoenix Mercury, Jun 22, 2026 (Know Your Meme / SI)"
+    },
+    {
+      "id": "qv-028",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["sports", "world-cup", "memes"],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "During the 2026 FIFA World Cup, a bizarre viral meme joked that winners of Japan's bracket matches kept trading 'custody' of which virtual pop star?",
+      "choices": [
+        "Gorillaz's 2-D",
+        "K/DA's Ahri",
+        "Hatsune Miku",
+        "Vocaloid Gumi"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Football purists tried to talk tactics while half of X tracked whether the 'Miku curse' would doom whichever country got her next.",
+      "sourceNote": "2026 World Cup custody meme, Jun 2026 (Know Your Meme / Geek Culture)"
+    },
+    {
+      "id": "qv-029",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["world-cup", "tiktok", "food"],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "German World Cup fan @FreddyLA7 charmed millions with wide-eyed vlogs visiting Walmart, Buc-ee's, and a joyful 1 AM dinner at which iconic diner?",
+      "choices": [
+        "Waffle House",
+        "Olive Garden",
+        "Golden Corral",
+        "Applebee's"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Nothing healed America faster than watching a baffled European guy treat a 1 AM hash-brown run like a spiritual pilgrimage.",
+      "sourceNote": "@FreddyLA7 viral road trip, Summer 2026 (Wikipedia / InsideHook)"
+    },
+    {
+      "id": "qv-030",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["sports", "world-cup", "viral"],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "After Spain beat Argentina 1–0 in the July 2026 World Cup Final, a wild brawl erupted—while 19-year-old Lamine Yamal went viral calmly doing what?",
+      "choices": [
+        "Juggling a spare match ball",
+        "Kneeling to offer a prayer",
+        "Eating a sliced orange peel",
+        "Waving at the press balcony"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Instant hall-of-fame reaction template for ignoring absolute carnage in the background while protecting your inner peace.",
+      "sourceNote": "2026 FIFA World Cup Final, Jul 19, 2026 (Goal / Times Now)"
+    },
+    {
+      "id": "qv-031",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["tiktok", "dance", "music"],
+      "difficulty": "spicy",
+      "month2026": "2026-08",
+      "prompt": "In August 2026, Alex Dougherty—better known online as 'Big Red'—went mega-viral for his living-room dance to which Don Toliver track?",
+      "choices": [
+        "Bandit",
+        "Tore Up",
+        "No Idea",
+        "E85"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The choreography was so infectious that by Labor Day you couldn't hear the song at a party without someone clearing the living-room rug.",
+      "sourceNote": "Big Red E85 viral dance, Aug 2026 (The Lantern / YouTube)"
+    },
+    {
+      "id": "qv-032",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["awards", "emmys", "comedy"],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "Hosting the September 2026 Emmys, Law & Order: SVU star Mariska Hargitay joked she could barely pronounce the word 'finale' for what reason?",
+      "choices": [
+        "Her contract bans the word",
+        "It rhymes with her cat's name",
+        "She has never actually had one",
+        "The teleprompter keeps freezing"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Entering Season 28 of SVU, Captain Benson has outlasted three streaming wars, four phones, and most of our hobbies.",
+      "sourceNote": "78th Primetime Emmy Awards, Sep 14, 2026 (The Wrap / Newsday)"
+    },
+    {
+      "id": "qv-033",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["awards", "emmys", "memes"],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "Winning her historic eighth Emmy in September 2026 for The Diplomat, Allison Janney spawned a viral GIF by recreating which classic movie poster?",
+      "choices": [
+        "Home Alone",
+        "Pulp Fiction",
+        "Ferris Bueller",
+        "Pretty Woman"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Hands flat on cheeks, jaw on the floor—she somehow looked more shocked to win trophy #8 than most of us look winning a raffle.",
+      "sourceNote": "78th Primetime Emmy Awards, Sep 14, 2026 (Variety / Bustle)"
+    },
+    {
+      "id": "qv-034",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["memes", "movies", "documentary"],
+      "difficulty": "spicy",
+      "month2026": "2026-10",
+      "prompt": "October 2026's viral Elizabeth Holmes 'Why would I deceive you?' meme came from an A24 documentary co-directed by which deadpan comedian?",
+      "choices": [
+        "Jordan Peele",
+        "Bo Burnham",
+        "Tim Robinson",
+        "Nathan Fielder"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Pairing Elizabeth Holmes with Nathan Fielder turned a prison-bound documentary into the internet's ultimate gaslighting reaction pic.",
+      "sourceNote": "You Can See Everything release, Oct 16, 2026 (Wikipedia / Meming World)"
+    },
+    {
+      "id": "qv-035",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["music", "pope", "fashion"],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "When 85-year-old Bob Dylan visited Pope Leo XIV at the Vatican on November 4, 2026, what casual item turned the official photo into an instant meme?",
+      "choices": [
+        "Bright tie-dye Crocs and socks",
+        "A black zip-up hoodie pulled up",
+        "Mirrored aviator shades indoors",
+        "A vintage Eagles flannel jersey"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "It takes a true icon to show up to the Apostolic Palace dressed like he wandered in from a chilly subway transfer.",
+      "sourceNote": "Vatican audience photo, Nov 4, 2026 (Washington Post / NME)"
+    },
+    {
+      "id": "qv-036",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["slang", "ai", "dictionary"],
+      "difficulty": "spicy",
+      "month2026": "2026-12",
+      "prompt": "On December 1, 2026, Oxford named which punchy blend word its Word of the Year for low-quality generative-AI propaganda flooding social feeds?",
+      "choices": [
+        "Deepbait",
+        "Botwash",
+        "Slopaganda",
+        "Promptspin"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Nothing captures the 2026 scroll quite like realizing the furious guy arguing about zoning laws is actually six shrimp wearing suits.",
+      "sourceNote": "Oxford Word of the Year, Dec 1, 2026 (Oxford University Press / The Wire)"
+    },
+    {
+      "id": "qv-037",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["slang", "tech", "dictionary"],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "Australia's Macquarie Dictionary picked which hilariously blunt two-word phrase as its 2026 Word of the Year for creepy covert camera glasses?",
+      "choices": [
+        "Pervert glasses",
+        "Stalker lenses",
+        "Spyway frames",
+        "Weirdo optics"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Both the committee AND the public voted for it—making 2026 the year linguists officially dropped all diplomatic politeness.",
+      "sourceNote": "Macquarie Dictionary Word of the Year, Nov 23, 2026 (Macquarie / The Guardian)"
+    },
+    {
+      "id": "qv-038",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["slang", "tiktok", "dictionary"],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "Which suffix-turned-verb meaning 'optimizing something to the absolute fullest' (as in cozymaxxing) won Dictionary.com's 2026 Word of the Year?",
+      "choices": [
+        "Mogging",
+        "Maxxing",
+        "Auraing",
+        "Locking"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "By October, nobody was just taking a nap anymore—they were aggressively 'sleepmaxxing' like it was a competitive sport.",
+      "sourceNote": "Dictionary.com Word of the Year, Oct 26, 2026 (CBS News / Dictionary.com)"
+    },
+    {
+      "id": "qv-039",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["quotes", "comedy", "viral"],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Late comedian Dai Henwood won Massey University's 2026 Quote of the Year by landslide for: 'When the fear of death is gone, the joy of living is...' what?",
+      "choices": [
+        "Worth every breath",
+        "Still up for grabs",
+        "All that remains",
+        "What wakes us up"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "A rare viral quote of 2026 that didn't come from a hot mic or roast—it simply hit the whole world right in the heart.",
+      "sourceNote": "Massey University Quote of the Year, Dec 2026 (1News / Massey.ac.nz)"
+    },
+    {
+      "id": "qv-040",
+      "categoryId": "quotes-viral-2026",
+      "tags": ["snl", "celebrities", "comedy"],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Hosting SNL on December 19, 2026, Timothée Chalamet apologized for 'manspreading' beside Tina Fey—until cameras showed her squished by which Dune co-star?",
+      "choices": [
+        "Dave Bautista",
+        "Josh Brolin",
+        "Javier Bardem",
+        "Jason Momoa"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Fey shrugged off the apology, deadpanning that sitting next to Momoa was much worse—though it smelled strongly of 'seaweed and Guinness.'",
+      "sourceNote": "Saturday Night Live monologue, Dec 19, 2026 (Parade / ClutchPoints)"
+    }
+  ]
+}

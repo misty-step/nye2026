@@ -1,0 +1,1718 @@
+{
+  "categoryId": "sports-2026",
+  "categoryName": "Sports 2026",
+  "accentIcon": "trophy",
+  "tagline": "Extra time, golden goals and a dog on the ski course.",
+  "questions": [
+    {
+      "id": "sports-2026-001",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-cup"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "How many teams got a shot at the men’s World Cup this time?",
+      "choices": [
+        "32",
+        "40",
+        "64",
+        "48"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The first 48-team edition drew more than 6.8 million fans to stadiums.",
+      "sourceNote": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/overall-tournament-review-spain-argentina"
+    },
+    {
+      "id": "sports-2026-002",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-cup"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "Which trio shared World Cup hosting duties?",
+      "choices": [
+        "Mexico, Brazil and the US",
+        "Canada, Mexico and the US",
+        "Canada, the US and Jamaica",
+        "Mexico, Costa Rica and Canada"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Fans packed stadiums across 16 cities in the three host nations.",
+      "sourceNote": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/overall-tournament-review-spain-argentina"
+    },
+    {
+      "id": "sports-2026-003",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-cup"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Mexico kicked off the World Cup against which team?",
+      "choices": [
+        "South Korea",
+        "South Africa",
+        "Paraguay",
+        "Australia"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Mexico beat South Africa 2–0 in Mexico City on June 11.",
+      "sourceNote": "https://www.fifa.com/en/match-centre/match/17/285023/289273/400021443"
+    },
+    {
+      "id": "sports-2026-004",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-cup"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-06",
+      "prompt": "Whose goal put Mexico on the board just nine minutes into the World Cup?",
+      "choices": [
+        "Raúl Jiménez",
+        "César Montes",
+        "Hirving Lozano",
+        "Julián Quiñones"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Quiñones struck early and Jiménez added the second in the 67th minute.",
+      "sourceNote": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/mexico-south-africa-highlights-match-report"
+    },
+    {
+      "id": "sports-2026-005",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-cup"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Canada’s first men’s World Cup win was a 6–0 rout of whom?",
+      "choices": [
+        "Tunisia",
+        "Panama",
+        "Qatar",
+        "Ghana"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Jonathan David hit a hat trick as Canada booked a first trip to the knockouts.",
+      "sourceNote": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/canada-mexico-usa ; https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/canada-qatar-match-report-highlights"
+    },
+    {
+      "id": "sports-2026-006",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-cup"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-06",
+      "prompt": "Who conceded four goals in the US men’s World Cup opener?",
+      "choices": [
+        "Australia",
+        "Uruguay",
+        "Paraguay",
+        "Ecuador"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The 4–1 win was the first four-goal game for the US men at a World Cup.",
+      "sourceNote": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/canada-mexico-usa ; https://www.fifa.com/en/match-centre/match/17/285023/289273/400021458"
+    },
+    {
+      "id": "sports-2026-007",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-cup"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "Who knocked Argentina off the throne in the World Cup final?",
+      "choices": [
+        "France",
+        "Brazil",
+        "Spain",
+        "Portugal"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Spain needed extra time to lift the trophy for a second time.",
+      "sourceNote": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights"
+    },
+    {
+      "id": "sports-2026-008",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-cup"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "Which substitute scored the only goal of the World Cup final?",
+      "choices": [
+        "Nico Williams",
+        "Pedro Porro",
+        "Dani Olmo",
+        "Ferran Torres"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Williams nodded the ball down and Torres hammered it home in the 106th minute.",
+      "sourceNote": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights"
+    },
+    {
+      "id": "sports-2026-009",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-cup"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "Where did Messi’s Argentina play the World Cup final?",
+      "choices": [
+        "Dallas",
+        "New York–New Jersey",
+        "Los Angeles",
+        "Miami"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "New York New Jersey Stadium hosted the July 19 showdown.",
+      "sourceNote": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights"
+    },
+    {
+      "id": "sports-2026-010",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-cup"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-07",
+      "prompt": "Which Argentine saw a second yellow at the end of regulation in the World Cup final?",
+      "choices": [
+        "Rodrigo De Paul",
+        "Alexis Mac Allister",
+        "Enzo Fernández",
+        "Cristian Romero"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Argentina went into extra time a player down after Fernández’s dismissal.",
+      "sourceNote": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights"
+    },
+    {
+      "id": "sports-2026-011",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-cup"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "Who blasted in ten goals to take the World Cup Golden Boot?",
+      "choices": [
+        "Kylian Mbappé",
+        "Lionel Messi",
+        "Erling Haaland",
+        "Harry Kane"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Mbappé hit double digits in eight games even as France missed the final.",
+      "sourceNote": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/award-winners"
+    },
+    {
+      "id": "sports-2026-012",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-cup"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "Which midfielder walked away with the World Cup Golden Ball?",
+      "choices": [
+        "Pedri",
+        "Rodri",
+        "Vitinha",
+        "Bruno Fernandes"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Rodri played all eight games for Spain and took the tournament’s top individual prize.",
+      "sourceNote": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/award-winners"
+    },
+    {
+      "id": "sports-2026-013",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-cup"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-07",
+      "prompt": "How many clean sheets did Golden Glove winner Unai Simón keep in eight games?",
+      "choices": [
+        "Five",
+        "Six",
+        "Four",
+        "Seven"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Spain conceded just once all tournament.",
+      "sourceNote": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/award-winners"
+    },
+    {
+      "id": "sports-2026-014",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-cup"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "Who won FIFA’s Best Young Player award at the World Cup?",
+      "choices": [
+        "Pau Cubarsí",
+        "Lamine Yamal",
+        "Estêvão",
+        "Endrick"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Cubarsí helped lock down a Spanish defense that shut out Argentina in the final.",
+      "sourceNote": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/award-winners"
+    },
+    {
+      "id": "sports-2026-015",
+      "categoryId": "sports-2026",
+      "tags": [
+        "winter-olympics"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "How many golds did Johannes Klæbo cram into one Winter Olympics?",
+      "choices": [
+        "Six",
+        "Four",
+        "Five",
+        "Seven"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The Norwegian sealed an all-sports Winter Games record in the 50 km mass start.",
+      "sourceNote": "https://www.olympics.com/en/news/winter-olympics-2026-johannes-hosflot-kl%C3%A6bo-wins-50km-mass-start-for-record-sixth-gold"
+    },
+    {
+      "id": "sports-2026-016",
+      "categoryId": "sports-2026",
+      "tags": [
+        "winter-olympics"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Which sport did Norway’s Klæbo sweep, winning every men’s event?",
+      "choices": [
+        "Speed skating",
+        "Alpine skiing",
+        "Ski jumping",
+        "Cross-country skiing"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The sweep brought Klæbo’s career Olympic gold count to 11.",
+      "sourceNote": "https://www.reuters.com/sports/review-olympics-crosscountry-norways-klaebo-dominates-historic-games-marked-by-2026-02-22/"
+    },
+    {
+      "id": "sports-2026-017",
+      "categoryId": "sports-2026",
+      "tags": [
+        "winter-olympics"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "What crashed the Olympic cross-country team sprint course in Tesero?",
+      "choices": [
+        "A husky",
+        "A fox",
+        "A deer",
+        "A pony"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "A runaway dog joined the action on the finishing stretch during qualifying.",
+      "sourceNote": "https://www.reuters.com/sports/crosscountry-who-let-dog-out-husky-gatecrashes-team-sprint-2026-02-18/"
+    },
+    {
+      "id": "sports-2026-018",
+      "categoryId": "sports-2026",
+      "tags": [
+        "winter-olympics"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Which uphill battle made its Olympic debut at Milano Cortina?",
+      "choices": [
+        "Ski mountaineering",
+        "Ice climbing",
+        "Snowshoe racing",
+        "Winter triathlon"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The new sport handed out medals in two sprints and a mixed relay.",
+      "sourceNote": "https://www.olympics.com/en/news/milano-cortina-2026-numbers-records-milestones-moments"
+    },
+    {
+      "id": "sports-2026-019",
+      "categoryId": "sports-2026",
+      "tags": [
+        "winter-olympics"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-02",
+      "prompt": "Which sliding event crowned its first Olympic champions in February?",
+      "choices": [
+        "Men’s singles luge",
+        "Women’s monobob",
+        "Women’s doubles luge",
+        "Two-man bobsleigh"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Women’s doubles luge joined the Olympic program alongside mixed team skeleton.",
+      "sourceNote": "https://www.olympics.com/en/news/milano-cortina-2026-numbers-records-milestones-moments"
+    },
+    {
+      "id": "sports-2026-020",
+      "categoryId": "sports-2026",
+      "tags": [
+        "winter-olympics"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Which team ended a 46-year wait for men’s Olympic hockey gold?",
+      "choices": [
+        "Canada",
+        "United States",
+        "Finland",
+        "Sweden"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Team USA beat Canada 2–1 in overtime in Milan.",
+      "sourceNote": "https://teamusa.usahockey.com/news_article/show/1356118"
+    },
+    {
+      "id": "sports-2026-021",
+      "categoryId": "sports-2026",
+      "tags": [
+        "winter-olympics"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Who buried the overtime winner for the US men against Canada in the Olympic hockey final?",
+      "choices": [
+        "Jack Hughes",
+        "Auston Matthews",
+        "Brady Tkachuk",
+        "Jack Eichel"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Hughes broke the deadlock on February 22.",
+      "sourceNote": "https://teamusa.usahockey.com/news_article/show/1356118"
+    },
+    {
+      "id": "sports-2026-022",
+      "categoryId": "sports-2026",
+      "tags": [
+        "winter-olympics"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-02",
+      "prompt": "Which American scored the golden goal in the women’s Olympic hockey final?",
+      "choices": [
+        "Megan Keller",
+        "Hilary Knight",
+        "Alex Carpenter",
+        "Kendall Coyne Schofield"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Keller’s overtime strike capped an unbeaten seven-game run.",
+      "sourceNote": "https://teamusa.usahockey.com/news_article/show/1355939"
+    },
+    {
+      "id": "sports-2026-023",
+      "categoryId": "sports-2026",
+      "tags": [
+        "winter-olympics"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Déjà vu on ice! What score did BOTH US–Canada Olympic hockey finals finish with?",
+      "choices": [
+        "2–1",
+        "3–2",
+        "4–3",
+        "1–0"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Both US teams needed overtime and both beat Canada by the same score.",
+      "sourceNote": "https://teamusa.usahockey.com/news_article/show/1355939 ; https://teamusa.usahockey.com/news_article/show/1356118"
+    },
+    {
+      "id": "sports-2026-024",
+      "categoryId": "sports-2026",
+      "tags": [
+        "winter-olympics"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Mikhail Shaidorov landed five quads to win which country’s first Olympic figure skating gold?",
+      "choices": [
+        "Georgia",
+        "Uzbekistan",
+        "Armenia",
+        "Kazakhstan"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The 21-year-old pulled off the upset with a score of 291.58.",
+      "sourceNote": "https://www.olympics.com/en/news/winter-olympics-2026-mikhail-shaidorov-stuns-for-olympic-figure-skating-title"
+    },
+    {
+      "id": "sports-2026-025",
+      "categoryId": "sports-2026",
+      "tags": [
+        "winter-olympics"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Which “Quad God” fell twice after leading the men’s Olympic short program?",
+      "choices": [
+        "Yuma Kagiyama",
+        "Shun Sato",
+        "Mikhail Shaidorov",
+        "Ilia Malinin"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Malinin stumbled on a night when Shaidorov landed five quadruple jumps.",
+      "sourceNote": "https://www.olympics.com/en/news/winter-olympics-2026-mikhail-shaidorov-stuns-for-olympic-figure-skating-title"
+    },
+    {
+      "id": "sports-2026-026",
+      "categoryId": "sports-2026",
+      "tags": [
+        "winter-olympics"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Who ended a 24-year US gold drought in women’s Olympic figure skating?",
+      "choices": [
+        "Alysa Liu",
+        "Amber Glenn",
+        "Isabeau Levito",
+        "Bradie Tennell"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Liu came from third after the short program to win gold.",
+      "sourceNote": "https://www.olympics.com/en/news/winter-olympics-figure-skating-women-alysa-liu-first-american-woman-gold-24-years"
+    },
+    {
+      "id": "sports-2026-027",
+      "categoryId": "sports-2026",
+      "tags": [
+        "winter-olympics"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Which nation took BOTH silver and bronze behind Alysa Liu on Olympic ice?",
+      "choices": [
+        "South Korea",
+        "Canada",
+        "Italy",
+        "Japan"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Kaori Sakamoto and Ami Nakai shared the podium with Liu.",
+      "sourceNote": "https://www.olympics.com/en/news/winter-olympics-figure-skating-women-alysa-liu-first-american-woman-gold-24-years"
+    },
+    {
+      "id": "sports-2026-028",
+      "categoryId": "sports-2026",
+      "tags": [
+        "winter-olympics"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Which race put Mikaela Shiffrin on top of the Olympic podium?",
+      "choices": [
+        "Downhill",
+        "Giant slalom",
+        "Slalom",
+        "Super-G"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Shiffrin built a 0.82-second first-run lead and held on for gold.",
+      "sourceNote": "https://www.olympics.com/en/news/winter-olympics-2026-mikaela-shiffrin-soars-to-first-gold-of-games-in-women-s-slalom"
+    },
+    {
+      "id": "sports-2026-029",
+      "categoryId": "sports-2026",
+      "tags": [
+        "super-bowl"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Who lifted the Lombardi Trophy at Super Bowl LX?",
+      "choices": [
+        "New England Patriots",
+        "Denver Broncos",
+        "Seattle Seahawks",
+        "Los Angeles Rams"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Seattle’s defense held New England to 13 points.",
+      "sourceNote": "https://www.nfl.com/news/seahawks-rb-kenneth-walker-iii-named-super-bowl-lx-mvp"
+    },
+    {
+      "id": "sports-2026-030",
+      "categoryId": "sports-2026",
+      "tags": [
+        "super-bowl"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Who ran off with Super Bowl LX MVP honors?",
+      "choices": [
+        "Sam Darnold",
+        "Kenneth Walker III",
+        "Jaxon Smith-Njigba",
+        "Cooper Kupp"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Walker became the first running back since Terrell Davis to take the prize.",
+      "sourceNote": "https://www.nfl.com/news/seahawks-rb-kenneth-walker-iii-named-super-bowl-lx-mvp"
+    },
+    {
+      "id": "sports-2026-031",
+      "categoryId": "sports-2026",
+      "tags": [
+        "super-bowl"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-02",
+      "prompt": "What was the final score of Super Bowl LX?",
+      "choices": [
+        "27–17",
+        "31–14",
+        "24–10",
+        "29–13"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Seattle got 161 yards from scrimmage out of its MVP in the 16-point win.",
+      "sourceNote": "https://www.nfl.com/news/seahawks-rb-kenneth-walker-iii-named-super-bowl-lx-mvp"
+    },
+    {
+      "id": "sports-2026-032",
+      "categoryId": "sports-2026",
+      "tags": [
+        "super-bowl"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-02",
+      "prompt": "How many rushing yards did Kenneth Walker III rack up on 27 Super Bowl carries?",
+      "choices": [
+        "135",
+        "161",
+        "118",
+        "149"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Walker added another 26 yards through the air on two catches.",
+      "sourceNote": "https://www.nfl.com/news/seahawks-rb-kenneth-walker-iii-named-super-bowl-lx-mvp"
+    },
+    {
+      "id": "sports-2026-033",
+      "categoryId": "sports-2026",
+      "tags": [
+        "super-bowl"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Who turned the Super Bowl halftime stage into a Puerto Rican village?",
+      "choices": [
+        "Bad Bunny",
+        "Ricky Martin",
+        "J Balvin",
+        "Rauw Alejandro"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Bad Bunny took over Levi’s Stadium in Santa Clara on February 8.",
+      "sourceNote": "https://www.nbc.com/nbc-insider/bad-bunnys-super-bowl-halftime-show-all-the-guest-stars-and-celebrities"
+    },
+    {
+      "id": "sports-2026-034",
+      "categoryId": "sports-2026",
+      "tags": [
+        "super-bowl"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Which pair popped up as surprise Super Bowl halftime singers?",
+      "choices": [
+        "Shakira and Marc Anthony",
+        "Lady Gaga and Ricky Martin",
+        "ROSALÍA and J Balvin",
+        "Karol G and Daddy Yankee"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Gaga and Martin both joined Bad Bunny’s halftime medley.",
+      "sourceNote": "https://www.nbc.com/nbc-insider/bad-bunnys-super-bowl-halftime-show-all-the-guest-stars-and-celebrities"
+    },
+    {
+      "id": "sports-2026-035",
+      "categoryId": "sports-2026",
+      "tags": [
+        "nba"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "Which team finally ended a 53-year NBA title drought?",
+      "choices": [
+        "San Antonio Spurs",
+        "Phoenix Suns",
+        "Indiana Pacers",
+        "New York Knicks"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "New York’s gap between championships set an NBA record.",
+      "sourceNote": "https://www.nba.com/news/2026-nba-finals-game-notes"
+    },
+    {
+      "id": "sports-2026-036",
+      "categoryId": "sports-2026",
+      "tags": [
+        "nba"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Who got all 11 votes for NBA Finals MVP?",
+      "choices": [
+        "Karl-Anthony Towns",
+        "Victor Wembanyama",
+        "Jalen Brunson",
+        "OG Anunoby"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Brunson set a Knicks Finals record with 45 points in the clincher.",
+      "sourceNote": "https://www.nba.com/news/2026-nba-finals-game-notes"
+    },
+    {
+      "id": "sports-2026-037",
+      "categoryId": "sports-2026",
+      "tags": [
+        "nba"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Which team fell to New York in five games in the NBA Finals?",
+      "choices": [
+        "Denver Nuggets",
+        "Oklahoma City Thunder",
+        "San Antonio Spurs",
+        "Minnesota Timberwolves"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The Spurs lost the deciding game 94–90.",
+      "sourceNote": "https://www.nba.com/news/2026-nba-finals-game-notes"
+    },
+    {
+      "id": "sports-2026-038",
+      "categoryId": "sports-2026",
+      "tags": [
+        "nba"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-06",
+      "prompt": "In how many of the five NBA Finals games did the Knicks trail by double digits?",
+      "choices": [
+        "Four",
+        "All five",
+        "Three",
+        "Two"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "New York overcame double-digit deficits in all four wins.",
+      "sourceNote": "https://www.nba.com/news/2026-nba-finals-game-notes"
+    },
+    {
+      "id": "sports-2026-039",
+      "categoryId": "sports-2026",
+      "tags": [
+        "nba"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "How many games did the Knicks lose in their entire playoff run?",
+      "choices": [
+        "Five",
+        "Three",
+        "Seven",
+        "Nine"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "New York finished 16–3 with a record plus-283 point differential.",
+      "sourceNote": "https://www.nba.com/news/2026-nba-finals-game-notes"
+    },
+    {
+      "id": "sports-2026-040",
+      "categoryId": "sports-2026",
+      "tags": [
+        "wnba"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "Who beat Atlanta in a Halloween Game 7 to win the WNBA title?",
+      "choices": [
+        "Las Vegas Aces",
+        "New York Liberty",
+        "Minnesota Lynx",
+        "Golden State Valkyries"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Golden State broke a late 55–55 tie and won 68–63.",
+      "sourceNote": "https://valkyries.wnba.com/news/gameday-recap-20261031"
+    },
+    {
+      "id": "sports-2026-041",
+      "categoryId": "sports-2026",
+      "tags": [
+        "wnba"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-10",
+      "prompt": "Who took WNBA Finals MVP after hitting a late Game 7 three against Atlanta?",
+      "choices": [
+        "Veronica Burton",
+        "Kelsey Plum",
+        "Allisha Gray",
+        "Gabby Williams"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Williams followed her big three with two free throws in a 7–0 run.",
+      "sourceNote": "https://valkyries.wnba.com/news/gameday-recap-20261031"
+    },
+    {
+      "id": "sports-2026-042",
+      "categoryId": "sports-2026",
+      "tags": [
+        "college-hoops"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Who denied UConn a third men’s NCAA title in four years?",
+      "choices": [
+        "Duke",
+        "Michigan",
+        "Florida",
+        "Arizona"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Michigan won 69–63 in Indianapolis for their first title since 1989.",
+      "sourceNote": "https://www.ncaa.com/news/basketball-men/article/2026-04-06/michigan-beats-uconn-wins-2026-mens-basketball-national-championship"
+    },
+    {
+      "id": "sports-2026-043",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-series"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-10",
+      "prompt": "Which franchise finally won its first World Series in October?",
+      "choices": [
+        "Tampa Bay Rays",
+        "Seattle Mariners",
+        "Milwaukee Brewers",
+        "San Diego Padres"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Milwaukee closed it out with a 4–1 win at Tropicana Field.",
+      "sourceNote": "https://www.mlb.com/news/william-contreras-wins-2026-world-series-mvp"
+    },
+    {
+      "id": "sports-2026-044",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-series"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "Which catcher took home the Willie Mays World Series MVP trophy?",
+      "choices": [
+        "Willson Contreras",
+        "Cal Raleigh",
+        "Will Smith",
+        "William Contreras"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "William finished a year that also included a World Baseball Classic title with his brother Willson.",
+      "sourceNote": "https://www.mlb.com/news/william-contreras-wins-2026-world-series-mvp"
+    },
+    {
+      "id": "sports-2026-045",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-series"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "Which ballpark hosted the last out of the World Series?",
+      "choices": [
+        "American Family Field",
+        "Dodger Stadium",
+        "Yankee Stadium",
+        "Tropicana Field"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The Brewers finished off the Rays on the road in Game 5.",
+      "sourceNote": "https://www.mlb.com/news/william-contreras-wins-2026-world-series-mvp"
+    },
+    {
+      "id": "sports-2026-046",
+      "categoryId": "sports-2026",
+      "tags": [
+        "baseball"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Who edged Team USA 3–2 to win a first World Baseball Classic title?",
+      "choices": [
+        "Japan",
+        "Mexico",
+        "Venezuela",
+        "Dominican Republic"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "A ninth-inning double delivered the winning run for Venezuela.",
+      "sourceNote": "https://www.wbsc.org/en/events/world-baseball-classic-2026/news/world-baseball-classic-2026-day-12-world-championship-final-usa-venezuela"
+    },
+    {
+      "id": "sports-2026-047",
+      "categoryId": "sports-2026",
+      "tags": [
+        "baseball"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-03",
+      "prompt": "Who doubled home the go-ahead run in the World Baseball Classic final?",
+      "choices": [
+        "Eugenio Suárez",
+        "Ronald Acuña Jr.",
+        "William Contreras",
+        "Salvador Pérez"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Suárez broke the tie in the top of the ninth in a sold-out ballpark.",
+      "sourceNote": "https://www.wbsc.org/en/events/world-baseball-classic-2026/news/world-baseball-classic-2026-day-12-world-championship-final-usa-venezuela"
+    },
+    {
+      "id": "sports-2026-048",
+      "categoryId": "sports-2026",
+      "tags": [
+        "stanley-cup"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "Which team took the Stanley Cup home for the first time since 2006?",
+      "choices": [
+        "Carolina Hurricanes",
+        "Vegas Golden Knights",
+        "Edmonton Oilers",
+        "Florida Panthers"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Carolina sealed the Cup with a 3–0 shutout in Las Vegas.",
+      "sourceNote": "https://www.nhl.com/news/topic/playoffs/carolina-hurricanes-jordan-staal-wins-2026-conn-smythe-trophy-playoffs-mvp"
+    },
+    {
+      "id": "sports-2026-049",
+      "categoryId": "sports-2026",
+      "tags": [
+        "stanley-cup"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Who won the Conn Smythe Trophy after scoring six goals in the Stanley Cup Final?",
+      "choices": [
+        "Sebastian Aho",
+        "Jordan Staal",
+        "Andrei Svechnikov",
+        "Jack Eichel"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The Hurricanes captain led all scorers in goals in the six-game Final.",
+      "sourceNote": "https://www.nhl.com/news/topic/playoffs/carolina-hurricanes-jordan-staal-wins-2026-conn-smythe-trophy-playoffs-mvp"
+    },
+    {
+      "id": "sports-2026-050",
+      "categoryId": "sports-2026",
+      "tags": [
+        "stanley-cup"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Which team lost the Stanley Cup clincher on home ice?",
+      "choices": [
+        "Dallas Stars",
+        "Colorado Avalanche",
+        "Vegas Golden Knights",
+        "Los Angeles Kings"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Vegas couldn’t find the net in Game 6 at T-Mobile Arena.",
+      "sourceNote": "https://www.nhl.com/news/topic/playoffs/carolina-hurricanes-jordan-staal-wins-2026-conn-smythe-trophy-playoffs-mvp"
+    },
+    {
+      "id": "sports-2026-051",
+      "categoryId": "sports-2026",
+      "tags": [
+        "tennis"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Who completed the men’s career Grand Slam in Melbourne at just 22?",
+      "choices": [
+        "Jannik Sinner",
+        "Carlos Alcaraz",
+        "Alexander Zverev",
+        "Ben Shelton"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Alcaraz became the youngest man to collect all four major singles titles.",
+      "sourceNote": "https://ausopen.com/articles/news/ao-download-your-rapid-recap-ao-2026"
+    },
+    {
+      "id": "sports-2026-052",
+      "categoryId": "sports-2026",
+      "tags": [
+        "tennis"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Which ten-time Australian Open champ lost his first final there this year?",
+      "choices": [
+        "Rafael Nadal",
+        "Roger Federer",
+        "Novak Djokovic",
+        "Andy Murray"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Djokovic’s bid for major number 25 ended in four sets.",
+      "sourceNote": "https://ausopen.com/articles/news/ao-download-your-rapid-recap-ao-2026"
+    },
+    {
+      "id": "sports-2026-053",
+      "categoryId": "sports-2026",
+      "tags": [
+        "tennis"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "Who got revenge on Aryna Sabalenka in the Australian Open final?",
+      "choices": [
+        "Coco Gauff",
+        "Iga Świątek",
+        "Jessica Pegula",
+        "Elena Rybakina"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Three years after losing that matchup in Melbourne, Rybakina won 6–4, 4–6, 6–4.",
+      "sourceNote": "https://ausopen.com/articles/news/resilient-rybakina-beats-sabalenka-ao-2026-title"
+    },
+    {
+      "id": "sports-2026-054",
+      "categoryId": "sports-2026",
+      "tags": [
+        "tennis"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Which 19-year-old claimed her first major on the clay in Paris?",
+      "choices": [
+        "Mirra Andreeva",
+        "Linda Nosková",
+        "Maja Chwalińska",
+        "Amanda Anisimova"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Andreeva became the youngest women’s champion there since Monica Seles in 1992.",
+      "sourceNote": "https://www.rolandgarros.com/en-us/article/2026-edition-final-andreeva-chwalinska"
+    },
+    {
+      "id": "sports-2026-055",
+      "categoryId": "sports-2026",
+      "tags": [
+        "tennis"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-06",
+      "prompt": "Which qualifier made it all the way to the French Open women’s final?",
+      "choices": [
+        "Maja Chwalińska",
+        "Magda Linette",
+        "Magdalena Fręch",
+        "Katarzyna Kawa"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Chwalińska’s run ended 6–3, 6–2 on Court Philippe-Chatrier.",
+      "sourceNote": "https://www.rolandgarros.com/en-us/article/2026-edition-final-andreeva-chwalinska"
+    },
+    {
+      "id": "sports-2026-056",
+      "categoryId": "sports-2026",
+      "tags": [
+        "tennis"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Fourth final, first trophy! Who finally won a men’s major at Roland-Garros?",
+      "choices": [
+        "Flavio Cobolli",
+        "Alexander Zverev",
+        "Casper Ruud",
+        "Taylor Fritz"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Zverev needed five sets to put away Italy’s Cobolli.",
+      "sourceNote": "https://www.rolandgarros.com/en-us/article/2026-edition-zverev-cobolli-final-report"
+    },
+    {
+      "id": "sports-2026-057",
+      "categoryId": "sports-2026",
+      "tags": [
+        "tennis"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "Who defended his Wimbledon crown with his 100th Grand Slam match win?",
+      "choices": [
+        "Carlos Alcaraz",
+        "Novak Djokovic",
+        "Jannik Sinner",
+        "Alexander Zverev"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Sinner shook off a first-set tiebreak loss to beat Zverev in four.",
+      "sourceNote": "https://www.wimbledon.com/en_GB/news/wimbledon_2026_sinner_zverev_final"
+    },
+    {
+      "id": "sports-2026-058",
+      "categoryId": "sports-2026",
+      "tags": [
+        "tennis"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "Which country supplied BOTH women in the Wimbledon singles final?",
+      "choices": [
+        "Poland",
+        "USA",
+        "Czechia",
+        "Ukraine"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Linda Nosková held off Karolína Muchová in three sets on Centre Court.",
+      "sourceNote": "https://www.wimbledon.com/en_GB/news/wimbledon_2026_final_muchova_noskova"
+    },
+    {
+      "id": "sports-2026-059",
+      "categoryId": "sports-2026",
+      "tags": [
+        "tennis"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "Which American made the US Open men’s final before falling in four sets?",
+      "choices": [
+        "Taylor Fritz",
+        "Ben Shelton",
+        "Frances Tiafoe",
+        "Tommy Paul"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Shelton stole the third set but Zverev closed out his second major.",
+      "sourceNote": "https://www.usopen.org/en_US/news/articles/2026-09-12/who_won_the_2026_us_open.html"
+    },
+    {
+      "id": "sports-2026-060",
+      "categoryId": "sports-2026",
+      "tags": [
+        "tennis"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "Whose bid for three straight US Open women’s titles ended in the final?",
+      "choices": [
+        "Coco Gauff",
+        "Aryna Sabalenka",
+        "Iga Świątek",
+        "Naomi Osaka"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Elena Rybakina took the deciding set 6–2 in New York.",
+      "sourceNote": "https://www.usopen.org/en_US/news/articles/2026-09-12/who_won_the_2026_us_open.html"
+    },
+    {
+      "id": "sports-2026-061",
+      "categoryId": "sports-2026",
+      "tags": [
+        "formula-one"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Which F1 team went 1–2 at Albert Park in March?",
+      "choices": [
+        "Ferrari",
+        "McLaren",
+        "Red Bull",
+        "Mercedes"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "George Russell beat teammate Kimi Antonelli by just under three seconds.",
+      "sourceNote": "https://www.formula1.com/en/results/2026/races/1279/australia/race-result"
+    },
+    {
+      "id": "sports-2026-062",
+      "categoryId": "sports-2026",
+      "tags": [
+        "formula-one"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Where did Kimi Antonelli bag his first F1 Grand Prix win?",
+      "choices": [
+        "Australia",
+        "Japan",
+        "China",
+        "Bahrain"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Antonelli turned the tables on Mercedes teammate George Russell in March.",
+      "sourceNote": "https://www.formula1.com/en/results/2026/races/1279/australia/race-result ; https://www.formula1.com/en/latest/article/antonelli-beats-russell-for-maiden-f1-victory-in-china-as-hamilton-takes.5aJsWCPiRhp2euZctEwEYA"
+    },
+    {
+      "id": "sports-2026-063",
+      "categoryId": "sports-2026",
+      "tags": [
+        "formula-one"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Who scored his first Grand Prix podium in Ferrari red in China?",
+      "choices": [
+        "Lewis Hamilton",
+        "Charles Leclerc",
+        "Carlos Sainz",
+        "Sebastian Vettel"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Hamilton’s breakthrough for Ferrari came as Antonelli took his maiden win.",
+      "sourceNote": "https://www.formula1.com/en/latest/article/antonelli-beats-russell-for-maiden-f1-victory-in-china-as-hamilton-takes.5aJsWCPiRhp2euZctEwEYA"
+    },
+    {
+      "id": "sports-2026-064",
+      "categoryId": "sports-2026",
+      "tags": [
+        "formula-one"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "Who became the youngest drivers’ world champion in F1 history?",
+      "choices": [
+        "Oscar Piastri",
+        "Kimi Antonelli",
+        "Lando Norris",
+        "George Russell"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Mercedes’ 20-year-old clinched the title with third place in Mexico City.",
+      "sourceNote": "https://www.fia.com/news/f1-antonelli-crowned-f1s-youngest-world-champion-verstappen-wins-mexico-city"
+    },
+    {
+      "id": "sports-2026-065",
+      "categoryId": "sports-2026",
+      "tags": [
+        "formula-one"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "Who actually won the race the day Antonelli clinched the F1 title?",
+      "choices": [
+        "Max Verstappen",
+        "Lewis Hamilton",
+        "George Russell",
+        "Oscar Piastri"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Verstappen held off Hamilton for his sixth victory at the Mexico City circuit.",
+      "sourceNote": "https://www.fia.com/news/f1-antonelli-crowned-f1s-youngest-world-champion-verstappen-wins-mexico-city"
+    },
+    {
+      "id": "sports-2026-066",
+      "categoryId": "sports-2026",
+      "tags": [
+        "formula-one"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Who finished just 1.672 seconds behind Verstappen in Abu Dhabi?",
+      "choices": [
+        "Kimi Antonelli",
+        "Oscar Piastri",
+        "George Russell",
+        "Lando Norris"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Piastri split the Red Bull winner and the Mercedes of Antonelli at Yas Marina.",
+      "sourceNote": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+    },
+    {
+      "id": "sports-2026-067",
+      "categoryId": "sports-2026",
+      "tags": [
+        "golf"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Who made it back-to-back green jackets at Augusta?",
+      "choices": [
+        "Rory McIlroy",
+        "Scottie Scheffler",
+        "Jon Rahm",
+        "Jordan Spieth"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "McIlroy built a record six-shot lead by the halfway mark.",
+      "sourceNote": "https://apnews.com/live/masters-golf-2026"
+    },
+    {
+      "id": "sports-2026-068",
+      "categoryId": "sports-2026",
+      "tags": [
+        "golf"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "Who shot a closing 65 to win the PGA Championship at Aronimink?",
+      "choices": [
+        "Aaron Rai",
+        "Jon Rahm",
+        "Tommy Fleetwood",
+        "Justin Rose"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Rai finished nine under and three clear in Pennsylvania.",
+      "sourceNote": "https://pgatourmedia.pgatourhq.com/static-assets/page/files/tours/2026/pgatour/pgachampionship/roundInfo/R4_Notes.pdf"
+    },
+    {
+      "id": "sports-2026-069",
+      "categoryId": "sports-2026",
+      "tags": [
+        "golf"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Who went wire to wire to win the US Open at Shinnecock Hills?",
+      "choices": [
+        "Bryson DeChambeau",
+        "Brooks Koepka",
+        "Xander Schauffele",
+        "Wyndham Clark"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Clark had just one shot to spare at the finish.",
+      "sourceNote": "https://www.usopen.com/2026/articles/second-wynd--clark-wins-by-one-at-shinnecock-hills-.html"
+    },
+    {
+      "id": "sports-2026-070",
+      "categoryId": "sports-2026",
+      "tags": [
+        "golf"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "Who birdied the last at Royal Birkdale to snatch the Claret Jug?",
+      "choices": [
+        "Cameron Young",
+        "Sam Burns",
+        "Adam Scott",
+        "Ryan Fox"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Fox birdied four of the final six to beat Young by one.",
+      "sourceNote": "https://www.randa.org/en/articles/ryan-fox-claims-claret-jug-with-spectacular-finish-at-the-154th-open"
+    },
+    {
+      "id": "sports-2026-071",
+      "categoryId": "sports-2026",
+      "tags": [
+        "golf"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-07",
+      "prompt": "Ryan Fox became only the second Open champion from which country?",
+      "choices": [
+        "New Zealand",
+        "Australia",
+        "South Africa",
+        "Canada"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Fox followed fellow Kiwi Bob Charles into the winner’s circle.",
+      "sourceNote": "https://www.randa.org/en/articles/ryan-fox-claims-claret-jug-with-spectacular-finish-at-the-154th-open"
+    },
+    {
+      "id": "sports-2026-072",
+      "categoryId": "sports-2026",
+      "tags": [
+        "ufc"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "Where did the UFC set up its Octagon for Freedom 250?",
+      "choices": [
+        "Lincoln Memorial steps",
+        "Capitol Rotunda",
+        "White House South Lawn",
+        "Washington Monument grounds"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Seven fights went down on the South Lawn on June 14.",
+      "sourceNote": "https://www.ufc.com/news/ufc-freedom-250-results-highlights-interviews"
+    },
+    {
+      "id": "sports-2026-073",
+      "categoryId": "sports-2026",
+      "tags": [
+        "ufc"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Who dethroned Ilia Topuria for the undisputed UFC lightweight belt?",
+      "choices": [
+        "Max Holloway",
+        "Charles Oliveira",
+        "Dustin Poirier",
+        "Justin Gaethje"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Topuria didn’t come back out after four rounds against Gaethje.",
+      "sourceNote": "https://www.ufc.com/news/ufc-freedom-250-results-highlights-interviews"
+    },
+    {
+      "id": "sports-2026-074",
+      "categoryId": "sports-2026",
+      "tags": [
+        "ufc"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-06",
+      "prompt": "How many of the seven UFC Freedom 250 fights went to the judges’ scorecards for a decision?",
+      "choices": [
+        "Two",
+        "Four",
+        "Zero",
+        "Six"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Every single bout finished inside the distance.",
+      "sourceNote": "https://www.ufc.com/news/ufc-freedom-250-results-highlights-interviews"
+    },
+    {
+      "id": "sports-2026-075",
+      "categoryId": "sports-2026",
+      "tags": [
+        "boxing"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "Who outpointed Tyson Fury to become a three-time heavyweight world champion?",
+      "choices": [
+        "Anthony Joshua",
+        "Oleksandr Usyk",
+        "Deontay Wilder",
+        "Daniel Dubois"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Joshua took the vacant WBA super title in front of 74,075 fans.",
+      "sourceNote": "https://www.bbc.com/sport/boxing/articles/cry86e9jv18wo"
+    },
+    {
+      "id": "sports-2026-076",
+      "categoryId": "sports-2026",
+      "tags": [
+        "boxing"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Which city heard the jeers at the end of Joshua vs. Fury?",
+      "choices": [
+        "London",
+        "Riyadh",
+        "Cardiff",
+        "Manchester"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The long-awaited fight ended on points at Principality Stadium.",
+      "sourceNote": "https://www.bbc.com/sport/boxing/articles/cry86e9jv18wo"
+    },
+    {
+      "id": "sports-2026-077",
+      "categoryId": "sports-2026",
+      "tags": [
+        "cricket"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Who became the first team to win consecutive men’s T20 World Cups?",
+      "choices": [
+        "Australia",
+        "India",
+        "England",
+        "New Zealand"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "India hammered New Zealand by 96 runs in Ahmedabad.",
+      "sourceNote": "https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/news/live-india-new-zealand-chase-world-cup-glory"
+    },
+    {
+      "id": "sports-2026-078",
+      "categoryId": "sports-2026",
+      "tags": [
+        "cricket"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-03",
+      "prompt": "Which city hosted India’s men’s T20 World Cup triumph?",
+      "choices": [
+        "Mumbai",
+        "Chennai",
+        "Kolkata",
+        "Ahmedabad"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "India celebrated at the very ground where it lost the 2023 ODI World Cup final.",
+      "sourceNote": "https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/news/live-india-new-zealand-chase-world-cup-glory"
+    },
+    {
+      "id": "sports-2026-079",
+      "categoryId": "sports-2026",
+      "tags": [
+        "running"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Which city saw the first official sub-two-hour men’s marathon?",
+      "choices": [
+        "Berlin",
+        "London",
+        "Chicago",
+        "Tokyo"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Sabastian Sawe stopped the clock at 1:59:30 on April 26.",
+      "sourceNote": "https://www.worldathletics.org/en/news/sawe-two-hour-assefa-world-record-london-marathon"
+    },
+    {
+      "id": "sports-2026-080",
+      "categoryId": "sports-2026",
+      "tags": [
+        "running"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "What place did a 1:59:41 marathon get you in London this April?",
+      "choices": [
+        "First",
+        "Third",
+        "Second",
+        "Fourth"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Yomif Kejelcha ran 1:59:41 and still finished second.",
+      "sourceNote": "https://www.worldathletics.org/en/competitions/calendar-results/results/7235562"
+    },
+    {
+      "id": "sports-2026-081",
+      "categoryId": "sports-2026",
+      "tags": [
+        "college-hoops"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Who blew out South Carolina 79–51 for a first NCAA women’s basketball title?",
+      "choices": [
+        "UConn",
+        "LSU",
+        "UCLA",
+        "Texas"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "UCLA won a battle of two number-one seeds by 28.",
+      "sourceNote": "https://www.ncaa.com/news/basketball-women/article/2026-04-05/ucla-wins-2026-di-womens-basketball-championship"
+    },
+    {
+      "id": "sports-2026-082",
+      "categoryId": "sports-2026",
+      "tags": [
+        "super-bowl"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "How many field goals did Seattle’s Jason Myers kick to set a Super Bowl record?",
+      "choices": [
+        "Three",
+        "Four",
+        "Six",
+        "Five"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Myers scored 17 points, four more than the entire Patriots team.",
+      "sourceNote": "https://www.nfl.com/news/seahawks-jason-myers-first-200-point-scorer-record-five-field-goals-super-bowl-lx"
+    },
+    {
+      "id": "sports-2026-083",
+      "categoryId": "sports-2026",
+      "tags": [
+        "winter-olympics"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Who took women’s freeski halfpipe gold with a 94.75 in Livigno?",
+      "choices": [
+        "Li Fanghui",
+        "Eileen Gu",
+        "Cassie Sharpe",
+        "Rachael Karker"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Gu topped the Olympic results on February 22 with Li second on 93.",
+      "sourceNote": "https://www.fis-ski.com/DB/general/results.html?raceid=19025&sectorcode=FS"
+    },
+    {
+      "id": "sports-2026-084",
+      "categoryId": "sports-2026",
+      "tags": [
+        "winter-olympics"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Which nation piled up 41 medals at Milano Cortina, including 18 golds?",
+      "choices": [
+        "Norway",
+        "Germany",
+        "United States",
+        "Italy"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Norway sailed past its 35-medal target with 12 silvers and 11 bronzes alongside the golds.",
+      "sourceNote": "https://www.teamnor.no/en/mesterskap/milano-cortina-2026/"
+    },
+    {
+      "id": "sports-2026-085",
+      "categoryId": "sports-2026",
+      "tags": [
+        "winter-olympics"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Which race put the finishing touch on Klæbo’s six-gold sweep?",
+      "choices": [
+        "Team sprint",
+        "50 km mass start",
+        "Individual sprint",
+        "10 km interval start"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Klæbo led a Norwegian podium sweep by 17.5 seconds.",
+      "sourceNote": "https://www.olympics.com/en/news/winter-olympics-2026-johannes-hosflot-kl%C3%A6bo-wins-50km-mass-start-for-record-sixth-gold"
+    },
+    {
+      "id": "sports-2026-086",
+      "categoryId": "sports-2026",
+      "tags": [
+        "cycling"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "Who rode into Paris in yellow for a record-tying fifth Tour de France win?",
+      "choices": [
+        "Jonas Vingegaard",
+        "Tadej Pogačar",
+        "Primož Roglič",
+        "Remco Evenepoel"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Pogačar still found the energy to attack on Montmartre on the final day.",
+      "sourceNote": "https://www.letour.fr/en/news/2026/van-der-poel-and-pogacar-illuminate-paris/1356643"
+    },
+    {
+      "id": "sports-2026-087",
+      "categoryId": "sports-2026",
+      "tags": [
+        "cycling"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-08",
+      "prompt": "Who won the last stage in Nice to seal the Tour de France Femmes title?",
+      "choices": [
+        "Katarzyna Niewiadoma-Phinney",
+        "Pauline Ferrand-Prévot",
+        "Lotte Kopecky",
+        "Demi Vollering"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Vollering took both the stage and the yellow jersey on August 9.",
+      "sourceNote": "https://www.letourfemmes.fr/en/news/2026/stage-9/demi-vollering-the-sun-queen/1302610"
+    },
+    {
+      "id": "sports-2026-088",
+      "categoryId": "sports-2026",
+      "tags": [
+        "baseball"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-08",
+      "prompt": "Who stormed back in the third inning to win the Little League World Series 11–2?",
+      "choices": [
+        "Japan",
+        "Mexico",
+        "Curaçao",
+        "Venezuela"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Curaçao beat the Mountain region team on August 30.",
+      "sourceNote": "https://www.littleleague.org/world-series/2026/llbws/news/little-league-baseball-world-series-game-38-recap/"
+    },
+    {
+      "id": "sports-2026-089",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-cup"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Which US forward scored twice before halftime in the World Cup opener against Paraguay?",
+      "choices": [
+        "Christian Pulisic",
+        "Folarin Balogun",
+        "Gio Reyna",
+        "Tim Weah"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Balogun struck in the 31st minute and again in first-half stoppage time.",
+      "sourceNote": "https://www.fifa.com/en/match-centre/match/17/285023/289273/400021458"
+    },
+    {
+      "id": "sports-2026-090",
+      "categoryId": "sports-2026",
+      "tags": [
+        "world-series"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-10",
+      "prompt": "How many years had Milwaukee waited between World Series appearances?",
+      "choices": [
+        "44",
+        "34",
+        "54",
+        "24"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The Brewers finally returned and won it all in their 57th season in Milwaukee.",
+      "sourceNote": "https://www.mlb.com/news/brewers-beat-rays-game-5-win-2026-world-series"
+    }
+  ]
+}

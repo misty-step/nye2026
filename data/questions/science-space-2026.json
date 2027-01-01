@@ -1,0 +1,1589 @@
+{
+  "categoryId": "science-space-2026",
+  "categoryName": "Science & Space",
+  "accentIcon": "rocket",
+  "tagline": "Moon snacks, mystery fossils, and a cow with a broom",
+  "questions": [
+    {
+      "id": "sci-eclipse-country",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "eclipse"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-08",
+      "prompt": "Millions packed which country on August 12 for its first total solar eclipse in over a century?",
+      "choices": [
+        "Greece",
+        "Norway",
+        "Spain",
+        "Germany"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "In the city of A Coruña alone, around 225,000 people turned out to watch.",
+      "sourceNote": "AP & Euronews, Aug 12 2026"
+    },
+    {
+      "id": "sci-artemis-first",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "artemis",
+        "moon"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "What did the Artemis II astronauts do in April for the first time in more than 50 years?",
+      "choices": [
+        "Walk on the Moon",
+        "Fly around the Moon",
+        "Orbit the planet Mars",
+        "Land on an asteroid"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The last people to make the trip flew on Apollo 17, back in December 1972.",
+      "sourceNote": "NASA 2026 year in review, Dec 22 2026"
+    },
+    {
+      "id": "sci-ig-nobel-urinal",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "ig-nobel"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "The 2026 Ig Nobel Physics Prize celebrated a noble quest to design what?",
+      "choices": [
+        "A tangle-free cable",
+        "A silent potato chip bag",
+        "A splash-free urinal",
+        "A spill-proof wine glass"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The winners used real differential equations to protect the world's trousers.",
+      "sourceNote": "Improbable Research, Ig Nobel Physics Prize, Sep 3 2026"
+    },
+    {
+      "id": "sci-stinky-planet",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "exoplanets"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Scientists said planet L 98-59 d could be a whole new type of world. What would it smell like?",
+      "choices": [
+        "Burnt toast",
+        "Rotten eggs",
+        "Fresh bread",
+        "Wet dog"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "It's a molten ball with a magma ocean and a thick, sulfur-filled sky, so skip the vacation.",
+      "sourceNote": "BBC Sky at Night Magazine, Dec 31 2026"
+    },
+    {
+      "id": "sci-riemann",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "math",
+        "ai"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "A famous math puzzle about prime numbers was cracked with AI's help in November. How long had it stood unsolved?",
+      "choices": [
+        "1,670 years",
+        "167 years",
+        "16 years",
+        "67 years"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The Riemann hypothesis proof ran to 17 million lines of computer code.",
+      "sourceNote": "Science, Dec 17 2026; Scientific American, Nov 20-21 2026"
+    },
+    {
+      "id": "sci-artemis-toilet",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "artemis",
+        "oops"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "How did NASA fix the frozen, blocked toilet plumbing on the way to the Moon?",
+      "choices": [
+        "Hit the pipe with a wrench",
+        "Poured hot coffee down it",
+        "Waited for it to fix itself",
+        "Turned the ship to face the Sun"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "When told the toilet was fully back in action, Christina Koch replied, \"And the crew rejoices!\"",
+      "sourceNote": "CNN, Apr 7 2026"
+    },
+    {
+      "id": "sci-mercury-arrival",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "space",
+        "planets"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "After eight years of travel, the BepiColombo spacecraft went into orbit around which planet in November?",
+      "choices": [
+        "Mercury",
+        "Neptune",
+        "Saturn",
+        "Venus"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It's so close to the Sun that the hard part wasn't getting there, it was slowing down.",
+      "sourceNote": "BBC Sky at Night & TIME, Nov 21 2026"
+    },
+    {
+      "id": "sci-nobel-oldest",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "nobel",
+        "records"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "Henri Kagan won a 2026 Nobel Prize in Chemistry. How old was he?",
+      "choices": [
+        "65",
+        "45",
+        "75",
+        "95"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "He described the key effect in 1986, so the call from Stockholm took a mere 40 years.",
+      "sourceNote": "SUCCESS & Curiostats (Nobel API), Oct 2026"
+    },
+    {
+      "id": "sci-hell-chicken",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "dinosaurs"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "The feathered dinosaur nicknamed the \"hell chicken,\" revealed in October, was likely munching on what?",
+      "choices": [
+        "Seaweed",
+        "Baby T. rexes",
+        "Fruit",
+        "Lava rocks"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Its jaw slid back and forth like a parrot's, so it was making smoothies while T. rex made enemies.",
+      "sourceNote": "Nature Communications, Oct 10 2026; Discover"
+    },
+    {
+      "id": "sci-ig-nobel-underwear",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "ig-nobel"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "An Ig Nobel Prize went to scientists who buried 1,000 pairs of what to test soil health?",
+      "choices": [
+        "Sneakers",
+        "Underpants",
+        "Mittens",
+        "Jeans"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "They dug them up two months later, because healthier soil chews through more cotton.",
+      "sourceNote": "Improbable Research, Ig Nobel winners, Sep 3 2026"
+    },
+    {
+      "id": "sci-change7-delay",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "moon",
+        "china"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-08",
+      "prompt": "What did China do with its much-hyped Chang'e 7 Moon mission in August?",
+      "choices": [
+        "Brought back Moon ice",
+        "Landed it on the wrong crater",
+        "Called it off a day before launch",
+        "Lost it behind the Moon"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The next good window is in 2027, because the landing site's lighting has to be just right.",
+      "sourceNote": "The Register, Aug 24 2026; NARIT"
+    },
+    {
+      "id": "sci-new-glenn",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "rockets",
+        "oops"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Whose giant New Glenn rocket exploded on its Florida launch pad in May?",
+      "choices": [
+        "Richard Branson's Virgin",
+        "Elon Musk's SpaceX",
+        "Jeff Bezos's Blue Origin",
+        "Boeing's Starliner team"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It wasn't even launching: the 32-story rocket blew up in a ground test and took out part of the pad.",
+      "sourceNote": "TIME, top space stories, Dec 17 2026 (May 28 2026)"
+    },
+    {
+      "id": "sci-swift-rescue",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "space",
+        "oops"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-Q3",
+      "prompt": "A robot spacecraft was launched in July to save NASA's sinking Swift telescope. How did that go?",
+      "choices": [
+        "It never managed to grab it",
+        "It rescued the wrong one",
+        "It towed it to safety",
+        "It crashed right into it"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The rescuer had problems of its own, and Swift burned up over Indonesia in November after 22 years.",
+      "sourceNote": "NASA, Sep 28 & Nov 4 2026; Astronomy magazine"
+    },
+    {
+      "id": "sci-eclipse-length",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "eclipse"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-08",
+      "prompt": "Eclipse chasers flew across the world for August's big event. At the very best viewing spot, how long did total darkness last?",
+      "choices": [
+        "Over an hour",
+        "About 2 minutes",
+        "About 30 minutes",
+        "About 10 minutes"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Some hotel rooms in Iceland had been booked 14 years ahead for a similarly short show.",
+      "sourceNote": "BBC & Euronews, Aug 12 2026"
+    },
+    {
+      "id": "sci-ai-math-breakthrough",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "math",
+        "ai"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "What did the journal Science name its 2026 Breakthrough of the Year?",
+      "choices": [
+        "Cloning a mammoth",
+        "Room-temperature fusion",
+        "A cure for baldness",
+        "AI transforming math"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Just a few years ago, chatbots struggled to count the Rs in \"strawberry.\"",
+      "sourceNote": "Science, Breakthrough of the Year, Dec 17 2026"
+    },
+    {
+      "id": "sci-el-nino",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "climate"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-ALL",
+      "prompt": "Which Pacific weather pattern hit record strength in late 2026 and scrambled weather worldwide?",
+      "choices": [
+        "El Niño",
+        "La Niña",
+        "The Mistral",
+        "The Gulf Stream"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The UN's weather agency called it the strongest in its records, which go back to 1950.",
+      "sourceNote": "World Meteorological Organization, Dec 11 2026"
+    },
+    {
+      "id": "sci-nobel-chemistry",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "nobel"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-10",
+      "prompt": "The 2026 Nobel Prize in Chemistry rewarded work on molecules that come in two versions. What's the difference?",
+      "choices": [
+        "They are wet and dry",
+        "They are mirror images",
+        "They are old and new",
+        "They are hot and cold"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Life on Earth uses only one \"hand\" of these molecules, and the winners showed how that could start.",
+      "sourceNote": "NobelPrize.org, Chemistry 2026 (Kagan, Soai), Oct 7 2026"
+    },
+    {
+      "id": "sci-bees-ball",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Bumblebees in a June study solved a puzzle to reach out-of-reach sugar. How?",
+      "choices": [
+        "By pushing a ball into place",
+        "By untying a shoelace",
+        "By forming a bee ladder",
+        "By ringing a tiny bell"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Not bad for an animal with a brain the size of a seed.",
+      "sourceNote": "Scientific American, Dec 24 2026 (Science, Jun 2026)"
+    },
+    {
+      "id": "sci-ig-nobel-necroprint",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "ig-nobel"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-09",
+      "prompt": "Ig Nobel winners turned part of a dead insect into an ultra-fine 3D printer nozzle. Which part?",
+      "choices": [
+        "A bee's stinger",
+        "A moth's antenna",
+        "A mosquito's snout",
+        "A beetle's horn"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "They gave the technique the delightful name \"necroprinting.\"",
+      "sourceNote": "Improbable Research, Ig Nobel Technology Prize, Sep 3 2026"
+    },
+    {
+      "id": "sci-artemis-capsule",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "artemis",
+        "moon"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "What name did the Artemis II astronauts give their Orion spacecraft?",
+      "choices": [
+        "Endurance",
+        "Unity",
+        "Serenity",
+        "Integrity"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "They also proposed the name for a crater, so it may end up on maps of the Moon.",
+      "sourceNote": "Royal Museums Greenwich, 2026 review; NBC News, Apr 16 2026"
+    },
+    {
+      "id": "sci-voyager-age",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "space"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "Voyager 1 passed a huge distance milestone in 2026. In which decade did it leave Earth?",
+      "choices": [
+        "The 2000s",
+        "The 1990s",
+        "The 1970s",
+        "The 1950s"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It launched the same year the first Star Wars hit theaters and is still phoning home.",
+      "sourceNote": "Royal Museums Greenwich: launched Sep 5 1977, milestone Nov 18 2026"
+    },
+    {
+      "id": "sci-doolysaurus",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "dinosaurs"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-03",
+      "prompt": "Baby dinosaur Doolysaurus was named after a famous cartoon character from which country?",
+      "choices": [
+        "South Korea",
+        "Mexico",
+        "Japan",
+        "France"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It was about the size of a turkey, and one of the scientists thinks it looked like a little lamb.",
+      "sourceNote": "UT Austin News, Mar 19 2026"
+    },
+    {
+      "id": "sci-mmx-phobos",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "space",
+        "mars"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-10",
+      "prompt": "Japan launched a mission in October to land on Phobos and bring a bit of it home. What is Phobos?",
+      "choices": [
+        "A near-Earth comet",
+        "A dwarf planet",
+        "A ring of Saturn",
+        "A moon of Mars"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The plan is to grab about 10 grams of soil and get it back to Earth in 2031.",
+      "sourceNote": "TIME, MMX launch, Oct 20 2026"
+    },
+    {
+      "id": "sci-starship-orbit",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "spacex",
+        "rockets"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-09",
+      "prompt": "Starship finally reached orbit in September 2026. Which numbered flight was it?",
+      "choices": [
+        "The 3rd",
+        "The 30th",
+        "The 7th",
+        "The 14th"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The 40-story rocket dropped off 26 Starlink satellites on its first trip to orbit.",
+      "sourceNote": "SpaceX & Reuters, Flight 14, Sep 28 2026"
+    },
+    {
+      "id": "sci-astronaut-phones",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "space",
+        "gadgets"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "NASA changed its rules in 2026 so astronauts can take what everyday item to space?",
+      "choices": [
+        "Their own pillows",
+        "Their smartphones",
+        "Their house keys",
+        "Their pet hamsters"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The Moon crew used theirs for selfies with planet Earth, and one doubled as a shaving mirror.",
+      "sourceNote": "USA Today, Apr 3 2026; Space.com, Apr 8 2026"
+    },
+    {
+      "id": "sci-sashimi-bot",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "robots",
+        "food"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "A three-armed Norwegian robot mastered which delicate kitchen job in 2026?",
+      "choices": [
+        "Peeling grapes",
+        "Slicing sashimi",
+        "Decorating cupcakes",
+        "Folding dumplings"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "One arm cuts, one steadies the salmon, and one picks up the slices with chopsticks.",
+      "sourceNote": "npj Robotics, Jun 9 2026; Stuff"
+    },
+    {
+      "id": "sci-artemis-launch-day",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "artemis",
+        "moon"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Artemis II blasted off for the Moon on which very un-serious date?",
+      "choices": [
+        "Friday the 13th",
+        "April Fools' Day",
+        "Groundhog Day",
+        "Star Wars Day"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "No joke: nearly 10 days later the crew splashed down safely off San Diego.",
+      "sourceNote": "NASA Artemis II mission recap, Apr 22 2026"
+    },
+    {
+      "id": "sci-ig-nobel-milk",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "ig-nobel"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "A 2026 Ig Nobel Prize honored the finding that which creature's milk packs triple the energy of cow's milk?",
+      "choices": [
+        "A vampire bat",
+        "A dolphin",
+        "A hedgehog",
+        "A cockroach"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Please enjoy that thought with your next latte.",
+      "sourceNote": "Improbable Research, Ig Nobel Chemistry Prize, Sep 3 2026"
+    },
+    {
+      "id": "sci-giant-octopus",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "fossils",
+        "ocean"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Fossil jaws revealed a real-life \"kraken\" from the age of dinosaurs. What was it?",
+      "choices": [
+        "A giant octopus",
+        "A giant seahorse",
+        "A giant lobster",
+        "A giant jellyfish"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It may have reached 62 feet, about as long as a semitrailer truck.",
+      "sourceNote": "Science, Apr 23 2026"
+    },
+    {
+      "id": "sci-mars-marathon",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "mars",
+        "records"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "NASA's Perseverance rover completed what sporty distance on Mars in June?",
+      "choices": [
+        "An Ironman",
+        "A 100-meter dash",
+        "A marathon",
+        "A 5K run"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It took five years and four months, which is still twice as fast as the last rover to do it.",
+      "sourceNote": "NASA/JPL, Jun 23 2026"
+    },
+    {
+      "id": "sci-iss-medical",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "space",
+        "iss"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "What happened at the International Space Station in January for the first time in its history?",
+      "choices": [
+        "A burglar alarm",
+        "A medical evacuation",
+        "A baby shower",
+        "A surprise wedding"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Four astronauts came home about a month early because one needed care the station couldn't provide.",
+      "sourceNote": "Space.com & BBC, Jan 15 2026"
+    },
+    {
+      "id": "sci-weight-pill",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "medicine"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "What made the weight-loss drug Foundayo, approved April 1, easier to live with than earlier rivals?",
+      "choices": [
+        "It's a patch you wear asleep",
+        "It's a once-a-year injection",
+        "It's a chocolate-flavored gum",
+        "It's a pill with no food rules"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The rival Wegovy pill has to be taken on an empty stomach, followed by a 30-minute wait.",
+      "sourceNote": "FDA, Apr 1 2026; Medical Daily, Dec 30 2026"
+    },
+    {
+      "id": "sci-curiosity-molecules",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "mars"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "Scientists found Mars's most diverse set of organic molecules yet in a rock nicknamed after which fossil hunter?",
+      "choices": [
+        "Louis Leakey",
+        "Alan Grant",
+        "Mary Anning",
+        "Indiana Jones"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Seven of the 21 molecules had never been seen on the Red Planet before.",
+      "sourceNote": "BBC Sky at Night Magazine, Dec 31 2026 (announced Apr 2026)"
+    },
+    {
+      "id": "sci-fossil-vomit",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "fossils"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-ALL",
+      "prompt": "Scientists identified a lime-sized, 290-million-year-old fossil from Germany as what?",
+      "choices": [
+        "A chewed toy",
+        "An eyeball",
+        "A bird's egg",
+        "Vomit"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Inside were bones from at least three animals, so somebody clearly overdid it at dinner.",
+      "sourceNote": "Science News, 2026 fossil finds, Dec 30 2026"
+    },
+    {
+      "id": "sci-bullet-solar",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "energy"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-03",
+      "prompt": "Scientists recycled centuries-old lead bullets into what modern, peaceful technology?",
+      "choices": [
+        "Solar cells",
+        "Phone screens",
+        "Pacemakers",
+        "Hearing aids"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "They performed just as well as cells made with pricey lab-grade ingredients.",
+      "sourceNote": "Cell Reports Physical Science, Mar 25 2026"
+    },
+    {
+      "id": "sci-bonobo-juice",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-02",
+      "prompt": "Kanzi the bonobo wowed scientists by keeping track of which pretend item?",
+      "choices": [
+        "Imaginary juice",
+        "An invisible friend",
+        "A cardboard sword",
+        "A toy telephone"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Researchers mimed pouring a drink into empty cups, and the ape still knew which one was \"full.\"",
+      "sourceNote": "Scientific American, Dec 24 2026 (published Feb 2026)"
+    },
+    {
+      "id": "sci-ig-nobel-teens",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "ig-nobel"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "According to Ig Nobel-winning research, babies smell wonderful to their parents. Who doesn't?",
+      "choices": [
+        "Toddlers",
+        "Newborn twins",
+        "Grandparents",
+        "Teenagers"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Parents of 14-year-olds everywhere felt deeply seen by science.",
+      "sourceNote": "Improbable Research, Ig Nobel Olfaction Prize, Sep 3 2026"
+    },
+    {
+      "id": "sci-november-heat",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "climate"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "November 2026 was the first month on record to do what?",
+      "choices": [
+        "Top 2°C above pre-industrial temps",
+        "Beat 1.5°C of warming worldwide",
+        "Be hotter than the month of July",
+        "Have no snow anywhere on Earth"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "A monster El Niño poured extra heat onto an already warming planet.",
+      "sourceNote": "Copernicus Climate Change Service, Dec 9 2026"
+    },
+    {
+      "id": "sci-hearing-gene",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "medicine",
+        "genes"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-ALL",
+      "prompt": "In 2026 the FDA approved its first gene therapy for an inherited loss of which sense?",
+      "choices": [
+        "Touch",
+        "Smell",
+        "Taste",
+        "Hearing"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "In the trial, 80% of the 20 children tested gained meaningful hearing.",
+      "sourceNote": "UF Medical Sciences & Medical Daily (Otarmeni), Dec 2026"
+    },
+    {
+      "id": "sci-cow-veronika",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "Veronika the cow became a scientific sensation in January for using what to scratch herself?",
+      "choices": [
+        "A tree stump",
+        "A rake",
+        "A broom",
+        "A hairbrush"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "She uses the bristles for her back and the smooth handle for her more delicate areas.",
+      "sourceNote": "Scientific American, Dec 24 2026; Current Biology"
+    },
+    {
+      "id": "sci-eclipse-iceland",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "eclipse"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-08",
+      "prompt": "August's eclipse brought totality to Reykjavik for the first time since which year?",
+      "choices": [
+        "1815",
+        "1954",
+        "1666",
+        "1433"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "After nearly 600 years of waiting, much of western Iceland got clouds and rain.",
+      "sourceNote": "Euronews, Aug 12 2026"
+    },
+    {
+      "id": "sci-tape-screech",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "physics"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Why does sticky tape shriek when you rip it off the roll, according to a 2026 study?",
+      "choices": [
+        "Tiny cracks break the sound barrier",
+        "The glue boils for a split second",
+        "The cardboard tube acts as a flute",
+        "Trapped insects are complaining"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "So yes, you've probably been setting off miniature shock waves every time you wrap a gift.",
+      "sourceNote": "Physical Review E, Feb 24 2026; Science, Feb 20 2026"
+    },
+    {
+      "id": "sci-starry-night",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "space",
+        "art"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "Scientists worked out the real night sky behind which famous painting?",
+      "choices": [
+        "Munch's The Scream",
+        "Dalí's melting clocks",
+        "Van Gogh's Starry Night",
+        "Monet's Water Lilies"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The best match for its Moon and Venus is the dawn sky of around July 22, 1889.",
+      "sourceNote": "Scientific Reports, Oct 22 2026"
+    },
+    {
+      "id": "sci-purple-potato",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "space",
+        "food"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "An astronaut's photo of a purple, tentacled \"alien\" went viral in March. What was it?",
+      "choices": [
+        "A melted crayon",
+        "A sprouting potato",
+        "A rubber octopus",
+        "A moldy sock"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Astronaut Don Pettit had named his orbiting veggie Spudnik-1.",
+      "sourceNote": "BBC Sky at Night Magazine, Dec 31 2026"
+    },
+    {
+      "id": "sci-dolly-worm",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "animals",
+        "culture"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "Scientists named a deep-sea worm with long, pale, flowing strands in tribute to which late music legend?",
+      "choices": [
+        "Tina Turner",
+        "Dolly Parton",
+        "Whitney Houston",
+        "Aretha Franklin"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "News of her death came as the team studied the worm, and they insisted it had to be a beautiful one.",
+      "sourceNote": "Natural History Museum, London, Nov 26 2026"
+    },
+    {
+      "id": "sci-dogs-eavesdrop",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "A January study confirmed what many pet owners suspected: some gifted dogs learn new words how?",
+      "choices": [
+        "By eavesdropping on us",
+        "By reading our lips",
+        "By watching television",
+        "By listening to birds"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Say a toy's name to a friend and these furry geniuses can later pick it from a lineup.",
+      "sourceNote": "Scientific American, Dec 24 2026"
+    },
+    {
+      "id": "sci-artemis-canadian",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "artemis",
+        "moon"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Artemis II carried the first non-American ever to fly to the Moon. Which country was he from?",
+      "choices": [
+        "Japan",
+        "Italy",
+        "Britain",
+        "Canada"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Jeremy Hansen had never even been to space before, so his very first trip was around the Moon.",
+      "sourceNote": "TIME, top space stories, Dec 17 2026; Canadian Space Agency"
+    },
+    {
+      "id": "sci-ai-doctor-bill",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "medicine",
+        "ai"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-ALL",
+      "prompt": "Researchers compared treatment plans from AI with those from real doctors. What was the catch with the AI's?",
+      "choices": [
+        "They always prescribed a nap",
+        "They cost about three times as much",
+        "They took three times as long",
+        "They were all written in Latin"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Blame all the extra tests: about $314 a visit, against $97 for the humans.",
+      "sourceNote": "Stuff, 18 key science stories of 2026, Dec 31 2026"
+    },
+    {
+      "id": "sci-new-penguin",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "DNA tests revealed that gentoo penguins are really how many separate species?",
+      "choices": [
+        "Four",
+        "Nine",
+        "Seventeen",
+        "Two"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "One had never been recognized, making it the first newly named penguin species in over a century.",
+      "sourceNote": "ScienceDaily / UC Berkeley, Sep 21 2026"
+    },
+    {
+      "id": "sci-candyfloss-planets",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "exoplanets"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Two newly found planets are Jupiter-sized but absurdly light. NASA compared their density to what?",
+      "choices": [
+        "Bowling balls",
+        "Cotton candy",
+        "Wet cement",
+        "Solid gold"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Astronomers officially file worlds like these under the name \"super-puffs.\"",
+      "sourceNote": "NASA TESS release, Jun 24 2026"
+    },
+    {
+      "id": "sci-slash-snake",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "animals",
+        "culture"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-ALL",
+      "prompt": "A newly described New Guinea snake was named after which rock guitarist?",
+      "choices": [
+        "Keith Richards",
+        "Slash",
+        "Brian May",
+        "Jimmy Page"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Lielaphis slashi comes out at night, which seems about right for Guns N' Roses.",
+      "sourceNote": "American Museum of Natural History, Dec 10 2026"
+    },
+    {
+      "id": "sci-new-cat",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "In September, scientists named a brand new wild species of which animal for the first time in over 100 years?",
+      "choices": [
+        "An elephant",
+        "A cat",
+        "A wolf",
+        "A bear"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The tilcayo lives in Bolivia's cloud forest and weighs about 3 pounds.",
+      "sourceNote": "Reuters & National Geographic, Sep 17 2026"
+    },
+    {
+      "id": "sci-cartwheel-snakes",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-10",
+      "prompt": "What surprising getaway move did scientists film tiny Southeast Asian snakes doing?",
+      "choices": [
+        "Belly flops",
+        "Backstroke",
+        "Moonwalks",
+        "Cartwheels"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "They flip tail over head at up to 8 miles an hour while keeping their heads steady.",
+      "sourceNote": "Science News, Oct 19 2026"
+    },
+    {
+      "id": "sci-nobel-medicine",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "nobel",
+        "brain"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "The 2026 Nobel Prize in Medicine went to scientists who learned to switch brain cells on and off using what?",
+      "choices": [
+        "Caffeine",
+        "Sound",
+        "Magnets",
+        "Light"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The secret ingredient came from humble light-seeking algae.",
+      "sourceNote": "NobelPrize.org, Medicine 2026 (Deisseroth, Hegemann, Nagel), Oct 5 2026"
+    },
+    {
+      "id": "sci-molerat-queen",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "How do naked mole rat queens stop every other female in the colony from having babies?",
+      "choices": [
+        "With a nightly patrol",
+        "With a hypnotic song",
+        "With a special smell",
+        "With poisoned food"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "When scientists kept applying the scent after removing the queen, nobody tried to take her throne.",
+      "sourceNote": "Nature, Jul 15 2026"
+    },
+    {
+      "id": "sci-nobel-literature",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "nobel",
+        "culture"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "What was Anne Carson doing when the phone rang about her 2026 Nobel Prize in Literature?",
+      "choices": [
+        "Sleeping on a plane",
+        "Teaching a yoga class",
+        "Sweeping the kitchen floor",
+        "Skydiving in New Zealand"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The Canadian poet kept turning the phone off until her husband made her call back.",
+      "sourceNote": "Nobel Prize telephone interview, Oct 8 2026"
+    },
+    {
+      "id": "sci-starship-catch",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "spacex",
+        "rockets"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "How did SpaceX's Starship tower grab both halves of the giant rocket in December?",
+      "choices": [
+        "With mechanical chopsticks",
+        "With a huge magnet",
+        "With a giant net",
+        "With a pool of foam"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It caught the booster first, then the ship about 22 hours later, a first for any orbital rocket.",
+      "sourceNote": "SpaceX Flight 16 & Spaceflight Now, Dec 21-22 2026"
+    },
+    {
+      "id": "sci-trex-walk",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "dinosaurs"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "The first adult T. rex trackway ever identified suggests the beast was strolling at what pace?",
+      "choices": [
+        "A racehorse's gallop",
+        "A brisk human walk",
+        "A snail's crawl",
+        "A cyclist's sprint"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The footprints are about 3 feet long, and a high school teacher found them.",
+      "sourceNote": "Denver Museum of Nature & Science, Sep 8 2026; Science News"
+    },
+    {
+      "id": "sci-nobel-physics",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "nobel"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "The 2026 Nobel Prize in Physics honored a giant particle detector built out of what?",
+      "choices": [
+        "Ice at the South Pole",
+        "Sand in the Sahara",
+        "Glass in the Alps",
+        "Salt in the Dead Sea"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "IceCube uses a cubic kilometer of ice to catch ghostly particles from violent events in deep space.",
+      "sourceNote": "NobelPrize.org, Physics 2026 (Francis Halzen), Oct 6 2026"
+    },
+    {
+      "id": "sci-pig-kidney",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "medicine"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "In November, Molly Falco became the first person to go a full year off dialysis thanks to a kidney from which animal?",
+      "choices": [
+        "A baboon",
+        "A sheep",
+        "A pig",
+        "A cow"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "She named it Lily, after the flowers her family sent her.",
+      "sourceNote": "Wyss Institute at Harvard, Dec 7 2026"
+    },
+    {
+      "id": "sci-artemis-nutella",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "artemis",
+        "food"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "What was spotted floating through the Artemis II capsule minutes before it broke the distance record?",
+      "choices": [
+        "A can of Pringles",
+        "A slice of pizza",
+        "A jar of Nutella",
+        "A rubber duck"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "NASA insisted it wasn't product placement, while Nutella bragged of traveling \"further than any spread in history.\"",
+      "sourceNote": "CBS News, May 1 2026"
+    },
+    {
+      "id": "sci-spinosaurus",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "dinosaurs"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "A new Spinosaurus species found in the Sahara had what on its head?",
+      "choices": [
+        "A sword-shaped crest",
+        "A glowing lure",
+        "A feathery mohawk",
+        "A pair of antlers"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The scientist who led the work pictures it as a fish-snatching \"hell heron.\"",
+      "sourceNote": "Science & Natural History Museum, Feb 19 2026"
+    },
+    {
+      "id": "sci-eclipse-next",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "eclipse"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-08",
+      "prompt": "Missed August's total solar eclipse? How long until Europe gets another one?",
+      "choices": [
+        "About 50 years",
+        "About 200 years",
+        "About one year",
+        "About ten years"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The Moon's shadow sweeps across southern Spain on August 2, 2027.",
+      "sourceNote": "El Constitucional, Aug 13 2026"
+    },
+    {
+      "id": "sci-all-female-cave",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "fossils",
+        "humans"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-06",
+      "prompt": "Tests on 20 ancient human relatives from a South African cave found something odd. What?",
+      "choices": [
+        "All were identical twins",
+        "None had any teeth",
+        "All were left-handed",
+        "None appeared to be male"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Homo naledi's missing males were mysterious enough to send the team back in to dig this December.",
+      "sourceNote": "Cell, Jun 24 2026; Science, Dec 17 2026"
+    },
+    {
+      "id": "sci-artemis3-crew",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "artemis"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-06",
+      "prompt": "NASA named the crew for its next Artemis flight in June. The pilot, Luca Parmitano, comes from where?",
+      "choices": [
+        "Argentina",
+        "Italy",
+        "Brazil",
+        "Spain"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Artemis III is set to practice docking with lunar landers in Earth orbit in 2027.",
+      "sourceNote": "NASA 2026 year in review, Dec 22 2026"
+    },
+    {
+      "id": "sci-artemis-carroll",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "artemis",
+        "moon"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "In the mission's most emotional moment, the crew proposed naming a Moon crater Carroll. After whom?",
+      "choices": [
+        "The commander's late wife",
+        "The first woman at NASA",
+        "The Alice in Wonderland author",
+        "The crew's favorite teacher"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "On some nights the bright spot can be seen from Earth, and the whole crew was in tears.",
+      "sourceNote": "CBS News & NBC News, Apr 2026"
+    },
+    {
+      "id": "sci-weekly-insulin",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "medicine"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "A new diabetes drug approved in March cut the number of routine background insulin shots from seven a week to how many?",
+      "choices": [
+        "One",
+        "Six",
+        "Five",
+        "Three"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "For many people with type 2 diabetes, that's more than 300 fewer needles a year.",
+      "sourceNote": "FDA (Awiqli, Mar 26 2026); epocrates, Dec 21 2026"
+    },
+    {
+      "id": "sci-crispr-cholesterol",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "medicine",
+        "genes"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-ALL",
+      "prompt": "In a small trial, a single dose of CRISPR gene editing roughly halved what for a whole year?",
+      "choices": [
+        "Hours of sleep",
+        "Body weight",
+        "Bad cholesterol",
+        "Gray hair"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Only 15 people took part, and doctors plan to keep an eye on them for 15 years.",
+      "sourceNote": "Stuff, 18 key science stories of 2026, Dec 31 2026"
+    },
+    {
+      "id": "sci-artemis-eclipse-glasses",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "artemis",
+        "eclipse"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Artemis II astronauts brought along what cheap item, used near the Moon for the first time?",
+      "choices": [
+        "Disposable cameras",
+        "Flip-flops",
+        "Glow sticks",
+        "Eclipse glasses"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "They watched the Moon blot out the Sun for about an hour, a show nobody on Earth could see.",
+      "sourceNote": "NASA mission recap, Apr 22 2026; Canadian Space Agency logbook"
+    },
+    {
+      "id": "sci-artemis-mms",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "artemis",
+        "food"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Bobbing in the Pacific after their Moon trip, what was the first thing the Artemis II crew ate?",
+      "choices": [
+        "Peanut M&M's",
+        "Freeze-dried ice cream",
+        "Cheeseburgers",
+        "Beef jerky"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Christina Koch pulled them out of her spacesuit pocket while they waited for the rescue team.",
+      "sourceNote": "CBS News, May 1 2026"
+    },
+    {
+      "id": "sci-quiet-jet",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "aviation",
+        "nasa"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "NASA's X-59 jet broke the sound barrier for the first time in June. What's its special talent?",
+      "choices": [
+        "Going supersonic quietly",
+        "Turning invisible",
+        "Flying without any fuel",
+        "Landing on water"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It's built to swap the window-rattling sonic boom for a gentle thump.",
+      "sourceNote": "NASA, Jun 5 2026"
+    },
+    {
+      "id": "sci-snuffleupagus",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-05",
+      "prompt": "A shaggy orange fish described in May was named after which Sesame Street character?",
+      "choices": [
+        "Elmo",
+        "Mr. Snuffleupagus",
+        "Oscar the Grouch",
+        "Cookie Monster"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The matchstick-sized fluffball hides in red algae and barely looks like a fish at all.",
+      "sourceNote": "Journal of Fish Biology, May 10 2026; Science News"
+    },
+    {
+      "id": "sci-artemis-rise",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "artemis",
+        "moon"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Rise, the plush toy that floated around the Moon with Artemis II, was designed by whom?",
+      "choices": [
+        "A Pixar animator",
+        "An 8-year-old boy",
+        "A retired Apollo astronaut",
+        "The commander's mother"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Second-grader Lucas Ye beat more than 2,600 entries, and says he wants to be an astronaut.",
+      "sourceNote": "CBS News, Apr 11 2026; NASA"
+    },
+    {
+      "id": "sci-ig-nobel-snakes",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "ig-nobel"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-09",
+      "prompt": "What did a 2026 Ig Nobel-winning team gently and repeatedly step on, in the name of science?",
+      "choices": [
+        "Electric eels",
+        "Fire ant nests",
+        "Venomous snakes",
+        "Sleeping crocodiles"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "They wanted to know exactly what makes a snake decide to bite.",
+      "sourceNote": "Improbable Research, Ig Nobel Biology Prize, Sep 3 2026"
+    },
+    {
+      "id": "sci-voyager-light-day",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "space",
+        "records"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "In November, Voyager 1 became the first human-made object to get how far from Earth?",
+      "choices": [
+        "One light-year",
+        "One light-century",
+        "One light-minute",
+        "One light-day"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Say hello on Monday and you won't hear back until Wednesday.",
+      "sourceNote": "NASA & TIME, Nov 18 2026"
+    },
+    {
+      "id": "sci-gannet-spies",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "animals",
+        "ocean"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "Scientists fitted tiny microphones to seabirds. What were they listening for?",
+      "choices": [
+        "Distant thunder",
+        "Pirate radio",
+        "Untracked boats",
+        "Whale songs"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "For gannets, an estimated 57% of time near vessels involved boats matching no tracking records.",
+      "sourceNote": "Science Advances, Nov 25 2026; University of Oxford"
+    },
+    {
+      "id": "sci-artemis-distance",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "artemis",
+        "records"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Artemis II took humans farther from Earth than ever before. Roughly how far?",
+      "choices": [
+        "1.2 million miles",
+        "93 million miles",
+        "25,300 miles",
+        "253,000 miles"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "That beat a record held since 1970 by Apollo 13, which only set it because things went wrong.",
+      "sourceNote": "NASA: 252,756 miles, Apr 2026"
+    },
+    {
+      "id": "sci-artemis-outlook",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "artemis",
+        "oops"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Which painfully relatable problem did the Artemis II commander report on the way to the Moon?",
+      "choices": [
+        "He forgot his Netflix password",
+        "His phone ran out of storage",
+        "The printer was out of ink",
+        "Microsoft Outlook wasn't working"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "\"I have two Microsoft Outlooks, and neither one of those are working,\" he told Mission Control.",
+      "sourceNote": "The Verge, Apr 3 2026; Business Insider"
+    },
+    {
+      "id": "sci-pancreatic-pill",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "medicine"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-08",
+      "prompt": "A new daily pill earned a standing ovation from doctors for nearly doubling survival in which tough cancer?",
+      "choices": [
+        "Pancreatic",
+        "Skin",
+        "Prostate",
+        "Thyroid"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It blocks a cancer protein that scientists had long written off as \"undruggable.\"",
+      "sourceNote": "Science runners-up, Dec 17 2026; FDA approved daraxonrasib Aug 26 2026"
+    },
+    {
+      "id": "sci-roman-telescope",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "space",
+        "telescopes"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-08",
+      "prompt": "NASA launched a powerful new space telescope on August 30. Who is it named after?",
+      "choices": [
+        "Katherine Johnson",
+        "Sally Ride",
+        "Nancy Grace Roman",
+        "Vera Rubin"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It sees a patch of sky at least 100 times bigger than Hubble can in a single view.",
+      "sourceNote": "TIME & Royal Museums Greenwich, Aug 30 2026"
+    },
+    {
+      "id": "sci-nobel-peace",
+      "categoryId": "science-space-2026",
+      "tags": [
+        "nobel",
+        "culture"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "Navi Pillay, a judge from which country, won the 2026 Nobel Peace Prize?",
+      "choices": [
+        "South Africa",
+        "New Zealand",
+        "Kenya",
+        "India"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "She got the news inside Courtroom 600 in Nuremberg, where the famous Nazi trials were held.",
+      "sourceNote": "NobelPrize.org interview, Oct 9 2026"
+    }
+  ]
+}

@@ -1,0 +1,1053 @@
+{
+  "categoryId": "business-markets-2026",
+  "categoryName": "Business & Money",
+  "accentIcon": "trending",
+  "tagline": "Billion-dollar deals and one very tiny bite.",
+  "questions": [
+    {
+      "id": "business-markets-2026-001",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "brands"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Who teamed up with IKEA to put Swedish meatball flavor on a stick?",
+      "choices": [
+        "Dum Dums",
+        "Jolly Rancher",
+        "Chupa Chups",
+        "Tootsie Pop"
+      ],
+      "revealBlurb": "The candy aisle finally answered a question the cafeteria never asked.",
+      "sourceNote": "https://www.forbes.com/sites/jennrice/2026/04/27/ikea-and-chupa-chups-turn-april-fools-joke-into-a-meatball-lollipop/",
+      "answerIndex": 2
+    },
+    {
+      "id": "business-markets-2026-002",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "markets"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "What big round number did the Dow close above for the first time on February 6?",
+      "choices": [
+        "40,000",
+        "50,000",
+        "60,000",
+        "70,000"
+      ],
+      "revealBlurb": "It cleared the line with another 115 points and change to spare.",
+      "sourceNote": "https://www.reuters.com/business/dow-jones-industrial-average-hits-record-50000-points-2026-02-06/",
+      "answerIndex": 1
+    },
+    {
+      "id": "business-markets-2026-003",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "retail"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "What breakfast item were resellers flipping after Target’s Pokémon anniversary drop?",
+      "choices": [
+        "English muffins",
+        "Frozen waffles",
+        "Pop-Tarts",
+        "Cereal bars"
+      ],
+      "revealBlurb": "The toaster pastry somehow became an asset class.",
+      "sourceNote": "https://www.businessinsider.com/pokemon-merch-sells-out-at-target-resellers-cash-in-2026-5",
+      "answerIndex": 2
+    },
+    {
+      "id": "business-markets-2026-004",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "brands"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Which burger got a notoriously tiny taste test from McDonald’s CEO in February?",
+      "choices": [
+        "McDouble",
+        "Big Arch",
+        "Quarter Pounder",
+        "Big Mac"
+      ],
+      "revealBlurb": "The bite was small enough to require a second viewing.",
+      "sourceNote": "https://www.nbcnews.com/pop-culture/pop-culture-news/mcdonalds-burger-king-beef-ceos-viral-video-rcna261689",
+      "answerIndex": 1
+    },
+    {
+      "id": "business-markets-2026-005",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "ipo"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Whose IPO fundraising record fell to SpaceX in June, per Reuters?",
+      "choices": [
+        "Meta’s",
+        "Alibaba’s",
+        "Visa’s",
+        "Saudi Aramco’s"
+      ],
+      "revealBlurb": "Rocket fuel knocked oil off the podium.",
+      "sourceNote": "https://www.reuters.com/legal/transactional/after-record-ipo-musks-spacex-faces-next-test-market-debut-2026-06-12/",
+      "answerIndex": 3
+    },
+    {
+      "id": "business-markets-2026-006",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "markets"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "Which metal set a $117.69-an-ounce spot record in Reuters’ January 26 report?",
+      "choices": [
+        "Silver",
+        "Platinum",
+        "Gold",
+        "Palladium"
+      ],
+      "revealBlurb": "Even second place on the medal podium was having a banner day.",
+      "sourceNote": "https://www.reuters.com/business/finance/gold-races-5100-record-peak-safe-haven-demand-2026-01-26/",
+      "answerIndex": 0
+    },
+    {
+      "id": "business-markets-2026-007",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "leadership"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "What new job did Apple announce for Tim Cook after his CEO stint?",
+      "choices": [
+        "Design director",
+        "Executive chairman",
+        "Head of retail",
+        "Finance chief"
+      ],
+      "revealBlurb": "He traded the top job for the best seat at the board meeting.",
+      "sourceNote": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+      "answerIndex": 1
+    },
+    {
+      "id": "business-markets-2026-008",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "markets"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "Which benchmark broke 7,000 for the first time as Seoul stocks surged in May?",
+      "choices": [
+        "Nikkei 225",
+        "Hang Seng",
+        "FTSE 100",
+        "KOSPI"
+      ],
+      "revealBlurb": "The semiconductor rally put a very large number on Seoul’s scoreboard.",
+      "sourceNote": "https://www.reuters.com/world/china/global-markets-view-europe-2026-05-06/",
+      "answerIndex": 3
+    },
+    {
+      "id": "business-markets-2026-009",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "retail"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "Which plush creature flew off shelves after a Toronto Blue Jays home run?",
+      "choices": [
+        "A green dinosaur",
+        "A red dragon",
+        "A purple bat",
+        "A blue whale"
+      ],
+      "revealBlurb": "Jonatan Clase’s three-run shot scored a fourth run at the toy store.",
+      "sourceNote": "https://www.thecanadianpressnews.ca/business/plush-red-dragon-flies-off-toy-store-shelves-after-blue-jays-homer/article_b8ad840e-c33e-5944-aa1e-3264b98fe287.html",
+      "answerIndex": 1
+    },
+    {
+      "id": "business-markets-2026-010",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "advertising"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "What did Ben Affleck’s “Good Will Dunkin’” Super Bowl ad pretend to unearth from 1995?",
+      "choices": [
+        "A workout tape",
+        "A game show finale",
+        "A sitcom pilot",
+        "A boy band video"
+      ],
+      "revealBlurb": "Ben Affleck and friends brewed up an entire fake TV past.",
+      "sourceNote": "https://news.dunkindonuts.com/news/good-will-dunkin-big-game-commercial-2026",
+      "answerIndex": 2
+    },
+    {
+      "id": "business-markets-2026-011",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "advertising"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Which song backed Budweiser’s winning eagle-and-horses commercial?",
+      "choices": [
+        "Free Bird",
+        "Born to Run",
+        "American Pie",
+        "Dream On"
+      ],
+      "revealBlurb": "Somebody saw the bird in the storyboard and took the assignment literally.",
+      "sourceNote": "https://www.usatodayco.com/pr/budweiser-wins-usa-todays-38th-annual-ad-meter-competition/",
+      "answerIndex": 0
+    },
+    {
+      "id": "business-markets-2026-012",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "retail"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "Which game helped Nike sell its Vice City collection with the Miami Heat and Cactus Jack?",
+      "choices": [
+        "Forza Horizon 6",
+        "Grand Theft Auto VI",
+        "NBA 2K26",
+        "Fortnite"
+      ],
+      "revealBlurb": "The getaway wardrobe now includes a Miami Heat jersey.",
+      "sourceNote": "https://digiday.com/marketing/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/",
+      "answerIndex": 1
+    },
+    {
+      "id": "business-markets-2026-013",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "leadership"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Which Apple department supplied the CEO named in April’s succession plan?",
+      "choices": [
+        "Hardware Engineering",
+        "Software Engineering",
+        "Retail",
+        "Services"
+      ],
+      "revealBlurb": "The board unanimously decided to go with the hardware option.",
+      "sourceNote": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+      "answerIndex": 0
+    },
+    {
+      "id": "business-markets-2026-014",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "deals"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-10",
+      "prompt": "What four letters did the newly combined Hollywood giant put on the NYSE in October?",
+      "choices": [
+        "WARN",
+        "PSKY",
+        "DISC",
+        "SKYD"
+      ],
+      "revealBlurb": "The ticker got a shorter edit than most movie trailers.",
+      "sourceNote": "https://ir.skydance.com/news-releases/news-release-details/paramount-completes-acquisition-warner-bros-discovery-creating",
+      "answerIndex": 3
+    },
+    {
+      "id": "business-markets-2026-015",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "retail"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Which squishy toy brand did Axios report parents hunting down for Easter baskets?",
+      "choices": [
+        "Tamagotchi",
+        "Beyblade",
+        "NeeDoh",
+        "Hot Wheels"
+      ],
+      "revealBlurb": "Even glittery dumplings were giving chocolate eggs competition.",
+      "sourceNote": "https://www.axios.com/2026/04/04/needoh-squishy-toys-dumplings-easter",
+      "answerIndex": 2
+    },
+    {
+      "id": "business-markets-2026-016",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "deals"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-02",
+      "prompt": "What valuation did Reuters report for xAI alone in the SpaceX deal?",
+      "choices": [
+        "$250 billion",
+        "$750 billion",
+        "$1 trillion",
+        "$500 billion"
+      ],
+      "revealBlurb": "Even at a quarter trillion it was the little sibling.",
+      "sourceNote": "https://www.reuters.com/business/musks-spacex-merge-with-xai-combined-valuation-125-trillion-bloomberg-news-2026-02-02/",
+      "answerIndex": 0
+    },
+    {
+      "id": "business-markets-2026-017",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "markets"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "Which precious metal surged past $5,100 an ounce on January 26?",
+      "choices": [
+        "Platinum",
+        "Silver",
+        "Gold",
+        "Palladium"
+      ],
+      "revealBlurb": "Suddenly that drawer of tangled necklaces deserved a security guard.",
+      "sourceNote": "https://www.reuters.com/business/finance/gold-races-5100-record-peak-safe-haven-demand-2026-01-26/",
+      "answerIndex": 2
+    },
+    {
+      "id": "business-markets-2026-018",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "markets"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-02",
+      "prompt": "Which company gave the Dow its biggest push on that historic February 6 climb?",
+      "choices": [
+        "Amazon",
+        "Caterpillar",
+        "Apple",
+        "Nvidia"
+      ],
+      "revealBlurb": "Heavy machinery did the heavy lifting with a 7.1% gain.",
+      "sourceNote": "https://www.reuters.com/business/dow-jones-industrial-average-hits-record-50000-points-2026-02-06/",
+      "answerIndex": 1
+    },
+    {
+      "id": "business-markets-2026-019",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "deals"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Which cloud security company officially joined Google Cloud in March?",
+      "choices": [
+        "Cloudflare",
+        "Wiz",
+        "CrowdStrike",
+        "Okta"
+      ],
+      "revealBlurb": "Google got a Wiz and let it keep its name.",
+      "sourceNote": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/",
+      "answerIndex": 1
+    },
+    {
+      "id": "business-markets-2026-020",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "ipo"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "Whose CEO Sam Altman ruled out a 2026 IPO in a September interview?",
+      "choices": [
+        "Meta",
+        "Anthropic",
+        "Microsoft",
+        "OpenAI"
+      ],
+      "revealBlurb": "For once the answer from OpenAI was a very short no.",
+      "sourceNote": "https://www.reuters.com/legal/litigation/openai-ipo-will-not-happen-2026-amid-ai-safety-fears-altman-says-2026-09-12/",
+      "answerIndex": 3
+    },
+    {
+      "id": "business-markets-2026-021",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "advertising"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Which rival soda put a very Coke-coded polar bear in its Super Bowl ad?",
+      "choices": [
+        "Pepsi",
+        "Dr Pepper",
+        "Fanta",
+        "Sprite"
+      ],
+      "revealBlurb": "In Pollfish’s survey 44% thought they’d just watched a Coke ad.",
+      "sourceNote": "https://www.pollfish.com/resources/blog/market-research/the-vampire-effect-the-best-and-worst-super-bowl-2026-commercials/",
+      "answerIndex": 0
+    },
+    {
+      "id": "business-markets-2026-022",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "retail"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "How much did LEGO ask for its big Venusaur, Charizard and Blastoise set at January preorder?",
+      "choices": [
+        "$849.99",
+        "$249.99",
+        "$649.99",
+        "$449.99"
+      ],
+      "revealBlurb": "The first U.S. and UK batches vanished in a day despite the rent-sized price tag.",
+      "sourceNote": "https://www.businessinsider.com/lego-pokemon-debut-presale-targeted-by-resellers-2026-1",
+      "answerIndex": 2
+    },
+    {
+      "id": "business-markets-2026-023",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "ipo"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "Which company priced a $5.55 billion IPO at $185 a share in May?",
+      "choices": [
+        "Marvell",
+        "Lumentum",
+        "Cerebras",
+        "Broadcom"
+      ],
+      "revealBlurb": "Demand topped supply more than twentyfold, which is almost concert-ticket territory.",
+      "sourceNote": "https://www.reuters.com/legal/government/cerebras-prices-ipo-185-per-share-raise-555-billion-sources-say-2026-05-13/",
+      "answerIndex": 2
+    },
+    {
+      "id": "business-markets-2026-024",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "ipo"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "Which rocket company blasted past $2 trillion in market value on its Nasdaq debut?",
+      "choices": [
+        "Rocket Lab",
+        "SpaceX",
+        "Virgin Galactic",
+        "Blue Origin"
+      ],
+      "revealBlurb": "The stock went up 19% without burning a drop of rocket fuel.",
+      "sourceNote": "https://www.reuters.com/legal/transactional/after-record-ipo-musks-spacex-faces-next-test-market-debut-2026-06-12/",
+      "answerIndex": 1
+    },
+    {
+      "id": "business-markets-2026-025",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "deals"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "What name did the combined Paramount and Warner company choose at closing?",
+      "choices": [
+        "Skydance",
+        "Discovery Studios",
+        "Paramount Global",
+        "WarnerMount"
+      ],
+      "revealBlurb": "They bought all those famous names and left most of them off the door.",
+      "sourceNote": "https://ir.skydance.com/news-releases/news-release-details/paramount-completes-acquisition-warner-bros-discovery-creating",
+      "answerIndex": 0
+    },
+    {
+      "id": "business-markets-2026-026",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "brands"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-03",
+      "prompt": "Which car brand joked about one-meter test drives under the viral burger video?",
+      "choices": [
+        "Smart",
+        "Fiat",
+        "Volkswagen",
+        "Mini Cooper"
+      ],
+      "revealBlurb": "The smallest bite in fast food got roasted by a very small car.",
+      "sourceNote": "https://www.nbcnews.com/pop-culture/pop-culture-news/mcdonalds-burger-king-beef-ceos-viral-video-rcna261689",
+      "answerIndex": 3
+    },
+    {
+      "id": "business-markets-2026-027",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "ipo"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "Anthropic opened 34% above its IPO price but finished day one up how much?",
+      "choices": [
+        "51%",
+        "29%",
+        "17%",
+        "3%"
+      ],
+      "revealBlurb": "Even the artificial intelligence trade needed an afternoon nap.",
+      "sourceNote": "https://www.investing.com/news/stock-market-news/anthropics-blockbuster-debut-tests-wall-streets-faith-in-ai-boom-5041688",
+      "answerIndex": 2
+    },
+    {
+      "id": "business-markets-2026-028",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "brands"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Why did Heinz create a “censored” ketchup bottle in Canada during the World Cup?",
+      "choices": [
+        "A printer dropped a letter",
+        "A referee banned red bottles",
+        "Fans complained about spills",
+        "Stadium labels got taped over"
+      ],
+      "revealBlurb": "The tape job made the bottle famous enough to get its own edition.",
+      "sourceNote": "https://lbbonline.com/news/HEINZ-Viral-Censored-Stadium-Moment-Limited-Edition-Bottle-Canada",
+      "answerIndex": 3
+    },
+    {
+      "id": "business-markets-2026-029",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "ipo"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "What does AEVEX make that flew onto the NYSE in April at a $2.6 billion valuation?",
+      "choices": [
+        "Helicopters",
+        "Jetliners",
+        "Drones",
+        "Satellites"
+      ],
+      "revealBlurb": "Shares climbed 15% without a pilot on board.",
+      "sourceNote": "https://www.reuters.com/business/drone-maker-aevex-valued-26-billion-shares-rise-nyse-debut-2026-04-17/",
+      "answerIndex": 2
+    },
+    {
+      "id": "business-markets-2026-030",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "brands"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Which rival posted president Tom Curtis chomping a burger during the McDonald’s bite drama?",
+      "choices": [
+        "Burger King",
+        "Shake Shack",
+        "Wendy’s",
+        "Five Guys"
+      ],
+      "revealBlurb": "Burger King insisted the timing of the Whopper video was a coincidence, which is quite a mouthful.",
+      "sourceNote": "https://www.nbcnews.com/pop-culture/pop-culture-news/mcdonalds-burger-king-beef-ceos-viral-video-rcna261689",
+      "answerIndex": 0
+    },
+    {
+      "id": "business-markets-2026-031",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "brands"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Liquid I.V. made a joke flavor real in March with Grillo’s. What was it?",
+      "choices": [
+        "Hot sauce",
+        "Pickle",
+        "Ranch",
+        "Coleslaw"
+      ],
+      "revealBlurb": "Fans flooded the inbox until hydration tasted like a deli counter.",
+      "sourceNote": "https://www.usatoday.com/story/money/food/2026/04/02/liquid-iv-grillos-pickle-flavor-april-fools/89429033007/",
+      "answerIndex": 1
+    },
+    {
+      "id": "business-markets-2026-032",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "retail"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "Which luxury retailer behind Neiman Marcus filed for Chapter 11 in January?",
+      "choices": [
+        "Saks Global",
+        "Harrods",
+        "Nordstrom",
+        "Bloomingdale’s"
+      ],
+      "revealBlurb": "Even the bankruptcy paperwork came with designer labels.",
+      "sourceNote": "https://www.businessinsider.com/major-retail-bankruptcy-cases-of-2026",
+      "answerIndex": 0
+    },
+    {
+      "id": "business-markets-2026-033",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "leadership"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Who did Apple announce as Tim Cook’s successor in April?",
+      "choices": [
+        "Phil Schiller",
+        "Craig Federighi",
+        "John Ternus",
+        "Eddy Cue"
+      ],
+      "revealBlurb": "Apple’s next big hardware upgrade was in the corner office.",
+      "sourceNote": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+      "answerIndex": 2
+    },
+    {
+      "id": "business-markets-2026-034",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "ipo"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-06",
+      "prompt": "What was the SpaceX offer price before trading began?",
+      "choices": [
+        "$135",
+        "$115",
+        "$180",
+        "$150"
+      ],
+      "revealBlurb": "That was the price of admission before the countdown hit zero.",
+      "sourceNote": "https://www.reuters.com/world/musks-spacex-prices-record-75-billion-ipo-135-share-2026-06-11/",
+      "answerIndex": 0
+    },
+    {
+      "id": "business-markets-2026-035",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "brands"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "What did the HEINZ Dipper build right into a French fry box?",
+      "choices": [
+        "A napkin dispenser",
+        "A cup holder",
+        "A salt grinder",
+        "A sauce pocket"
+      ],
+      "revealBlurb": "At last, civil engineering for people eating fries on the move.",
+      "sourceNote": "https://lbbonline.com/news/Creating-the-Viral-HEINZ-Dipper",
+      "answerIndex": 3
+    },
+    {
+      "id": "business-markets-2026-036",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "ipo"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "How much did SpaceX raise in its June IPO alone?",
+      "choices": [
+        "$45 billion",
+        "$75 billion",
+        "$25 billion",
+        "$95 billion"
+      ],
+      "revealBlurb": "More than 555 million shares went out the airlock.",
+      "sourceNote": "https://www.reuters.com/world/musks-spacex-prices-record-75-billion-ipo-135-share-2026-06-11/",
+      "answerIndex": 1
+    },
+    {
+      "id": "business-markets-2026-037",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "advertising"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Who won USA TODAY’s Super Bowl Ad Meter with “American Icons”?",
+      "choices": [
+        "Coors Light",
+        "Michelob Ultra",
+        "Miller Lite",
+        "Budweiser"
+      ],
+      "revealBlurb": "The Clydesdales brought in air support from a bald eagle.",
+      "sourceNote": "https://www.usatodayco.com/pr/budweiser-wins-usa-todays-38th-annual-ad-meter-competition/",
+      "answerIndex": 3
+    },
+    {
+      "id": "business-markets-2026-038",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "markets"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Which Korean electronics giant cracked $1 trillion in market value in May?",
+      "choices": [
+        "LG Display",
+        "SK hynix",
+        "Samsung Electronics",
+        "LG Electronics"
+      ],
+      "revealBlurb": "It passed Berkshire Hathaway on the way up the shopping list.",
+      "sourceNote": "https://www.reuters.com/world/china/global-markets-view-europe-2026-05-06/",
+      "answerIndex": 2
+    },
+    {
+      "id": "business-markets-2026-039",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "markets"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "Who knocked Nvidia off the world’s most valuable company perch on July 17?",
+      "choices": [
+        "Meta",
+        "Tesla",
+        "Amazon",
+        "Apple"
+      ],
+      "revealBlurb": "The crown went back to Cupertino for the first time since April 2025.",
+      "sourceNote": "https://www.reuters.com/business/apple-closes-nvidia-race-worlds-most-valuable-company-2026-07-17/",
+      "answerIndex": 3
+    },
+    {
+      "id": "business-markets-2026-040",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "crypto"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "By February 5, how much crypto market value had vanished since October’s peak, per Reuters?",
+      "choices": [
+        "$200 billion",
+        "$2 trillion",
+        "$5 trillion",
+        "$500 billion"
+      ],
+      "revealBlurb": "Somewhere a person with diamond hands was sweating through the gloves.",
+      "sourceNote": "https://www.reuters.com/business/bitcoin-slumps-with-key-70000-level-sight-2026-02-05/",
+      "answerIndex": 1
+    },
+    {
+      "id": "business-markets-2026-041",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "markets"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Which used-car seller with vehicle vending machines announced its first stock split?",
+      "choices": [
+        "Carvana",
+        "AutoNation",
+        "CarMax",
+        "CarGurus"
+      ],
+      "revealBlurb": "One share became a five-pack in the plan, cars sold separately.",
+      "sourceNote": "https://www.reuters.com/business/used-car-retailer-carvana-announces-first-stock-split-2026-03-13/",
+      "answerIndex": 0
+    },
+    {
+      "id": "business-markets-2026-042",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "ipo"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "Which exchange welcomed York Space Systems with a January opening bell?",
+      "choices": [
+        "Toronto Stock Exchange",
+        "New York Stock Exchange",
+        "Nasdaq",
+        "Tokyo Stock Exchange"
+      ],
+      "revealBlurb": "A $629 million raise is quite a way to announce you’ve arrived.",
+      "sourceNote": "https://www.reuters.com/business/aerospace-defense/york-space-valued-48-billion-shares-rise-nyse-debut-2026-01-29/",
+      "answerIndex": 1
+    },
+    {
+      "id": "business-markets-2026-043",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "deals"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Which spice giant agreed to combine with much of Unilever’s food business?",
+      "choices": [
+        "General Mills",
+        "Conagra",
+        "Kraft Heinz",
+        "McCormick"
+      ],
+      "revealBlurb": "The seasoning aisle just made a move on the condiment aisle.",
+      "sourceNote": "https://ir.mccormick.com/news-releases/news-release-details/mccormick-combine-unilevers-foods-business-creating-preeminent",
+      "answerIndex": 3
+    },
+    {
+      "id": "business-markets-2026-044",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "deals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Which mayo brand starred alongside Knorr in March’s Unilever Foods deal announcement?",
+      "choices": [
+        "Kraft",
+        "Kewpie",
+        "Duke’s",
+        "Hellmann’s"
+      ],
+      "revealBlurb": "Together the two brands accounted for about 70% of the food business’s sales.",
+      "sourceNote": "https://ir.mccormick.com/news-releases/news-release-details/mccormick-combine-unilevers-foods-business-creating-preeminent",
+      "answerIndex": 3
+    },
+    {
+      "id": "business-markets-2026-045",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "crypto"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "Which cryptocurrency was back near $47,600 on December 7 after a near-three-year low?",
+      "choices": [
+        "Ether",
+        "Solana",
+        "Bitcoin",
+        "Dogecoin"
+      ],
+      "revealBlurb": "The roller coaster apparently runs through December.",
+      "sourceNote": "https://www.reuters.com/5f374b32b07b/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+      "answerIndex": 2
+    },
+    {
+      "id": "business-markets-2026-046",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "deals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Who walked away rather than match Paramount’s February bid for Warner Bros.?",
+      "choices": [
+        "Disney",
+        "Amazon",
+        "Netflix",
+        "Comcast"
+      ],
+      "revealBlurb": "Shares jumped more than 10% on news of the cancellation for once.",
+      "sourceNote": "https://www.reuters.com/legal/transactional/warner-bros-says-paramount-bid-superior-countdown-begins-netflix-response-2026-02-26/",
+      "answerIndex": 2
+    },
+    {
+      "id": "business-markets-2026-047",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "ipo"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-12",
+      "prompt": "Which memory chip maker rounded out Renaissance Capital’s top three U.S. offerings with $27 billion?",
+      "choices": [
+        "Samsung Electronics",
+        "Kioxia",
+        "Micron",
+        "SK hynix"
+      ],
+      "revealBlurb": "In a year of enormous IPOs, even the memory bill was enormous.",
+      "sourceNote": "https://www.renaissancecapital.com/review/2026USReview_Public.pdf",
+      "answerIndex": 3
+    },
+    {
+      "id": "business-markets-2026-048",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "deals"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "Which optical parts maker did Marvell agree to buy for $115 billion in November?",
+      "choices": [
+        "Ciena",
+        "Corning",
+        "Lumentum",
+        "Coherent"
+      ],
+      "revealBlurb": "The data center shopping list now includes some very expensive optics.",
+      "sourceNote": "https://www.investing.com/news/stock-market-news/marvell-to-buy-lumentum-in-115-billion-deal-in-ai-datacenter-bet-4991167",
+      "answerIndex": 2
+    },
+    {
+      "id": "business-markets-2026-049",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "brands"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Which furniture chain turned an April Fools’ gag into a meatball lollipop?",
+      "choices": [
+        "Wayfair",
+        "IKEA",
+        "Pottery Barn",
+        "West Elm"
+      ],
+      "revealBlurb": "The Milan Design Week debut required no Allen key.",
+      "sourceNote": "https://www.forbes.com/sites/jennrice/2026/04/27/ikea-and-chupa-chups-turn-april-fools-joke-into-a-meatball-lollipop/",
+      "answerIndex": 1
+    },
+    {
+      "id": "business-markets-2026-050",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "ipo"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Which company edged out SpaceX in Renaissance Capital’s December U.S. IPO fundraising table?",
+      "choices": [
+        "Cerebras",
+        "SK hynix",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "revealBlurb": "It takes an $81 billion raise to make $75 billion look like second place.",
+      "sourceNote": "https://www.renaissancecapital.com/review/2026USReview_Public.pdf",
+      "answerIndex": 3
+    },
+    {
+      "id": "business-markets-2026-051",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "deals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Which Musk company bought his AI startup xAI in February?",
+      "choices": [
+        "SpaceX",
+        "Neuralink",
+        "Tesla",
+        "The Boring Company"
+      ],
+      "revealBlurb": "Grok got a new corporate parent without having to learn a new boss’s name.",
+      "sourceNote": "https://www.reuters.com/business/musks-spacex-merge-with-xai-combined-valuation-125-trillion-bloomberg-news-2026-02-02/",
+      "answerIndex": 0
+    },
+    {
+      "id": "business-markets-2026-052",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "markets"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "The S&P 500’s April 15 record close landed just above which line?",
+      "choices": [
+        "8,000",
+        "7,000",
+        "6,000",
+        "9,000"
+      ],
+      "revealBlurb": "The index cleared it with 22.95 points to spare.",
+      "sourceNote": "https://www.reuters.com/world/sp-500-hits-first-intraday-record-high-since-us-iran-war-2026-04-15/",
+      "answerIndex": 1
+    },
+    {
+      "id": "business-markets-2026-053",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "deals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-10",
+      "prompt": "Which studio group completed its Warner Bros. Discovery takeover in October?",
+      "choices": [
+        "Paramount Skydance",
+        "Amazon MGM",
+        "Sony Pictures",
+        "Universal Pictures"
+      ],
+      "revealBlurb": "CBS and HBO now have the same corporate group chat.",
+      "sourceNote": "https://ir.skydance.com/news-releases/news-release-details/paramount-completes-acquisition-warner-bros-discovery-creating",
+      "answerIndex": 0
+    },
+    {
+      "id": "business-markets-2026-054",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "retail"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "Which makeup brand said in April it had completed Chapter 11?",
+      "choices": [
+        "Pat McGrath Labs",
+        "Fenty Beauty",
+        "Glossier",
+        "Rare Beauty"
+      ],
+      "revealBlurb": "That’s a much bigger makeover than a new shade of lipstick.",
+      "sourceNote": "https://www.businessinsider.com/major-retail-bankruptcy-cases-of-2026",
+      "answerIndex": 0
+    },
+    {
+      "id": "business-markets-2026-055",
+      "categoryId": "business-markets-2026",
+      "tags": [
+        "ipo"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "Which exchange hosted Anthropic’s November debut?",
+      "choices": [
+        "Nasdaq",
+        "London Stock Exchange",
+        "Euronext Paris",
+        "NYSE"
+      ],
+      "revealBlurb": "Shares opened at $111.50 and still had time for a dramatic third act.",
+      "sourceNote": "https://www.investing.com/news/stock-market-news/anthropics-blockbuster-debut-tests-wall-streets-faith-in-ai-boom-5041688",
+      "answerIndex": 0
+    }
+  ]
+}
