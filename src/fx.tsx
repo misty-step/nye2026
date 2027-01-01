@@ -24,8 +24,8 @@ export const fx = {
   pop(x: number, y: number, strength = 1) {
     if (quiet()) return;
     for (let i = 0; i < 70 * strength; i++) {
-      const angle = -Math.PI / 2 + between(-0.75, 0.75), speed = between(260, 980) * (0.7 + strength * 0.3);
-      add({ kind: "foam", x, y, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed, size: between(3, 11), spin: 0, life: between(0.7, 1.7), ink: Math.random() < 0.7 ? 4 : 0 });
+      const angle = -Math.PI / 2 + between(-1.25, 1.25), speed = between(210, 840) * (0.7 + strength * 0.3);
+      add({ kind: "foam", x, y, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed, size: between(2, 8), spin: 0, life: between(0.7, 1.7), ink: Math.random() < 0.78 ? 0 : 4 });
     }
     wake();
   },
@@ -78,7 +78,7 @@ function Layer({ side }: { side: keyof typeof layers }) {
           bit.x += bit.vx * dt + (bit.kind === "fizz" ? Math.sin(bit.age * bit.spin + bit.angle) * 10 * dt : 0);
           bit.y += bit.vy * dt;
           bit.angle += bit.kind === "paper" ? bit.spin * dt : 0;
-          if (bit.age > bit.life || bit.y < -20 || (bit.vy > 0 && bit.y > height + 20)) { bits.splice(i, 1); continue; }
+          if (bit.age > bit.life || (bit.kind !== "foam" && bit.y < -20) || (bit.vy > 0 && bit.y > height + 20)) { bits.splice(i, 1); continue; }
           const fade = Math.min(1, (bit.life - bit.age) * 2.5);
           ctx.fillStyle = ctx.strokeStyle = inks[bit.ink]!;
           if (bit.kind === "fizz") {

@@ -291,7 +291,7 @@ export class TriviaRoom extends DurableObject<Env> {
       if (!host) throw new Refusal("host", "Only the host can do that.");
     };
     const lobbyOnly = () => {
-      if (room.phase !== "lobby") throw new Refusal("phase", "That has to wait for the lobby.");
+      if (room.phase !== "lobby") throw new Refusal("phase", "Make that change in the lobby.");
     };
     switch (message.t) {
       case "join":
@@ -332,7 +332,7 @@ export class TriviaRoom extends DurableObject<Env> {
       case "team.remove":
         hostOnly();
         lobbyOnly();
-        if (room.teams.length <= 2) throw new Refusal("team", "Team Play needs at least two teams.");
+        if (room.teams.length <= 2) throw new Refusal("team", "Keep at least two teams.");
         room.teams = room.teams.filter((team) => team.id !== message.id);
         for (const member of room.players) if (member.teamId === message.id) member.teamId = null;
         return this.seatTeams(room);
@@ -392,7 +392,7 @@ export class TriviaRoom extends DurableObject<Env> {
   }
 
   private seat(room: Room, id: string, name: string) {
-    if (room.players.length >= MAX_PLAYERS) throw new Refusal("full", `This room is full at ${MAX_PLAYERS} players.`);
+    if (room.players.length >= MAX_PLAYERS) throw new Refusal("full", `All ${MAX_PLAYERS} seats are taken. Ask the host to free one up.`);
     // Parlor rooms stop at 12 seats and a New Year's party may not, so count seats here.
     const taken = new Set(room.players.map((player) => player.seat));
     let seat = 0;
@@ -472,11 +472,11 @@ export class TriviaRoom extends DurableObject<Env> {
   private isFinal = (room: Room) => room.index === room.deck.length - 1;
 
   private start(room: Room) {
-    if (room.players.length === 0) throw new Refusal("empty", "You need at least one player.");
+    if (room.players.length === 0) throw new Refusal("empty", "Invite a player or turn on Play along.");
     if (room.settings.mode === "teams") {
       this.seatTeams(room);
       const filled = new Set(room.players.map((player) => player.teamId));
-      if (filled.size < 2) throw new Refusal("team", "Team Play needs players on at least two teams.");
+      if (filled.size < 2) throw new Refusal("team", "Join a second team or auto-balance to start.");
       // An empty team would sit at zero on the board all game.
       room.teams = room.teams.filter((team) => filled.has(team.id));
     }

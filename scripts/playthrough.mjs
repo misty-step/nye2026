@@ -3,6 +3,7 @@
 //   pnpm dev                                  (in another terminal)
 //   node scripts/playthrough.mjs solo         free-for-all, a mid-question refresh, Run It Back
 //   node scripts/playthrough.mjs teams        make, join, rename, auto-balance, play, remix
+//   node scripts/playthrough.mjs picker       phone host, subset, reload and a dozen players
 //   node scripts/playthrough.mjs deck         run back until the deck is dry (small decks only)
 //   node scripts/playthrough.mjs handoff      a phone sleeps, then the TV goes dark
 //   node scripts/playthrough.mjs crowd        a full room of 24, and a host who plays along
@@ -41,7 +42,7 @@ async function open(name, { width, height, scheme, touch }) {
 const tv = (scheme) => open("tv", { width: 1440, height: 900, scheme });
 const shot = async (page, name, wait = 900) => {
   await page.waitForTimeout(wait);
-  await page.screenshot({ path: `evidence/${name}.png` });
+  await page.screenshot({ path: `evidence/${name}.png`, scale: "css" });
 };
 const number = (text) => Number(text.replace(/[^\d]/g, ""));
 
@@ -93,6 +94,7 @@ async function playGame(host, phones, seen, { length, accuracy, on = {} }) {
     await Promise.all(phones.map(async ({ page }, i) => {
       const thumbs = page.locator(".thumb");
       await thumbs.first().waitFor();
+      if (await thumbs.first().isDisabled()) return;
       const texts = await thumbs.locator("span").allInnerTexts(), good = texts.indexOf(right);
       await thumbs.nth(accuracy(i, n) ? good : (good + 1 + (i % 3)) % 4).click();
     }));
@@ -134,6 +136,27 @@ async function compare(host, phones, room) {
 
 const joinAll = (names, code) => Promise.all(names.map((name, i) => join(name, code, i % 2 ? "light" : "dark")));
 const fresh = async (page) => parseInt(await page.locator(".fresh b").innerText(), 10);
+async function pickMix(host) {
+  const pills = host.locator(".category");
+  await pills.first().waitFor();
+  const total = await fresh(host);
+  const a = number(await pills.first().locator("small").innerText());
+  const b = number(await pills.nth(1).locator("small").innerText());
+  const checkMix = async (count, questions) => {
+    await host.waitForFunction(([n, q]) => document.querySelectorAll('.category[aria-pressed=true]').length === n &&
+      parseInt(document.querySelector(".fresh b").innerText, 10) === q, [count, questions]);
+  };
+  await pills.first().click();
+  await checkMix(1, a);
+  await pills.nth(1).click();
+  await checkMix(2, a + b);
+  await skip(host, "Clear");
+  await checkMix(0, 0);
+  check(await host.locator(".start").isDisabled(), "clear blocks start instead of dealing the whole bank");
+  await skip(host, "Select all");
+  await checkMix(await pills.count(), total);
+  check(true, `focus, add, clear and restore all ${total} questions`);
+}
 const start = (host) => host.getByRole("button", { name: "Pop the cork" }).click();
 
 /** A player with no screen: the same pass and the same socket as a phone. With no name, it only watches. */
@@ -159,6 +182,7 @@ const scenarios = {
     const phones = await joinAll(["Maya", "Theo", "Priya"], code);
     await host.locator(".chip").nth(2).waitFor();
     check((await host.locator(".chip").count()) === 3, "three phones joined by typing the code");
+    await pickMix(host);
     const seen = new Set(), watcher = await bot("", code);
     await start(host);
     await shot(host, "host-countdown-dark", 500);
@@ -167,6 +191,14 @@ const scenarios = {
       on: {
         async question(n) {
           if (n === 2) await Promise.all([shot(phones[0].page, "phone-controller-dark"), shot(phones[1].page, "phone-controller-light")]);
+          if (n === 2) {
+            const first = phones[0].page;
+            const correct = answers.get(await host.locator(".prompt").innerText());
+            await first.getByRole("button", { name: correct, exact: true }).tap();
+            await first.locator(".lock-note b").waitFor();
+            check(await first.locator(".thumb:disabled").count() === 4, "a confirmed answer locks every button");
+            await shot(first, "phone-locked-dark", 460);
+          }
           if (n === 3) {
             await phones[2].page.reload();
             await phones[2].page.locator(".thumb").first().waitFor();
@@ -191,6 +223,33 @@ const scenarios = {
     check(seen.size === 20 && (await fresh(host)) === deck - 20, "Run It Back asked 10 more with zero repeats");
   },
 
+  async picker() {
+    const phone = await open("phone host", { width: 390, height: 844, scheme: "light", touch: true });
+    await phone.goto(BASE);
+    await shot(phone, "phone-home-light");
+    await skip(phone, "Host on my phone");
+    await phone.getByLabel("Your name").fill("Maya");
+    await skip(phone, "Open the room");
+    await pickMix(phone);
+    await phone.locator(".category").nth(2).tap();
+    await phone.locator(".category").nth(9).tap();
+    await phone.locator(".category").nth(10).tap();
+    await shot(phone, "phone-mix-light");
+    const count = await fresh(phone);
+    await phone.reload();
+    check(await fresh(phone) === count, "the phone's subset survived a reload");
+    await phone.getByRole("tab", { name: "Teams" }).tap();
+    const code = phone.url().slice(-4);
+    const players = [];
+    for (const name of ["Theo", "Sol", "Grandma Josephine", "Amelia", "Harriet", "Parker", "Dev", "Lee", "Katherine", "Jules", "Tomás"]) players.push(await bot(name, code));
+    await phone.getByRole("button", { name: "Auto-balance teams" }).tap();
+    await phone.locator(".team .chip").nth(11).waitFor();
+    await phone.locator(".phone-players").evaluate(heading => heading.scrollIntoView({ block: "start" }));
+    await shot(phone, "phone-roster-light");
+    check(true, "phone host seated 12 players");
+    for (const { ws } of players) ws.close();
+  },
+
   async deck() {
     const host = await tv("dark"), code = await createRoom(host), deck = await fresh(host);
     if (deck > 40) return log(`skipped: ${deck} questions would take all night`);
@@ -210,7 +269,7 @@ const scenarios = {
 
   async teams() {
     const host = await tv("light"), code = await createRoom(host);
-    const phones = await joinAll(["Maya", "Theo", "Priya", "Sam"], code);
+    const phones = await joinAll(["Maya", "Theo", "Priya"], code);
     await host.getByRole("tab", { name: "Teams" }).click();
     await host.getByRole("button", { name: "Add a team" }).click();
     await host.locator(".team").nth(2).waitFor();
@@ -229,8 +288,8 @@ const scenarios = {
     await host.locator(".team").nth(2).getByRole("button", { name: /^Remove (?!Maya|Theo|Priya|Sam)/ }).click();
     await host.locator(".team").nth(2).waitFor({ state: "detached" });
     await host.getByRole("button", { name: "Auto-balance teams" }).click();
-    await host.waitForFunction(() => [...document.querySelectorAll(".team")].every((team) => team.querySelectorAll(".chip").length === 2));
-    check(true, "auto-balance put two players on each team");
+    await host.waitForFunction(() => [...document.querySelectorAll(".team")].map(team => team.querySelectorAll(".chip").length).join() === "2,1");
+    check(true, "auto-balance seated all three players on two teams");
     await shot(host, "host-lobby-light", 900);
     await host.emulateMedia({ colorScheme: "dark" });
     await Promise.all([shot(host, "host-lobby-dark"), shot(maya, "phone-lobby-dark")]);
@@ -305,7 +364,7 @@ const scenarios = {
     // One leaves, and the host takes the open seat to play along on the big screen.
     bots.pop().send({ t: "leave" });
     await host.locator(".chip").nth(23).waitFor({ state: "detached" });
-    await host.getByRole("checkbox", { name: "Just the TV" }).click();
+    await host.getByRole("checkbox", { name: "Play along" }).click();
     await host.locator(".chip").nth(23).waitFor();
     check(true, "the host switched from TV to playing along");
     await start(host);

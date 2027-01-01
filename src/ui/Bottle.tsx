@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef } from "react";
 import { cue, quiet } from "../kit";
+import { useSpringStyle } from "./useSpringStyle";
 import { roomNow } from "../useRoom";
 
 export interface Clock {
@@ -51,13 +52,15 @@ function Ticks({ cx, cy, r, mask }: { cx: number; cy: number; r: number; mask: s
 export function Bottle({ clock, popped = false, label }: { clock: Clock; popped?: boolean; label: string }) {
   const id = useId().replace(/[^a-z0-9]/gi, ""), cork = useRef<SVGGElement>(null);
   const sweep = useRef<SVGCircleElement>(null), number = useRef<SVGTextElement>(null), root = useRef<SVGSVGElement>(null);
-  useClock(clock, (left, seconds) => {
+  useClock(popped ? { ...clock, deadline: null } : clock, (left, seconds) => {
     sweep.current?.setAttribute("stroke-dasharray", `${popped ? 1 : left} 2`);
     if (number.current) number.current.textContent = popped ? "26" : String(seconds);
     root.current?.toggleAttribute("data-urgent", !popped && seconds <= 5);
-    const strain = Math.max(0, (0.35 - left) / 0.35), at = performance.now();
-    const jitter = quiet() ? 0 : strain * 2.4;
-    cork.current?.setAttribute("transform", `translate(${(Math.sin(at / 23) * jitter).toFixed(2)} ${(-(1 - left) * 30 + Math.cos(at / 19) * jitter).toFixed(2)}) rotate(${(Math.sin(at / 31) * jitter).toFixed(2)} 100 90)`);
+    if (popped) return;
+    const still = quiet(), at = performance.now();
+    const jitter = still || seconds > 5 || clock.held !== null ? 0 : .55 + (5 - seconds) * .44;
+    const lift = still ? 0 : (1 - left) * 24;
+    cork.current?.setAttribute("transform", `translate(${(Math.sin(at / 45) * jitter).toFixed(2)} ${(-lift + Math.cos(at / 33) * jitter * .55).toFixed(2)}) rotate(${(Math.sin(at / 51) * jitter).toFixed(2)} 100 90)`);
   }, !popped);
   return (
     <svg ref={root} viewBox="0 0 200 640" className="bottle" data-popped={popped || undefined} role="img" aria-label={label}>
@@ -66,21 +69,30 @@ export function Bottle({ clock, popped = false, label }: { clock: Clock; popped?
           <stop offset="0" className="glass-edge" /><stop offset=".22" className="glass-glow" />
           <stop offset=".5" className="glass-body" /><stop offset="1" className="glass-edge" />
         </linearGradient>
+        <linearGradient id={`${id}gold`}>
+          <stop stopColor="var(--cork-dark)" /><stop offset=".18" stopColor="var(--cap-a)" />
+          <stop offset=".32" stopColor="var(--foam)" /><stop offset=".58" stopColor="var(--cap-a)" />
+          <stop offset="1" stopColor="var(--cork-dark)" />
+        </linearGradient>
         <mask id={`${id}m`} maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="640">
           <circle ref={sweep} cx="100" cy="468" r="56" pathLength="1" strokeDasharray="1 2" transform="rotate(-90 100 468)" fill="none" stroke="white" strokeWidth="30" />
         </mask>
       </defs>
       {!popped && (
         <g ref={cork}>
-          <path className="cork" d="M70 74c0-22 12-32 30-32s30 10 30 32c0 12-8 15-9 23l-1 45H80l-1-45c-1-8-9-11-9-23Z" />
+          <path className="cork" d="M70 74c0-22 12-32 30-32s30 10 30 32c0 12-8 15-9 23l-1 58H80l-1-58c-1-8-9-11-9-23Z" />
           <path className="cork-mark" d="M82 78h5M108 66h6M95 92h7M112 108h4M86 116h5" />
-          <path className="cork-wire" d="M73 62 82 126M127 62l-9 64M100 44v84" />
+          <path className="cork-wire" d="M73 62 82 154M127 62l-9 92M100 44v110" />
           <ellipse className="cork-cap" cx="100" cy="44" rx="27" ry="8" />
         </g>
       )}
       <path className="glass" fill={`url(#${id}g)`} d="M72 128h56v98c0 52 56 64 56 130v252q0 24-24 24H40q-24 0-24-24V356c0-66 56-78 56-130Z" />
-      <path className="foil" d="M68 126h64v92l-8-7-8 9-8-9-8 9-8-9-8 9-8-9-8 7Z" />
+      <path className="foil" fill={`url(#${id}gold)`} d="M68 126h64v92l-8-7-8 9-8-9-8 9-8-9-8 9-8-9-8 7Z" />
       <path className="foil-line" d="M68 142h64M68 150h64" />
+      <path d="M92 159h16l8 13-16 24-16-24Z" className="seal" />
+      <path d="M100 164v25m-11-17h22" className="seal" />
+      <path d="M79 240q21 12 42 0M78 246q22 12 44 0" className="glass-rule" />
+      <text x="100" y="346" className="bottle-name">Corker</text>
       <path className="shine" d="M36 372c2-36 20-56 32-76" />
       <path className="label-paper" d="M16 388q8-6 8-14h152q0 8 8 14v160q-8 6-8 14H24q0-8-8-14Z" />
       <path className="label-rule" d="M24 392q6-5 7-11h138q1 6 7 11v152q-6 5-7 11H31q-1-6-7-11Z" />
@@ -91,16 +103,18 @@ export function Bottle({ clock, popped = false, label }: { clock: Clock; popped?
 }
 
 /** One answer's share of the room, poured. */
-export function Flute({ share, ink, label }: { share: number; ink: string; label: string }) {
+export function Flute({ share, index, label }: { share: number; index: number; label: string }) {
   const id = useId().replace(/[^a-z0-9]/gi, "");
+  const fill = useSpringStyle<SVGGElement>("--level", share ? 12 + share * 81 : 0,
+    { from: 0, stiffness: 148, damping: .63, delay: 145 + index * 95 });
   const bowl = "M8 4h44l-3 74c-1 16-9 24-19 24S12 94 11 78Z";
   return (
     <svg viewBox="0 0 60 150" className="flute" role="img" aria-label={label}>
       <clipPath id={id}><path d={bowl} /></clipPath>
       <g clipPath={`url(#${id})`}>
-        <g className="flute-fill" style={{ "--fill": share && 0.1 + share * 0.9 } as React.CSSProperties}>
-          <rect x="0" y="6" width="60" height="100" fill={ink} />
-          <path d="M0 10c5-8 10 4 15-2s10 5 15-1 10 4 15-2 10 4 15 2v6H0Z" className="flute-foam" />
+        <g className="flute-fill" ref={fill}>
+          <rect x="0" y="8" width="60" height="100" fill="var(--cap-a)" />
+          <ellipse cx="30" cy="8" rx="22" ry="3.6" className="flute-foam" />
           <path d="M20 90v-4M31 72v-4M40 54v-4M26 44v-4M36 30v-4" className="flute-fizz" />
         </g>
       </g>

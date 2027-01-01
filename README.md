@@ -50,6 +50,7 @@ With `pnpm dev` running, these play real games in real browsers and save screens
 ```bash
 pnpm playthrough solo      # free-for-all, a refresh mid-question, Run It Back
 pnpm playthrough teams     # create, join, rename, auto-balance, remix
+pnpm playthrough picker    # pick a subset on a phone, reload and seat 12
 pnpm playthrough deck      # rematches until the deck is dry
 pnpm playthrough handoff   # a phone drops out, then the TV goes dark
 pnpm playthrough crowd     # a full room of 24

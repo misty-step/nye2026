@@ -37,7 +37,7 @@ export function Segment<T extends string | number>({ label, value, options, onCh
         (host.current!.children[next] as HTMLElement).focus();
       }}>
       {options.map((option, index) => (
-        <button key={String(option.value)} type="button" role="tab" aria-selected={index === at} tabIndex={index === at ? 0 : -1}
+        <button data-mb-press="" key={String(option.value)} type="button" role="tab" aria-selected={index === at} tabIndex={index === at ? 0 : -1}
           onClick={() => onChange(option.value)}>{option.label}</button>
       ))}
     </div>
@@ -68,8 +68,8 @@ export function HouseControls() {
   const next = resolved === "dark" ? "light" : "dark";
   return (
     <div className="house">
-      <button ref={button} className="mb-pill mb-pill-ghost mb-icon" />
-      <button type="button" className="mb-pill mb-pill-ghost mb-icon" aria-label={`Switch to ${next} theme`} title={`Switch to ${next} theme`}
+      <button data-mb-press="" ref={button} className="mb-pill mb-pill-ghost mb-icon" />
+      <button data-mb-press="" type="button" className="mb-pill mb-pill-ghost mb-icon" aria-label={`Switch to ${next} theme`} title={`Switch to ${next} theme`}
         onClick={() => {
           // Choosing what the device already uses goes back to following it.
           const system = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";

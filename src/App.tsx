@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { CHEER_FACES } from "../shared/protocol";
 import { api } from "./api";
 import { Fx, fx } from "./fx";
-import { play, useMedia } from "./kit";
+import { cue, play, useMedia } from "./kit";
 import { Home } from "./screens/Home";
 import { Phone } from "./screens/Phone";
 import { Stage } from "./screens/Stage";
@@ -63,7 +63,8 @@ function RoomPage({ code, screen, token, go, notice, onExpired }: {
     const key = next.current++;
     setCheers((now) => [...now.slice(-14), { ...message, key, x: 6 + Math.random() * 84 }]);
     window.setTimeout(() => setCheers((now) => now.filter((cheer) => cheer.key !== key)), 2_600);
-    play("tap", { i: 5 + (key % 5), v: 0.5 });
+    if (message.kind === "clink") cue.lock();
+    else play("tap", { i: 5 + (key % 5), v: 0.5 });
     if (message.kind === "confetti") fx.confetti(26);
   }, []);
   const { view, line, fatal, send } = useRoom({ code, token, screen, onCheer, onNotice: notice, onExpired });

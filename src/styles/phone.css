@@ -18,14 +18,50 @@
 .name-form { display: grid; gap: 10px; } .name-form label { font-weight: 600; }
 
 .in-card { display: flex; align-items: center; gap: 16px; } .in-card .headline { font-size: 2.1rem; overflow-wrap: anywhere; } .in-card .lede b { letter-spacing: .06em; }
-.host-panel { display: grid; gap: 18px; padding-block: 18px; border-block: 1px solid var(--rule); }
-.host-invite { display: flex; align-items: center; gap: 14px; } .host-invite .mb-pill { flex: none; }
-.phone .setup-row { display: grid; gap: 8px; } .phone .mb-segment { display: flex; }
+.host-invite { display: flex; justify-content: space-between; align-items: center; gap: 14px; } .host-invite .mb-pill { flex: none; }
+.phone .setup-row { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; font-size: .94rem; gap: 10px; }
+.phone .setup-row > span { min-inline-size: 84px; }
+.phone .mb-segment { --mb-seg-width: 48px; }
+.phone .mb-segment > button { padding-inline: 6px; }
+.phone .setup { gap: 8px; }
+.phone .mix-head { gap: 6px; }
+.mb .phone .mix-head button { padding-inline: 7px; }
+.phone .mix-head span { font-size: .8rem; }
+.phone .mix-grid { gap: 6px 8px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.mb .phone .category { gap: 6px; padding-inline: 12px; font-size: .9rem; }
+.phone .category:last-child:nth-child(odd) { grid-column: 1/-1; }
+.phone .team-actions { justify-content: space-between; }
+.phone .team { scroll-margin-block: 140px; }
+.phone-lobby { gap: 12px; }
+.phone .roster { gap: 10px; }
+.phone .chip { max-inline-size: 100%; }
+.mb .phone .chip .manage { display: grid; margin: -4px -10px -4px -4px; }
+.phone .manage[aria-expanded=false] + .chip-tools { display: none; }
+.phone .chip:has(.manage[aria-expanded=true]) { inline-size: 100%; }
+.phone .chip-tools { margin-inline-end: -8px; }
+.phone .team[data-switchable] { grid-template-columns: minmax(0, 1fr); }
+.phone .team[data-switchable] header { padding-inline-end: 94px; min-block-size: 44px; }
+.phone .team[data-switchable] .team-join {
+  position: absolute; inset: 0; grid-area: auto; justify-self: stretch; inline-size: 100%; block-size: 100%;
+  justify-content: flex-end; align-items: flex-start; background: transparent; padding: 12px 14px; box-shadow: none; border-radius: 18px;
+}
+.phone .team[data-switchable] .team-join > span {
+  padding: 0 16px; height: 44px; border-radius: 99px; background: var(--mb-surface); box-shadow: inset 0 0 0 1px var(--mb-line-strong);
+}
+.phone .team[data-switchable]:focus-within { outline: 2px solid var(--mb-accent); outline-offset: 2px; }
+.chip-name { min-inline-size: 0; }
+@media (max-width: 379px) {
+  .phone .setup-row { grid-template-columns: 1fr; }
+  .phone .mix-head { flex-wrap: wrap; }
+  .phone .mix-head span { display: none; }
+  .phone .mix-head b { margin-inline-end: auto; }
+  .mb .phone .category { font-size: .82rem; padding-inline: 8px; gap: 4px; }
+}
 .waiting { padding: 16px; border-radius: 16px; background: var(--mb-surface); line-height: 1.45; text-wrap: pretty; } 
 .phone .teams { grid-template-columns: minmax(0, 1fr); }
 .leave { align-self: center; min-block-size: 44px; color: var(--mb-muted); }
-.start-dock { position: sticky; inset-block-end: 0; margin: 0 -16px -20px; padding: 14px 16px calc(14px + env(safe-area-inset-bottom)); background: linear-gradient(transparent, var(--mb-canvas) 26%); display: grid; z-index: 5; }
-.start-dock .mb-pill { min-block-size: 64px; font: 400 1.7rem/1 var(--mb-display); }
+.phone .start-dock { position: sticky; inset-block-end: 0; margin: 0 -16px -20px; padding: 10px 16px calc(14px + env(safe-area-inset-bottom)); background: var(--mb-canvas); border-block-start: 1px solid var(--mb-line); display: grid; gap: 6px; text-align: center; z-index: 5; }
+.phone .start-dock .mb-pill { min-block-size: 56px; font: 400 1.7rem/1 var(--mb-display); }
 
 .fuse { display: flex; align-items: center; gap: 12px; }
 .fuse-track { flex: 1; block-size: 12px; border-radius: 99px; overflow: clip; background: color-mix(in oklab, var(--mb-ink) 14%, transparent); }
@@ -42,9 +78,9 @@
 }
 .thumb .cap { inline-size: 60px; block-size: 60px; } .thumb .cap-wire { stroke: var(--stamp); } .thumb .cap-face { fill: color-mix(in oklab, var(--cap-ink) 78%, white); }
 .thumb span { overflow-wrap: anywhere; min-inline-size: 0; }
-.mb .thumb:disabled { cursor: default; background: color-mix(in oklab, var(--ink) 20%, var(--mb-surface)); color: var(--mb-muted); box-shadow: none; } .thumb:disabled .cap { opacity: .4; }
-.mb .thumb[data-mine] { box-shadow: 0 0 0 4px var(--mb-canvas), 0 0 0 8px var(--ink); }
-.lock-note { text-align: center; font-weight: 500; color: var(--mb-muted); min-block-size: 1.5em; }
+.mb .thumb:disabled:not([data-mine]) { cursor: default; background: color-mix(in oklab, var(--ink) 20%, var(--mb-surface)); color: var(--mb-muted); box-shadow: none; } .thumb:disabled:not([data-mine]) .cap { opacity: .4; }
+.mb .thumb[data-mine] { box-shadow: 0 0 0 3px var(--mb-canvas), 0 0 0 6px var(--ink); }
+.lock-note { display: flex; align-items: center; justify-content: center; gap: 6px; text-align: center; font-weight: 500; color: var(--mb-muted); min-block-size: 1.5em; }
 
 .result { align-items: center; text-align: center; gap: 12px; } .result > img { inline-size: auto; block-size: clamp(140px, 25dvh, 230px); margin-block-start: auto; } .result > .cheer-bar { margin-block-start: auto; }
 .result .huge { font-size: 2.9rem; }
@@ -67,4 +103,15 @@
 @media (max-height: 700px) {
   .phone-prompt { font-size: 1.5rem; } .phone-prompt[data-long] { font-size: 1.25rem; } .phone-bar { min-block-size: 50px; }
   .answer { gap: 8px; } .thumbs { grid-auto-rows: minmax(64px, 1fr); gap: 10px; } .mb .thumb { padding: 6px 14px; gap: 12px; font-size: 1.05rem; border-radius: 18px; } .thumb .cap { inline-size: 44px; block-size: 44px; }
+}
+.phone-players { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+.phone .setup { padding-block-start: 4px; }
+.phone .team-actions { flex-wrap: wrap; }
+.lock-note b, .lock-note .icon { color: var(--mb-accent-text); }
+.thumbs[data-long] .thumb { font-size: 1.15rem; gap: 12px; padding-inline: 14px; }
+.thumbs[data-long] .cap { inline-size: 48px; block-size: 48px; }
+.mb .thumb[data-mine] { cursor: default; opacity: 1; background: var(--ink); color: var(--stamp); }
+@media (max-width: 360px) {
+  .phone-bar { gap: 6px; }
+  .rank-pill small { display: none; }
 }
