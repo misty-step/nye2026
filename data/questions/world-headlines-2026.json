@@ -1,0 +1,1490 @@
+{
+  "categoryId": "world-headlines-2026",
+  "categoryName": "World & Headlines",
+  "accentIcon": "globe",
+  "tagline": "From the subway under City Hall to the far side of the Moon.",
+  "questions": [
+    {
+      "id": "world-headlines-2026-001",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "us-news"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "Where did Zohran Mamdani take the oath as New York mayor just after midnight?",
+      "choices": [
+        "A Staten Island ferry",
+        "A retired subway station",
+        "A Brooklyn firehouse",
+        "A Broadway theater"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The city’s first Muslim mayor was sworn in below City Hall on New Year’s Day.",
+      "sourceNote": "https://apnews.com/article/zohran-mamdani-mayor-nyc-3ba51d0ff1f3ff7c06534f6c1e3ea0a3"
+    },
+    {
+      "id": "world-headlines-2026-002",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "europe"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "Which country started spending euros on New Year’s Day?",
+      "choices": [
+        "Romania",
+        "Bulgaria",
+        "Hungary",
+        "Poland"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Bulgaria became the 21st member of the euro area on January 1.",
+      "sourceNote": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html"
+    },
+    {
+      "id": "world-headlines-2026-003",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "culture"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-01",
+      "prompt": "Oulu and Trenčín took over as European Capitals of Culture for which two countries?",
+      "choices": [
+        "Finland and Slovakia",
+        "Estonia and Slovenia",
+        "Sweden and Czechia",
+        "Norway and Croatia"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Finland’s Oulu kicked off its opening weekend on January 16.",
+      "sourceNote": "https://culture.ec.europa.eu/whats-new/news/two-european-capitals-of-culture-in-2026"
+    },
+    {
+      "id": "world-headlines-2026-004",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "world-news"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "Which leader from South America appeared in a New York courtroom in January?",
+      "choices": [
+        "Gustavo Petro",
+        "Javier Milei",
+        "Gabriel Boric",
+        "Nicolás Maduro"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Maduro pleaded not guilty to federal drug trafficking charges following his capture.",
+      "sourceNote": "https://apnews.com/article/maduro-venezuela-trump-criminal-case-131f59e517cc8314a53c8dace230d328"
+    },
+    {
+      "id": "world-headlines-2026-005",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "treaties"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "The UN’s BBNJ agreement took effect in January to protect wildlife where?",
+      "choices": [
+        "Inside coastal harbors",
+        "Above the Arctic Circle",
+        "Along international rivers",
+        "Beyond national waters"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The new framework covers marine life across roughly two-thirds of the ocean.",
+      "sourceNote": "https://press.un.org/en/2026/sgsm22986.doc.htm"
+    },
+    {
+      "id": "world-headlines-2026-006",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "treaties"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "Which bloc signed a trade deal with the EU in Asunción in January?",
+      "choices": [
+        "ASEAN",
+        "African Union",
+        "Gulf Cooperation Council",
+        "Mercosur"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The EU put the combined market at roughly 700 million consumers.",
+      "sourceNote": "https://ec.europa.eu/commission/presscorner/detail/en/ip%5F26%5F113"
+    },
+    {
+      "id": "world-headlines-2026-007",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "treaties"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-01",
+      "prompt": "Which capital hosted the EU–Mercosur signing ceremony?",
+      "choices": [
+        "Asunción",
+        "Montevideo",
+        "Buenos Aires",
+        "Brasília"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The two sides signed both a partnership agreement and an interim trade agreement on January 17.",
+      "sourceNote": "https://ec.europa.eu/commission/presscorner/detail/en/ip%5F26%5F113"
+    },
+    {
+      "id": "world-headlines-2026-008",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Penny won Westminster’s Best in Show as what breed?",
+      "choices": [
+        "Golden retriever",
+        "Standard poodle",
+        "Doberman pinscher",
+        "German shepherd"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The four-year-old Doberman came out on top at Westminster.",
+      "sourceNote": "https://www.akc.org/expert-advice/news/best-in-show-westminster-2026/"
+    },
+    {
+      "id": "world-headlines-2026-009",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "What was the call name of the 150th Westminster show’s top dog?",
+      "choices": [
+        "Ruby",
+        "Penny",
+        "Daisy",
+        "Molly"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The winner’s formal name included the much longer “Connquest Best Of Both Worlds.”",
+      "sourceNote": "https://www.westminsterkennelclub.org/best-in-show-26/"
+    },
+    {
+      "id": "world-headlines-2026-010",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "What stuffed animal did Punch the baby macaque lug around a Japanese zoo?",
+      "choices": [
+        "Panda",
+        "Orangutan",
+        "Sloth",
+        "Koala"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Videos of Punch clutching his plush companion made the Ichikawa Zoo youngster a viral star.",
+      "sourceNote": "https://apnews.com/video/viral-baby-monkey-punch-carries-stuffed-toy-around-a-zoo-in-japan-12e5dcc8cba749bea779419440624815"
+    },
+    {
+      "id": "world-headlines-2026-011",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "culture"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Hong Kong lit up Victoria Harbour to welcome the Year of the what?",
+      "choices": [
+        "Horse",
+        "Dragon",
+        "Rabbit",
+        "Snake"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The 23-minute show opened with fireworks meant to mimic galloping horses.",
+      "sourceNote": "https://www.news.gov.hk/eng/2026/02/20260218/20260218_204406_088.html"
+    },
+    {
+      "id": "world-headlines-2026-012",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "business"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Which big round number did the Dow break for the first time on February 6?",
+      "choices": [
+        "40,000",
+        "60,000",
+        "45,000",
+        "50,000"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The Dow Jones Industrial Average crossed the 50,000 mark in the first week of February.",
+      "sourceNote": "https://www.reuters.com/business/dow-jones-industrial-average-hits-record-50000-points-2026-02-06/"
+    },
+    {
+      "id": "world-headlines-2026-013",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "culture"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Whose Grammy win made history for Spanish-language albums?",
+      "choices": [
+        "Shakira",
+        "Karol G",
+        "Rosalía",
+        "Bad Bunny"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "For the first time, a Spanish-language record won Album of the Year.",
+      "sourceNote": "https://www.grammy.com/news/2026-grammys-nominations-full-winners-nominees-list/"
+    },
+    {
+      "id": "world-headlines-2026-014",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "elections"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Whose party stormed to a two-thirds majority in Japan’s February election?",
+      "choices": [
+        "Shigeru Ishiba",
+        "Fumio Kishida",
+        "Yoshihide Suga",
+        "Sanae Takaichi"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Japan’s first female prime minister led the Liberal Democratic Party to a landslide.",
+      "sourceNote": "https://apnews.com/article/japan-election-bbb322b4dc1dcad8f7373ba7aae4d535"
+    },
+    {
+      "id": "world-headlines-2026-015",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "elections"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-02",
+      "prompt": "Who defeated André Ventura in Portugal’s presidential runoff?",
+      "choices": [
+        "Luís Montenegro",
+        "António Costa",
+        "António José Seguro",
+        "Marcelo Rebelo de Sousa"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Seguro secured 66.83% of the vote in the February 8 runoff.",
+      "sourceNote": "https://www.lusa.pt/files/lusamaterial/eleicoes/pr2026r2/ResultadosComparados"
+    },
+    {
+      "id": "world-headlines-2026-016",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "us-news"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "What did the US Supreme Court strike down in a 6–3 ruling on February 20?",
+      "choices": [
+        "A federal income tax",
+        "Trump’s global tariffs",
+        "A national sales tax",
+        "A corporate tax cut"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Six justices voted against the sweeping import duties.",
+      "sourceNote": "https://apnews.com/article/supreme-court-tariffs-trump-0485fcda30a7310501123e4931dba3f9"
+    },
+    {
+      "id": "world-headlines-2026-017",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "architecture"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Which Barcelona landmark got the last piece of its central tower’s cross in February?",
+      "choices": [
+        "Sagrada Família",
+        "Casa Batlló",
+        "Barcelona Cathedral",
+        "Palau Güell"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Crews fitted the upper arm on February 20, finishing the tower’s exterior.",
+      "sourceNote": "https://www.vaticannews.va/en/church/news/2026-02/basilica-sagrada-familia-cross-completed-tower-of-jesus-christ.html"
+    },
+    {
+      "id": "world-headlines-2026-018",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "world-news"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Who succeeded Ali Khamenei as Iran’s supreme leader in March?",
+      "choices": [
+        "Hassan Khomeini",
+        "Alireza Arafi",
+        "Mojtaba Khamenei",
+        "Sadeq Larijani"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Iran’s clerical leadership chose Mojtaba Khamenei to succeed his father.",
+      "sourceNote": "https://www.reuters.com/world/middle-east/iran-defies-trump-elevates-khameneis-son-mojtaba-successor-2026-03-08/"
+    },
+    {
+      "id": "world-headlines-2026-019",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "elections"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Before politics, Nepal’s election sensation Balendra Shah made his name doing what?",
+      "choices": [
+        "Playing cricket",
+        "Rapping",
+        "Acting in films",
+        "Hosting game shows"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The former rapper’s party won a landslide in Nepal’s general election.",
+      "sourceNote": "https://www.reuters.com/world/china/nepal-ex-rappers-party-wins-election-landslide-after-gen-z-protests-2026-03-13/"
+    },
+    {
+      "id": "world-headlines-2026-020",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "travel"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Which Canadian province announced its March spring-forward would be its last clock change?",
+      "choices": [
+        "Ontario",
+        "Quebec",
+        "Alberta",
+        "British Columbia"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The province chose year-round daylight time, dropping the scheduled November switch.",
+      "sourceNote": "https://news.gov.bc.ca/releases/2026AG0013-000209"
+    },
+    {
+      "id": "world-headlines-2026-021",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "travel"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "European Sleeper brought back the Paris night train to which capital in March?",
+      "choices": [
+        "Berlin",
+        "Vienna",
+        "Madrid",
+        "Rome"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The overnight link was back just months after the previous service stopped.",
+      "sourceNote": "https://www.europeansleeper.eu/blog/behind-european-sleeper/revival-of-the-paris-berlin-night-train"
+    },
+    {
+      "id": "world-headlines-2026-022",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "technology"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Which new name landed in Apple’s laptop lineup in March?",
+      "choices": [
+        "MacBook Neo",
+        "MacBook Go",
+        "MacBook Mini",
+        "MacBook Lite"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The Neo hit stores alongside the iPhone 17e and M4 iPad Air.",
+      "sourceNote": "https://www.apple.com/newsroom/2026/03/macbook-neo-iphone-17e-ipad-air-with-m4-and-more-are-now-available/"
+    },
+    {
+      "id": "world-headlines-2026-023",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "culture"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Which film earned Michael B. Jordan his Best Actor Oscar in March?",
+      "choices": [
+        "Sinners",
+        "Creed III",
+        "Just Mercy",
+        "Black Panther"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Jordan took the leading actor prize at the 98th Academy Awards.",
+      "sourceNote": "https://www.oscars.org/oscars/ceremonies/2026"
+    },
+    {
+      "id": "world-headlines-2026-024",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "world-news"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Which country began its first digitally recorded national census with President Murmu going first?",
+      "choices": [
+        "Indonesia",
+        "India",
+        "Bangladesh",
+        "Pakistan"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "India kicked off the housing phase of Census 2027 on April 1, 2026.",
+      "sourceNote": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248021&lang=2&reg=3"
+    },
+    {
+      "id": "world-headlines-2026-025",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "space"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Which NASA mission sent humans around the Moon for the first time in over 50 years?",
+      "choices": [
+        "Artemis II",
+        "Artemis I",
+        "Artemis III",
+        "Artemis IV"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The four-person crew returned to Earth on April 10 after nearly ten days away.",
+      "sourceNote": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+    },
+    {
+      "id": "world-headlines-2026-026",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "space"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Which astronaut represented Canada on the Artemis II lunar flyby?",
+      "choices": [
+        "Victor Glover",
+        "Reid Wiseman",
+        "Jeremy Hansen",
+        "Christina Koch"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Hansen flew as a mission specialist alongside three NASA astronauts.",
+      "sourceNote": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+    },
+    {
+      "id": "world-headlines-2026-027",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "space"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Where did the Artemis II crew splash down?",
+      "choices": [
+        "Off Miami",
+        "Off Honolulu",
+        "Off Houston",
+        "Off San Diego"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Orion hit the Pacific off California at 5:07 p.m. local time.",
+      "sourceNote": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+    },
+    {
+      "id": "world-headlines-2026-028",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "space"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "What name did the Artemis II crew give their zero-gravity mascot?",
+      "choices": [
+        "Luna",
+        "Nova",
+        "Rise",
+        "Orbit"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Designer Lucas Ye took inspiration from Apollo 8’s famous Earthrise.",
+      "sourceNote": "https://www.nasa.gov/missions/nasa-answers-your-most-pressing-artemis-ii-questions/"
+    },
+    {
+      "id": "world-headlines-2026-029",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "space"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "At its farthest, roughly how many miles from Earth did Artemis II get?",
+      "choices": [
+        "253,000",
+        "153,000",
+        "353,000",
+        "453,000"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "NASA put the crew’s maximum distance from home at 252,756 miles.",
+      "sourceNote": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+    },
+    {
+      "id": "world-headlines-2026-030",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "space"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Which company landed a previously flown New Glenn booster for the first time?",
+      "choices": [
+        "SpaceX",
+        "Rocket Lab",
+        "United Launch Alliance",
+        "Blue Origin"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The booster touched down again after its April 19 launch.",
+      "sourceNote": "https://www.reuters.com/business/media-telecom/blue-origin-says-it-has-landed-reused-new-glenn-rocket-booster-2026-04-19/"
+    },
+    {
+      "id": "world-headlines-2026-031",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "elections"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Which prime minister conceded defeat after 16 years in power in Hungary?",
+      "choices": [
+        "Robert Fico",
+        "Viktor Orbán",
+        "Andrej Babiš",
+        "Donald Tusk"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Orbán called the April election result painful as he conceded.",
+      "sourceNote": "https://apnews.com/article/hungary-election-orban-magyar-trump-1a4eb0ba6b94e0c80c3cd18bd36254ab"
+    },
+    {
+      "id": "world-headlines-2026-032",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "culture"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "Which city threw a literary parade as UNESCO’s new World Book Capital?",
+      "choices": [
+        "Cairo",
+        "Rabat",
+        "Tunis",
+        "Marrakesh"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Rabat staged its first literary parade on April 24.",
+      "sourceNote": "https://rabatcapitalemondialedulivre.ma/en/pages-in-motion-rabat-transforms-literature-into-living-performance/"
+    },
+    {
+      "id": "world-headlines-2026-033",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "diplomacy"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Which royal couple made a four-day US state visit for America’s 250th?",
+      "choices": [
+        "William and Catherine",
+        "Felipe and Letizia",
+        "Charles and Camilla",
+        "Frederik and Mary"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The visit began in Washington and included an address to Congress.",
+      "sourceNote": "https://www.royal.uk/news-and-activity/2026-04-28/state-visit-to-the-united-states"
+    },
+    {
+      "id": "world-headlines-2026-034",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "world-news"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Which country announced in April it would leave OPEC on May 1?",
+      "choices": [
+        "Kuwait",
+        "United Arab Emirates",
+        "Saudi Arabia",
+        "Iraq"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The announcement from Abu Dhabi covered both OPEC and OPEC+.",
+      "sourceNote": "https://www.wam.ae/en/article/bzxzuh7-uae-announces-decision-exit-opec-opec+"
+    },
+    {
+      "id": "world-headlines-2026-035",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "culture"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Which country scored its first Eurovision win thanks to DARA?",
+      "choices": [
+        "Bulgaria",
+        "Romania",
+        "Cyprus",
+        "Lithuania"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "DARA brought home the trophy with “Bangaranga” at the 70th contest.",
+      "sourceNote": "https://www.eurovision.com/stories/dara-wins-the-eurovision-song-contest-2026-for-bulgaria/"
+    },
+    {
+      "id": "world-headlines-2026-036",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "culture"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-05",
+      "prompt": "Which city hosted the Eurovision crowd at the Wiener Stadthalle?",
+      "choices": [
+        "Zurich",
+        "Vienna",
+        "Munich",
+        "Berlin"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Fans in Vienna watched Bulgaria take its first Eurovision crown.",
+      "sourceNote": "https://www.eurovision.com/stories/dara-wins-the-eurovision-song-contest-2026-for-bulgaria/"
+    },
+    {
+      "id": "world-headlines-2026-037",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "culture"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "Which film took the Palme d’Or at Cannes in May?",
+      "choices": [
+        "Minotaur",
+        "Fjord",
+        "Sentimental Value",
+        "Anora"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Tilda Swinton presented the top prize for Cristian Mungiu’s film.",
+      "sourceNote": "https://www.festival-cannes.com/en/press/press-releases/the-79th-festival-de-cannes-winners-list/"
+    },
+    {
+      "id": "world-headlines-2026-038",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "culture"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "What musical title did the Venice Art Biennale give its 61st exhibition?",
+      "choices": [
+        "Perfect Pitch",
+        "Another Octave",
+        "Off the Beat",
+        "In Minor Keys"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Koyo Kouoh’s exhibition opened May 9 at venues including the Giardini and Arsenale.",
+      "sourceNote": "https://www.labiennale.org/en/news/biennale-arte-2026-minor-keys-0"
+    },
+    {
+      "id": "world-headlines-2026-039",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "us-news"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "How many words did Shrey Parikh nail in his record 90-second spell-off?",
+      "choices": [
+        "22",
+        "27",
+        "32",
+        "37"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The 14-year-old got 32 of 35 right to win the Scripps National Spelling Bee.",
+      "sourceNote": "https://scripps.com/press-releases/shrey-parikh-is-2026-scripps-national-spelling-bee-champion-sets-spell-off-record/"
+    },
+    {
+      "id": "world-headlines-2026-040",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "us-news"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "Which word sealed the Scripps spelling title for Shrey Parikh?",
+      "choices": [
+        "Bromelain",
+        "Bronchoscope",
+        "Bromocriptine",
+        "Brompheniramine"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Parikh won on “bromocriptine” in only the third spell-off in Bee history.",
+      "sourceNote": "https://www.spellingbee.com/bee-week-homepage ; https://scripps.com/press-releases/shrey-parikh-is-2026-scripps-national-spelling-bee-champion-sets-spell-off-record/"
+    },
+    {
+      "id": "world-headlines-2026-041",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "culture"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Mexico City’s Dolores Olmedo museum reopened with a huge collection by Diego Rivera and whom?",
+      "choices": [
+        "Leonora Carrington",
+        "Remedios Varo",
+        "Frida Kahlo",
+        "Tamara de Lempicka"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The museum returned after nearly six years just in time for World Cup visitors.",
+      "sourceNote": "https://apnews.com/article/museo-dolores-olmedo-frida-kahlo-diego-rivera-b6ebf543b60f20500eb0272462513a62"
+    },
+    {
+      "id": "world-headlines-2026-042",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "diplomacy"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Which French town hosted the G7 leaders in June?",
+      "choices": [
+        "Biarritz",
+        "Cannes",
+        "Évian",
+        "Versailles"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "France brought five partner countries, including Kenya and India, into the discussions.",
+      "sourceNote": "https://www.elysee.fr/en/G7evian/2026/06/17/the-outcomes-of-the-evian-g7-summit"
+    },
+    {
+      "id": "world-headlines-2026-043",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "travel"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-06",
+      "prompt": "Which airline brought the first commercial passengers into India’s new Noida airport?",
+      "choices": [
+        "IndiGo",
+        "Air India",
+        "SpiceJet",
+        "Akasa Air"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The inaugural flight arrived from Lucknow on June 15.",
+      "sourceNote": "https://www.niairport.in/en/company/news/2026/2026-06-15"
+    },
+    {
+      "id": "world-headlines-2026-044",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "architecture"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Which tower did Pope Leo XIV bless at the Sagrada Família in June?",
+      "choices": [
+        "Tower of Jesus Christ",
+        "Tower of the Virgin Mary",
+        "Tower of Saint Luke",
+        "Tower of Saint Mark"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Leo celebrated Mass at the basilica on June 10 during his visit to Spain.",
+      "sourceNote": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/06/10/260610f.html"
+    },
+    {
+      "id": "world-headlines-2026-045",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "us-news"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-07",
+      "prompt": "Which birthday did the US celebrate this Fourth of July?",
+      "choices": [
+        "250th",
+        "200th",
+        "225th",
+        "275th"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Philadelphia packed the anniversary week with civic events and a World Cup knockout match.",
+      "sourceNote": "https://www.phila.gov/2026-07-08-philadelphia-delivers-historic-independence-day-weekend-as-america-celebrates-its-250th-birthday/"
+    },
+    {
+      "id": "world-headlines-2026-046",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "us-news"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "Who marched through Philadelphia’s Old City in a group more than 70 strong on July 2?",
+      "choices": [
+        "Governors",
+        "Astronauts",
+        "Mayors",
+        "Ambassadors"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Mayor Parker welcomed fellow city leaders for the March of Mayors.",
+      "sourceNote": "https://www.phila.gov/2026-07-08-philadelphia-delivers-historic-independence-day-weekend-as-america-celebrates-its-250th-birthday/"
+    },
+    {
+      "id": "world-headlines-2026-047",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "travel"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "Who made the first passenger crossing of the Gordie Howe International Bridge with his wife?",
+      "choices": [
+        "Howe’s son",
+        "Howe’s nephew",
+        "Howe’s grandson",
+        "Howe’s brother"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Another Gordie Howe crossed from Canada into the US with Margaret on July 27.",
+      "sourceNote": "https://gordiehoweinternationalbridge.com/a-historic-first-the-gordie-howe-international-bridge-opens/"
+    },
+    {
+      "id": "world-headlines-2026-048",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "travel"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-07",
+      "prompt": "How long did Airbus’s record Melbourne–Toulouse test flight spend in the air?",
+      "choices": [
+        "21 hours 21 minutes",
+        "24 hours 24 minutes",
+        "27 hours 27 minutes",
+        "18 hours 18 minutes"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The ultra-long-range A350 covered 23,155 kilometers in July on a test for Qantas.",
+      "sourceNote": "https://www.airbus.com/en/newsroom/press-releases/2026-11-airbus-a350-1000ulr-for-qantas-breaks-world-distance-record"
+    },
+    {
+      "id": "world-headlines-2026-049",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "culture"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "Which South Korean city hosted UNESCO’s addition of 25 World Heritage sites?",
+      "choices": [
+        "Seoul",
+        "Incheon",
+        "Daegu",
+        "Busan"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The committee added 19 cultural sites, five natural sites and one mixed site.",
+      "sourceNote": "https://www.unesco.org/en/articles/unesco-world-heritage-25-new-sites-inscribed"
+    },
+    {
+      "id": "world-headlines-2026-050",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "culture"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-07",
+      "prompt": "Which country got its first UNESCO World Heritage listing alongside Comoros and São Tomé and Príncipe?",
+      "choices": [
+        "Kenya",
+        "Egypt",
+        "Morocco",
+        "South Sudan"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Three African countries joined the list for the first time at the Busan meeting.",
+      "sourceNote": "https://www.unesco.org/en/articles/unesco-world-heritage-25-new-sites-inscribed"
+    },
+    {
+      "id": "world-headlines-2026-051",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "science"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-08",
+      "prompt": "What turned day to night in parts of Europe on August 12?",
+      "choices": [
+        "A lunar eclipse",
+        "A meteor shower",
+        "A total solar eclipse",
+        "A transit of Venus"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It was Europe’s first total solar eclipse in more than two decades.",
+      "sourceNote": "https://www.esa.int/articles/about-us/directorates/science/a-look-back-at-the-2026-total-solar-eclipse"
+    },
+    {
+      "id": "world-headlines-2026-052",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "science"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-08",
+      "prompt": "Which pair of countries both got a view of totality in August?",
+      "choices": [
+        "Norway and Italy",
+        "Ireland and France",
+        "Sweden and Greece",
+        "Iceland and Spain"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The Moon completely covered the Sun for viewers along a path that also crossed Greenland.",
+      "sourceNote": "https://www.esa.int/articles/about-us/directorates/science/a-look-back-at-the-2026-total-solar-eclipse"
+    },
+    {
+      "id": "world-headlines-2026-053",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "world-news"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-08",
+      "prompt": "Which country planted over 2,000 seedlings in a park in its future capital, Nusantara?",
+      "choices": [
+        "Malaysia",
+        "Thailand",
+        "Indonesia",
+        "Philippines"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The simultaneous planting set a national record in East Kalimantan.",
+      "sourceNote": "https://en.antaranews.com/news/427237/nusantara-plants-more-than-2000-trees-sets-national-record"
+    },
+    {
+      "id": "world-headlines-2026-054",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "science"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "After 35 ceremonies in the US, where did the quirky Ig Nobel Prizes move?",
+      "choices": [
+        "Stockholm",
+        "Oslo",
+        "Zurich",
+        "Geneva"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Zurich’s Kongresshaus hosted the first ceremony outside the Boston area.",
+      "sourceNote": "https://improbable.com/the-36th-first-annual-ig-nobel-prize-ceremony/"
+    },
+    {
+      "id": "world-headlines-2026-055",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "culture"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "Which city welcomed George Lucas’s Museum of Narrative Art in September?",
+      "choices": [
+        "San Francisco",
+        "Chicago",
+        "New York",
+        "Los Angeles"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The museum opened to a sold-out crowd in Exposition Park.",
+      "sourceNote": "https://lucasmuseum.org/press/grand-opening"
+    },
+    {
+      "id": "world-headlines-2026-056",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "architecture"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-09",
+      "prompt": "Who designed the new Lucas Museum of Narrative Art?",
+      "choices": [
+        "Ma Yansong",
+        "Frank Gehry",
+        "Norman Foster",
+        "Bjarke Ingels"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Ma joined founders George Lucas and Mellody Hobson at the September opening.",
+      "sourceNote": "https://lucasmuseum.org/press/grand-opening"
+    },
+    {
+      "id": "world-headlines-2026-057",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "nobel"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "Who won the Nobel Peace Prize for her work on international law?",
+      "choices": [
+        "Navi Pillay",
+        "Malala Yousafzai",
+        "Mary Robinson",
+        "Amal Clooney"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The committee honored a South African lawyer whose early clients included Nelson Mandela.",
+      "sourceNote": "https://www.nobelprize.org/prizes/peace/2026/press-release/"
+    },
+    {
+      "id": "world-headlines-2026-058",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "nobel"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-10",
+      "prompt": "Which Canadian writer took home the Nobel Prize in Literature?",
+      "choices": [
+        "Margaret Atwood",
+        "Anne Michaels",
+        "Anne Carson",
+        "Miriam Toews"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The Swedish Academy singled out Carson’s inventive use of classical traditions.",
+      "sourceNote": "https://www.nobelprize.org/prizes/literature/2026/press-release/"
+    },
+    {
+      "id": "world-headlines-2026-059",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "science"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "The Nobel-winning IceCube observatory uses a cubic kilometer of ice where?",
+      "choices": [
+        "Greenland",
+        "South Pole",
+        "Alaska",
+        "Siberia"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Francis Halzen’s team turned Antarctic ice into a detector for particles from space.",
+      "sourceNote": "https://www.nobelprize.org/prizes/physics/2026/press-release/?utm="
+    },
+    {
+      "id": "world-headlines-2026-060",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "science"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-10",
+      "prompt": "What elusive particles earned Francis Halzen the physics Nobel?",
+      "choices": [
+        "Quarks",
+        "Gravitons",
+        "Neutrinos",
+        "Positrons"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "IceCube’s light sensors helped track high-energy neutrinos from distant cosmic events.",
+      "sourceNote": "https://www.nobelprize.org/prizes/physics/2026/press-release/?utm="
+    },
+    {
+      "id": "world-headlines-2026-061",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "elections"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-10",
+      "prompt": "Who won Brazil’s presidential runoff in October?",
+      "choices": [
+        "Flávio Bolsonaro",
+        "Lula da Silva",
+        "Geraldo Alckmin",
+        "Tarcísio de Freitas"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Lula won reelection with 51.79% of valid votes.",
+      "sourceNote": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/presidente-do-tse-anuncia-reeleicao-de-lula-e-faz-balanco-do-2o-turno-das-eleicoes-2026"
+    },
+    {
+      "id": "world-headlines-2026-062",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "world-news"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-10",
+      "prompt": "Dakar’s Youth Olympics brought an Olympic sporting event to which continent for the first time?",
+      "choices": [
+        "Africa",
+        "South America",
+        "Asia",
+        "Oceania"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "About 700 dancers helped open the Games in Senegal on Halloween.",
+      "sourceNote": "https://newsroom.olympics.com/record/3845"
+    },
+    {
+      "id": "world-headlines-2026-063",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "travel"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "Where was the first passenger flight out of Western Sydney International headed?",
+      "choices": [
+        "Melbourne",
+        "Gold Coast",
+        "Brisbane",
+        "Perth"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Jetstar’s sold-out JQ362 left the new 24-hour airport at 11 a.m.",
+      "sourceNote": "https://www.jetstar.com/au/en/newsroom/jetstar-makes-history-with-first-ever-passenger-flight-from-western-sydney-international-airport"
+    },
+    {
+      "id": "world-headlines-2026-064",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "elections"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "Which chambers of Congress did Democrats win in the US midterms?",
+      "choices": [
+        "House only",
+        "Senate only",
+        "Both chambers",
+        "Neither chamber"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "November’s vote gave Democrats majorities in both the House and Senate.",
+      "sourceNote": "https://www.reuters.com/3fec1b0a85a0/legal/government/democrats-seize-congress-sweeping-midterm-repudiation-trump-2026-11-04/"
+    },
+    {
+      "id": "world-headlines-2026-065",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "elections"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "Which state flipped a US Senate seat with James Talarico’s win?",
+      "choices": [
+        "Texas",
+        "Georgia",
+        "Florida",
+        "Ohio"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Talarico defeated Republican Ken Paxton in the November election.",
+      "sourceNote": "https://exa.ai/library/election/contest/tz7gkx0z1lc ; https://apnews.com/article/midterm-election-house-senate-democrats-republicans-trump-f126e12e05b579a327b98481c0ae2226"
+    },
+    {
+      "id": "world-headlines-2026-066",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "Ping Ping and Fu Shuang made their Atlanta debut in November as what kind of animals?",
+      "choices": [
+        "Giant pandas",
+        "Red pandas",
+        "Koalas",
+        "Snow leopards"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Zoo Atlanta opened its new Panda Grove on November 6.",
+      "sourceNote": "https://zooatlanta.org/press-release/now-open-arthur-m-blank-panda-grove/"
+    },
+    {
+      "id": "world-headlines-2026-067",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "culture"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "Who inducted Luther Vandross into the Rock & Roll Hall of Fame?",
+      "choices": [
+        "Queen Latifah",
+        "Diana Ross",
+        "Stevie Wonder",
+        "Oprah Winfrey"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Winfrey did the honors at the November 14 ceremony in Los Angeles.",
+      "sourceNote": "https://www.prnewswire.com/news-releases/rock--roll-hall-of-fame-celebrates-the-2026-inductee-class-at-41st-annual-induction-ceremony-302940849.html"
+    },
+    {
+      "id": "world-headlines-2026-068",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "culture"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "A $190.4 million sale at Sotheby’s set a new auction record for which artist?",
+      "choices": [
+        "Claude Monet",
+        "Vincent van Gogh",
+        "Pablo Picasso",
+        "Paul Cézanne"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Van Gogh’s flowering chestnut scene had been out of public view for over 50 years.",
+      "sourceNote": "https://www.cnbc.com/2026/11/19/sothebys-van-gogh-painting-record-auction.html"
+    },
+    {
+      "id": "world-headlines-2026-069",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "diplomacy"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "Which country hosted the COP31 climate talks in Antalya?",
+      "choices": [
+        "Greece",
+        "Egypt",
+        "Azerbaijan",
+        "Türkiye"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Nearly 200 nations were represented at the November talks.",
+      "sourceNote": "https://unfccc.int/news/cop31-delivers-important-progress-across-negotiations-and-action-agenda-advancing-implementation-but"
+    },
+    {
+      "id": "world-headlines-2026-070",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "architecture"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "What was the new London Museum’s Smithfield home before its makeover?",
+      "choices": [
+        "A power station",
+        "A railway depot",
+        "A courthouse",
+        "A market"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The museum unveiled the transformed General Market in its 50th anniversary year.",
+      "sourceNote": "https://www.londonmuseum.org.uk/about/press/press-releases/london-museum-unveils-new-home-smithfield/"
+    },
+    {
+      "id": "world-headlines-2026-071",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "travel"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "Tulsa runners celebrated the 100th birthday of which classic American road?",
+      "choices": [
+        "Route 66",
+        "Route 1",
+        "Route 50",
+        "Route 40"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The Route 66 Marathon marked the road’s centennial with a new course record.",
+      "sourceNote": "https://www.runningusa.org/industry-news/records-set-at-williams-route-66-marathon-during-route-66-centennial-celebration/"
+    },
+    {
+      "id": "world-headlines-2026-072",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "technology"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "Which title did Sony call the biggest game launch in PlayStation history in November?",
+      "choices": [
+        "Marvel’s Wolverine",
+        "Grand Theft Auto VI",
+        "Resident Evil Requiem",
+        "Forza Horizon 6"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "PlayStation thanked fans on November 23 for the record launch of Rockstar’s game.",
+      "sourceNote": "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/"
+    },
+    {
+      "id": "world-headlines-2026-073",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "culture"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Which mashup beat “doomerism” and “microdrama” to become Oxford’s Word of the Year?",
+      "choices": [
+        "Brainrot",
+        "Doomscrolling",
+        "Clickbait",
+        "Slopaganda"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Oxford’s pick describes low-quality AI propaganda spread online.",
+      "sourceNote": "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/"
+    },
+    {
+      "id": "world-headlines-2026-074",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "technology"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Which CEO did TIME name Person of the Year in December?",
+      "choices": [
+        "Sam Altman",
+        "Jensen Huang",
+        "Demis Hassabis",
+        "Dario Amodei"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "TIME picked the head of Anthropic for its annual cover honor.",
+      "sourceNote": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+    },
+    {
+      "id": "world-headlines-2026-075",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-12",
+      "prompt": "Which whale moved from Endangered to Vulnerable in December’s IUCN update?",
+      "choices": [
+        "Sei whale",
+        "Blue whale",
+        "Fin whale",
+        "Sperm whale"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The Red List update credited international protection for signs of recovery.",
+      "sourceNote": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red"
+    },
+    {
+      "id": "world-headlines-2026-076",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "architecture"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "Which Paris landmark had six new stained-glass windows blessed in December?",
+      "choices": [
+        "Sainte-Chapelle",
+        "Sacré-Cœur",
+        "Notre-Dame",
+        "La Madeleine"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Claire Tabouret and the Simon-Marq workshop created the windows for the Pentecost Aisle.",
+      "sourceNote": "https://www.notredamedeparis.fr/en/category/news/"
+    },
+    {
+      "id": "world-headlines-2026-077",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "diplomacy"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "Which US city hosted the G20 leaders behind the Doral Declaration?",
+      "choices": [
+        "Houston",
+        "Miami",
+        "San Diego",
+        "Atlanta"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The leaders released their declaration on December 15 in Florida.",
+      "sourceNote": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+    },
+    {
+      "id": "world-headlines-2026-078",
+      "categoryId": "world-headlines-2026",
+      "tags": [
+        "diplomacy"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Who got the UN’s two-month caretaker secretary-general appointment in December?",
+      "choices": [
+        "Amina Mohammed",
+        "Catherine Pollard",
+        "Michelle Bachelet",
+        "Rebeca Grynspan"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The General Assembly picked Guyana’s Pollard to take over on January 1 while the search continued.",
+      "sourceNote": "https://news.un.org/en/story/2026/12/1169065"
+    }
+  ]
+}

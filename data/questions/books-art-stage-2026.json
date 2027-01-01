@@ -1,0 +1,688 @@
+{
+  "categoryId": "books-art-stage-2026",
+  "categoryName": "Books, Art & Stage",
+  "accentIcon": "book",
+  "tagline": "Bestsellers, Broadway Tonys 2026, architecture, comedy specials & museums",
+  "questions": [
+    {
+      "id": "bas-001",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["books", "nobel-prize", "literature"],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "Which Canadian poet, essayist, and classicist won the 2026 Nobel Prize in Literature in October?",
+      "choices": [
+        "Anne Carson",
+        "Margaret Atwood",
+        "Alice Munro",
+        "Michael Ondaatje"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The Swedish Academy honored Carson for her bold, playful dialogue with the classical tradition across genres.",
+      "sourceNote": "Nobel Prize announcement, October 8, 2026"
+    },
+    {
+      "id": "bas-002",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["books", "booker-prize", "fiction"],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "Which British author won the 2026 Booker Prize for the novel 'The End of Everything'?",
+      "choices": [
+        "Marlon James",
+        "M. John Harrison",
+        "Douglas Stuart",
+        "Luke Kennard"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Announced on November 9, Harrison topped a shortlist that also included Marlon James, Elizabeth Strout, and Douglas Stuart.",
+      "sourceNote": "The Booker Prizes, November 9, 2026"
+    },
+    {
+      "id": "bas-003",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["books", "international-booker", "translation"],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "Which book made history in May 2026 by becoming the first winner of the International Booker Prize from a Taiwanese author?",
+      "choices": [
+        "The Seven Moons",
+        "Heart Lamp",
+        "Taiwan Travelogue",
+        "Black Forest Ghost"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Written by Yáng Shuāng-zǐ and translated from Mandarin by Lin King, it took the prize on May 19, 2026.",
+      "sourceNote": "International Booker Prize, May 19, 2026"
+    },
+    {
+      "id": "bas-004",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["books", "pulitzer", "fiction"],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Daniel Kraus won the 2026 Pulitzer Prize for Fiction for 'Angel Down,' a World War I novel famously told in what unusual style?",
+      "choices": [
+        "Reverse chronological letters",
+        "A rhyming verse epic",
+        "Footnotes without main text",
+        "A single continuous sentence"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The Pulitzer board praised 'Angel Down' as a single-sentence tour-de-force blending allegory, magical realism, and sci-fi.",
+      "sourceNote": "Pulitzer Prizes, May 4, 2026"
+    },
+    {
+      "id": "bas-005",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["books", "pulitzer", "nonfiction"],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "Brian Goldstone's 'There Is No Place for Us,' winner of the 2026 Pulitzer Prize for General Nonfiction, investigates what American crisis?",
+      "choices": [
+        "Working families facing homelessness",
+        "Rural hospital closures nationwide",
+        "The decline of public libraries",
+        "Youth sports privatization trends"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Subtitled 'Working and Homeless in America,' Goldstone's reporting follows employed Americans priced out of stable housing.",
+      "sourceNote": "Pulitzer Prizes, May 4, 2026"
+    },
+    {
+      "id": "bas-006",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["books", "pulitzer", "history"],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Which historian won the 2026 Pulitzer Prize in History for 'We the People: A History of the U.S. Constitution'?",
+      "choices": [
+        "Heather Cox Richardson",
+        "Jill Lepore",
+        "Doris Kearns Goodwin",
+        "Stacy Schiff"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Lepore's sweeping book traces centuries of attempts by ordinary Americans to amend and reimagine the Constitution.",
+      "sourceNote": "Pulitzer Prizes, May 4, 2026"
+    },
+    {
+      "id": "bas-007",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["books", "pulitzer", "memoir"],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "Which writer won the 2026 Pulitzer Prize for Memoir or Autobiography for 'Things in Nature Merely Grow'?",
+      "choices": [
+        "Michelle Zauner",
+        "Ocean Vuong",
+        "Yiyun Li",
+        "Cathy Park Hong"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Li's deeply moving book was honored for its stark, defiant clarity in confronting unimaginable family loss.",
+      "sourceNote": "Pulitzer Prizes, May 4, 2026"
+    },
+    {
+      "id": "bas-008",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["books", "pulitzer", "biography"],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Amanda Vaill's 'Pride and Pleasure,' winner of the 2026 Pulitzer Prize for Biography, spotlights which famous Revolutionary-era siblings?",
+      "choices": [
+        "The Adams brothers",
+        "The Randolph brothers",
+        "The Lee siblings",
+        "The Schuyler sisters"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Subtitled 'The Schuyler Sisters in an Age of Revolution,' Vaill's portrait dives well beyond their 'Hamilton' fame.",
+      "sourceNote": "Pulitzer Prizes, May 4, 2026"
+    },
+    {
+      "id": "bas-009",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["books", "national-book-award", "fiction"],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "Which novel by Hannah Lillith Assadi won the Fiction prize at the 77th National Book Awards in November 2026?",
+      "choices": [
+        "Paradiso 17",
+        "Centroeuropa",
+        "Waiting on a Friend",
+        "Lost Lambs"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Published by Knopf in March 2026, 'Paradiso 17' took home the top fiction trophy at the November 18 ceremony.",
+      "sourceNote": "National Book Foundation, November 18, 2026"
+    },
+    {
+      "id": "bas-010",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["books", "national-book-award", "nonfiction"],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "Which book by Abdelrahman ElGendy won the 2026 National Book Award for Nonfiction?",
+      "choices": [
+        "The Fight of Our Lives",
+        "Huna: A Memoir of Revolution",
+        "Strangers: A Memoir",
+        "Still House in the Desert"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Subtitled 'A Memoir of Revolution, Prison, and Becoming,' ElGendy's book won at the 77th National Book Awards.",
+      "sourceNote": "National Book Foundation, November 18, 2026"
+    },
+    {
+      "id": "bas-011",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["books", "goodreads", "bestsellers"],
+      "difficulty": "medium",
+      "month2026": "2026-Q4",
+      "prompt": "Caro Claire Burke pulled off a rare double win at the 2026 Goodreads Choice Awards, taking both Fiction and Debut Novel for which book?",
+      "choices": [
+        "The Midnight Train",
+        "The Night We Met",
+        "Yesteryear",
+        "Whidbey"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Burke's viral bestseller swept two of the biggest reader-voted categories at the 18th annual Goodreads Choice Awards.",
+      "sourceNote": "2026 Goodreads Choice Awards"
+    },
+    {
+      "id": "bas-012",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["books", "goodreads", "romantasy"],
+      "difficulty": "easy",
+      "month2026": "2026-Q4",
+      "prompt": "Which author won the Romantasy category at the 2026 Goodreads Choice Awards for 'Threshing Day'?",
+      "choices": [
+        "Sarah J. Maas",
+        "Holly Black",
+        "Jennifer L. Armentrout",
+        "Rebecca Yarros"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Returning to her smash-hit 'Empyrean' universe, Yarros dominated reader voting in the Romantasy bracket yet again.",
+      "sourceNote": "2026 Goodreads Choice Awards"
+    },
+    {
+      "id": "bas-013",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["books", "memoir", "bestsellers"],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Which French survivor and global icon published the memoir 'A Hymn to Life: Shame Has to Change Sides' in February 2026?",
+      "choices": [
+        "Gisèle Pelicot",
+        "Annie Ernaux",
+        "Vanessa Springora",
+        "Christine Angot"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Released on February 17, 2026, Pelicot's memoir became an instant international bestseller on survival and justice.",
+      "sourceNote": "Book publication records, February 2026"
+    },
+    {
+      "id": "bas-014",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["books", "memoir", "celebrity"],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Which TV star released the candid March 2026 memoir 'You with the Sad Eyes,' chronicling her career and life with multiple sclerosis?",
+      "choices": [
+        "Selma Blair",
+        "Christina Applegate",
+        "Jamie-Lynn Sigler",
+        "Linda Cardellini"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Published by Little, Brown on March 3, Applegate's memoir mixes Laurel Canyon stories with unfiltered honesty about MS.",
+      "sourceNote": "Little, Brown and Company, March 3, 2026"
+    },
+    {
+      "id": "bas-015",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["stage", "broadway", "tonys"],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "Which satirical stage adaptation of an Apple TV+ series won Best Musical at the 79th Tony Awards in June 2026?",
+      "choices": [
+        "The Lost Boys",
+        "Cats: The Jellicle Ball",
+        "Schmigadoon!",
+        "Paddington The Musical"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Playing at the Nederlander Theatre, 'Schmigadoon!' also swept Best Original Score for creator Cinco Paul.",
+      "sourceNote": "79th Tony Awards, June 7, 2026"
+    },
+    {
+      "id": "bas-016",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["stage", "broadway", "tonys"],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "Which pop superstar hosted the 79th Tony Awards at Radio City Music Hall on June 7, 2026?",
+      "choices": [
+        "Kelly Clarkson",
+        "Sara Bareilles",
+        "Cynthia Erivo",
+        "Pink"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Pink brought her signature high-flying energy to Radio City Music Hall for the 2026 Broadway celebration.",
+      "sourceNote": "79th Tony Awards broadcast, June 7, 2026"
+    },
+    {
+      "id": "bas-017",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["stage", "broadway", "pulitzer", "tonys"],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Bess Wohl's 'Liberation' pulled off a rare double crown in 2026, winning both the Pulitzer Prize for Drama and which Tony Award?",
+      "choices": [
+        "Best Play",
+        "Best Revival of a Play",
+        "Best Original Score",
+        "Best Book of a Musical"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "After claiming the Pulitzer on May 4, 'Liberation' capped off its unstoppable run by winning Best Play on June 7.",
+      "sourceNote": "Pulitzer Prizes & 79th Tony Awards, 2026"
+    },
+    {
+      "id": "bas-018",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["stage", "broadway", "tonys"],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "At the 2026 Tony Awards, Joshua Henry and Caissie Levy won both leading musical acting prizes for which Best Revival of a Musical winner?",
+      "choices": [
+        "Camelot",
+        "Ragtime",
+        "Cabaret",
+        "Falsettos"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Directed by Lear deBessonet, the lush 'Ragtime' revival swept both lead acting honors and Best Revival of a Musical.",
+      "sourceNote": "79th Tony Awards, June 7, 2026"
+    },
+    {
+      "id": "bas-019",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["stage", "broadway", "tonys"],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "John Lithgow won Best Actor in a Leading Role in a Play at the 2026 Tonys for starring in which drama?",
+      "choices": [
+        "Oedipus",
+        "Becky Shaw",
+        "Giant",
+        "Death of a Salesman"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Lithgow took home the Tony for 'Giant,' while Lesley Manville won Best Leading Actress in a Play for 'Oedipus.'",
+      "sourceNote": "79th Tony Awards, June 7, 2026"
+    },
+    {
+      "id": "bas-020",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["stage", "broadway", "tonys"],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Shoshana Bean and Ali Louis Bourzgui both won featured musical acting Tonys in 2026 for which adaptation of a 1987 vampire movie?",
+      "choices": [
+        "Near Dark",
+        "Fright Night",
+        "The Hunger",
+        "The Lost Boys"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Directed by Michael Arden at the Palace Theatre, 'The Lost Boys' brought rock-and-roll fangs to Broadway.",
+      "sourceNote": "79th Tony Awards, June 7, 2026"
+    },
+    {
+      "id": "bas-021",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["stage", "west-end", "oliviers"],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Which marmalade-loving family hit won Best New Musical at the 50th Olivier Awards in London in April 2026?",
+      "choices": [
+        "Paddington The Musical",
+        "Matilda: Returns",
+        "Winnie-the-Pooh Live",
+        "Mary Poppins Returns"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "With music and lyrics by Tom Fletcher and book by Jessica Swale, 'Paddington' charmed the Royal Albert Hall.",
+      "sourceNote": "50th Laurence Olivier Awards, April 12, 2026"
+    },
+    {
+      "id": "bas-022",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["stage", "west-end", "oliviers"],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "Which James Graham drama took home Best New Play at the 50th Olivier Awards in April 2026?",
+      "choices": [
+        "Dear England",
+        "Punch",
+        "Ink",
+        "Best of Enemies"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Originally staged at the Young Vic before moving to the Apollo Theatre, 'Punch' won London's top play honor.",
+      "sourceNote": "50th Laurence Olivier Awards, April 12, 2026"
+    },
+    {
+      "id": "bas-023",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["stage", "broadway", "milestones"],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "On November 21, 2026, which blockbuster Broadway musical celebrated its 9,000th performance at the Gershwin Theatre?",
+      "choices": [
+        "The Lion King",
+        "Chicago",
+        "Wicked",
+        "Hamilton"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Opened back in October 2003, 'Wicked' hit the 9,000-show mark just days after 'Chicago' toasted its 30th anniversary.",
+      "sourceNote": "Broadway box office milestone, November 21, 2026"
+    },
+    {
+      "id": "bas-024",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["stage", "broadway", "shakespeare"],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "Which former Marvel co-stars teamed up on Broadway in November 2026 for Jamie Lloyd's revival of 'Much Ado About Nothing'?",
+      "choices": [
+        "Chris Evans & Scarlett Johansson",
+        "Mark Ruffalo & Elizabeth Olsen",
+        "Paul Bettany & Emily VanCamp",
+        "Tom Hiddleston & Hayley Atwell"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Transferring from London to the Winter Garden Theatre, the duo's pop-infused Shakespeare became a hot fall ticket.",
+      "sourceNote": "Winter Garden Theatre opening, November 19, 2026"
+    },
+    {
+      "id": "bas-025",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["architecture", "world-record", "barcelona"],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "When the Sagrada Família's Tower of Jesus Christ was topped off in February 2026, what height made it the world's tallest church?",
+      "choices": [
+        "172.5 meters (566 ft)",
+        "142.0 meters (466 ft)",
+        "205.5 meters (674 ft)",
+        "158.0 meters (518 ft)"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Its central cross pushed past Germany's Ulm Minster, and the tower was blessed June 10 on Gaudí's 100th death anniversary.",
+      "sourceNote": "Basílica de la Sagrada Família, February 20 & June 10, 2026"
+    },
+    {
+      "id": "bas-026",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["architecture", "pritzker", "awards"],
+      "difficulty": "spicy",
+      "month2026": "2026-03",
+      "prompt": "Which Chilean architect known for poetic, experimental structures won the 2026 Pritzker Architecture Prize in March?",
+      "choices": [
+        "Alejandro Aravena",
+        "Smiljan Radić Clarke",
+        "Mathias Klotz",
+        "Sebastián Irarrázaval"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Radić became the 55th Pritzker laureate, praised for navigating uncertainty, material experimentation, and cultural memory.",
+      "sourceNote": "Pritzker Architecture Prize, March 12, 2026"
+    },
+    {
+      "id": "bas-027",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["art", "auction", "van-gogh"],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "Vincent van Gogh's 1890 painting 'Châtaigniers en fleurs' set an artist auction record at Sotheby's New York in November 2026 at what price?",
+      "choices": [
+        "$118.6 million",
+        "$149.2 million",
+        "$190.4 million",
+        "$235.8 million"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Sold from the Blaquier-Arrieta collection on November 18, it became the fourth-most expensive painting ever auctioned.",
+      "sourceNote": "Sotheby's New York Evening Sale, November 18, 2026"
+    },
+    {
+      "id": "bas-028",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["art", "met-gala", "museums"],
+      "difficulty": "easy",
+      "month2026": "2026-05",
+      "prompt": "The 2026 Met Gala on May 4 celebrated the Costume Institute exhibition 'Costume Art' with what three-word dress code?",
+      "choices": [
+        "Sculpted in Silk",
+        "Canvas and Couture",
+        "Bodies in Frame",
+        "Fashion is Art"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "It inaugurated the Met's new 12,000-square-foot Condé M. Nast Galleries, co-chaired by Beyoncé, Nicole Kidman, and Venus Williams.",
+      "sourceNote": "Metropolitan Museum of Art, May 2026"
+    },
+    {
+      "id": "bas-029",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["art", "discovery", "rembrandt"],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "After 65 years out of public view, which Dutch museum unveiled the newly authenticated Rembrandt 'Vision of Zacharias in the Temple' in March 2026?",
+      "choices": [
+        "The Rijksmuseum",
+        "The Mauritshuis",
+        "The Van Gogh Museum",
+        "The Kunstmuseum Den Haag"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Excluded from Rembrandt's oeuvre in 1960, the 1633 panel passed two years of macro-XRF scans and tree-ring dating.",
+      "sourceNote": "Rijksmuseum announcement, March 2026"
+    },
+    {
+      "id": "bas-030",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["art", "heist", "france"],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "In September 2026, thieves raided the Musée Renoir in Cagnes-sur-Mer and dropped two stolen canvases in the garden before fleeing with how many more?",
+      "choices": [
+        "One more painting",
+        "Two more paintings",
+        "Four more paintings",
+        "Six more paintings"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "All four works were on loan from Paris's Musée d'Orsay; police arrested six suspects and recovered the missing pair in October.",
+      "sourceNote": "Musée Renoir heist reporting, Sept–Oct 2026"
+    },
+    {
+      "id": "bas-031",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["museums", "architecture", "los-angeles"],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "Designed by Ma Yansong of MAD Architects, which billion-dollar Los Angeles museum finally opened to the public on September 22, 2026?",
+      "choices": [
+        "The Hammer West Expansion",
+        "The Broad South Wing",
+        "Lucas Museum of Narrative Art",
+        "Academy Museum Annex"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "George Lucas's 300,000-square-foot Exposition Park flagship debuted months after LACMA opened its David Geffen Galleries.",
+      "sourceNote": "Lucas Museum of Narrative Art, September 22, 2026"
+    },
+    {
+      "id": "bas-032",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["museums", "architecture", "global"],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "After nearly two decades of planning and delays, which Frank Gehry-designed museum finally opened on Saadiyat Island on December 11, 2026?",
+      "choices": [
+        "Zayed Contemporary Wing",
+        "Louvre Modern Annex",
+        "Saadiyat Design Pavilion",
+        "Guggenheim Abu Dhabi"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "First announced in 2006, it opened 20 years later as the largest Guggenheim museum anywhere in the world.",
+      "sourceNote": "Guggenheim Abu Dhabi opening, December 11, 2026"
+    },
+    {
+      "id": "bas-033",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["museums", "architecture", "chicago"],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "Which landmark Chicago cultural campus, designed by Tod Williams and Billie Tsien, opened to the public in Jackson Park on June 19, 2026?",
+      "choices": [
+        "Obama Presidential Center",
+        "Chicago River Architecture Hall",
+        "Illinois Civic Design Museum",
+        "South Side Arts Conservatory"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Dedicated on June 18 and opened on Juneteenth, the campus pairs museum galleries with a new Chicago Public Library branch.",
+      "sourceNote": "Obama Foundation, June 19, 2026"
+    },
+    {
+      "id": "bas-034",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["art", "turner-prize", "uk"],
+      "difficulty": "spicy",
+      "month2026": "2026-12",
+      "prompt": "Which British multimedia artist won the 2026 Turner Prize in December for his video and performance installation 'The Ruin'?",
+      "choices": [
+        "Kira Freije",
+        "Simeon Barclay",
+        "Marguerite Humeau",
+        "Tanoa Sasraku"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Awarded £25,000 in Middlesbrough, Barclay was praised for capturing class, race, and life in post-industrial Northern England.",
+      "sourceNote": "Tate / Turner Prize, December 10, 2026"
+    },
+    {
+      "id": "bas-035",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["comedy", "netflix", "specials"],
+      "difficulty": "easy",
+      "month2026": "2026-05",
+      "prompt": "Who hosted Netflix's live 'The Roast of Kevin Hart' finale from the Kia Forum on May 10, 2026?",
+      "choices": [
+        "Tom Brady",
+        "Chris Rock",
+        "Shane Gillis",
+        "Nikki Glaser"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Closing out the Netflix Is a Joke Fest, Gillis steered a chaotic dais featuring Katt Williams, Lizzo, and Pete Davidson.",
+      "sourceNote": "Netflix Is a Joke Fest, May 10, 2026"
+    },
+    {
+      "id": "bas-036",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["comedy", "hbo", "specials"],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Which comedian premiered his acclaimed HBO debut special 'Live at the Palace' in February 2026, sporting a purple velvet jumpsuit?",
+      "choices": [
+        "Bo Burnham",
+        "Julio Torres",
+        "Whitmer Thomas",
+        "Chris Fleming"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Filmed at Chicago's Cadillac Palace Theatre, Fleming's frantic hour mixed performance art with riffs on NPR and Trader Joe's.",
+      "sourceNote": "HBO / Max release, February 27, 2026"
+    },
+    {
+      "id": "bas-037",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["comedy", "netflix", "specials"],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Taylor Tomlinson's fourth Netflix special, 'Prodigal Daughter' (February 2026), was fittingly filmed inside what kind of venue in Michigan?",
+      "choices": [
+        "A church",
+        "A bowling alley",
+        "A high school gym",
+        "A former bank vault"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The setting perfectly underscored the special's sharp riffs on religious deconstruction, family, and entering her 30s.",
+      "sourceNote": "Netflix release, February 24, 2026"
+    },
+    {
+      "id": "bas-038",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["comedy", "hbo", "specials"],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Which 'Daily Show' writer and stand-up star dropped the HBO comedy special 'Symphony' in May 2026?",
+      "choices": [
+        "Roy Wood Jr.",
+        "Josh Johnson",
+        "Michael Kosta",
+        "Ronny Chieng"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Taped at the Wiltern in Los Angeles, 'Symphony' showcased Johnson's calm, razor-sharp storytelling on everyday chaos.",
+      "sourceNote": "HBO / Max release, May 22, 2026"
+    },
+    {
+      "id": "bas-039",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["comedy", "netflix", "specials"],
+      "difficulty": "spicy",
+      "month2026": "2026-06",
+      "prompt": "Ryan Hamilton's June 2026 Netflix comeback special 'This Just Hit Me' turns what terrifying real-life accident into stand-up gold?",
+      "choices": [
+        "A skydiving chute failure",
+        "A skiing avalanche",
+        "Getting hit by a bus",
+        "A kitchen grease fire"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "After breaking ten ribs in the collision, Hamilton returned with one of 2026's sharpest self-deprecating comedy hours.",
+      "sourceNote": "Netflix release, June 23, 2026"
+    },
+    {
+      "id": "bas-040",
+      "categoryId": "books-art-stage-2026",
+      "tags": ["comedy", "mark-twain-prize", "awards"],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "Which comedian and political commentator received the 27th Mark Twain Prize for American Humor at the Kennedy Center on June 28, 2026?",
+      "choices": [
+        "Jimmy Kimmel",
+        "Trevor Noah",
+        "Nate Bargatze",
+        "Bill Maher"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The gala night at the Kennedy Center Concert Hall featured tributes from Woody Harrelson, Whitney Cummings, and Louis C.K.",
+      "sourceNote": "Kennedy Center, June 28, 2026"
+    }
+  ]
+}

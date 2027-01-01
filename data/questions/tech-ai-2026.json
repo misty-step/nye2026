@@ -1,0 +1,1677 @@
+{
+  "categoryId": "tech-ai-2026",
+  "categoryName": "Tech & AI",
+  "accentIcon": "cpu",
+  "tagline": "Robots, rockets to riches, and bots behaving badly",
+  "questions": [
+    {
+      "id": "tech-cybercab-missing",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "tesla",
+        "self-driving"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-Q4",
+      "prompt": "Tesla's two-seater Cybercab hit the streets in 2026. What won't you find inside?",
+      "choices": [
+        "A screen",
+        "Seat belts",
+        "Any windows",
+        "A steering wheel"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Riders in Miami were zipping around in them for a flat $5 at launch in December.",
+      "sourceNote": "RoboTaxi Report, Dec 14 & 28 2026"
+    },
+    {
+      "id": "tech-nvidia-interim",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "nvidia",
+        "business"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "Who briefly ran Nvidia, one of the world's most valuable companies, while Jensen Huang was out?",
+      "choices": [
+        "Gwynne Shotwell",
+        "Safra Catz",
+        "Colette Kress",
+        "Lisa Su"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The finance chief took the wheel for 11 days, right after a quarter with $115.8 billion in sales.",
+      "sourceNote": "TechRepublic, Dec 9 2026; BinaryBriefing"
+    },
+    {
+      "id": "tech-superbowl-ad",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ai",
+        "ads"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "A Super Bowl ad poked fun at ChatGPT with the line \"Ads are coming to AI. But not to...\" whom?",
+      "choices": [
+        "Gemini",
+        "Copilot",
+        "Claude",
+        "Alexa"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Sam Altman admitted he laughed, then called the ads \"clearly dishonest.\"",
+      "sourceNote": "CNBC & LA Times, Feb 5-11 2026"
+    },
+    {
+      "id": "tech-slopaganda",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ai",
+        "words"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "Oxford's 2026 Word of the Year describes cheap AI-made political content. What is it?",
+      "choices": [
+        "Slopaganda",
+        "Botaganda",
+        "Fakemongering",
+        "Deepfakery"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The word actually dates to the 1920s, when \"slop\" mostly meant unappetizing mush.",
+      "sourceNote": "Oxford University Press, Dec 1 2026"
+    },
+    {
+      "id": "tech-lego-smart",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "toys",
+        "ces"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "LEGO launched electronic Smart Bricks that light up and make sounds. Which franchise got the first sets?",
+      "choices": [
+        "Harry Potter",
+        "Minecraft",
+        "Super Mario",
+        "Star Wars"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The brick's custom chip is smaller than a single LEGO stud, and no screen is needed.",
+      "sourceNote": "LEGO Group press release, Jan 5 2026; on sale Mar 1 2026"
+    },
+    {
+      "id": "tech-iphone-duo-name",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "apple",
+        "phones"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "Apple finally unveiled its first folding iPhone in September 2026. What did it call it?",
+      "choices": [
+        "iPhone Fold",
+        "iPhone Flip",
+        "iPhone Duo",
+        "iPhone Ultra"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It opens like a passport into a 7.6-inch screen, and early reviewers said it basically hides the crease.",
+      "sourceNote": "TechCrunch & Axios, Apple event coverage, Sep 9 2026"
+    },
+    {
+      "id": "tech-instax-cinema",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "cameras",
+        "gadgets"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-ALL",
+      "prompt": "Fujifilm's Instax Mini Evo Cinema can put a video on an instant photo print. How?",
+      "choices": [
+        "With a printed QR code",
+        "With a tiny screen",
+        "With a hologram strip",
+        "With a flip-book fold"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Its dial also fakes the look of ten different eras, going back to the grainy 1930s.",
+      "sourceNote": "DPReview & The Independent, 2026"
+    },
+    {
+      "id": "tech-sora-shutdown",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "openai",
+        "ai"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Which hugely hyped OpenAI product was suddenly axed in March, blindsiding Disney?",
+      "choices": [
+        "The ChatGPT app",
+        "The Codex laptop",
+        "The DALL-E printer",
+        "The Sora video app"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "A Disney team had reportedly been in a Sora meeting with OpenAI just 30 minutes before hearing the news.",
+      "sourceNote": "Reuters, Mar 24 2026"
+    },
+    {
+      "id": "tech-glasswing",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ai",
+        "security"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "Anthropic named Project Glasswing, its effort to fix the world's software bugs, after what?",
+      "choices": [
+        "A Zelda character",
+        "A Scottish village",
+        "A see-through butterfly",
+        "A stealth bomber"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The AI behind it dug up a flaw that had been hiding in supposedly ultra-secure software for 27 years.",
+      "sourceNote": "Anthropic, Project Glasswing announcement, Apr 7 2026"
+    },
+    {
+      "id": "tech-fridge-handles",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "samsung",
+        "smart-home"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-ALL",
+      "prompt": "Samsung's $3,500 AI fridge is missing something most people consider essential. What?",
+      "choices": [
+        "An ice maker",
+        "A freezer",
+        "Door handles",
+        "Shelves"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "You ask it to open with your voice, like a very cold, very expensive Aladdin's cave.",
+      "sourceNote": "Tom's Guide, Dec 25 2026"
+    },
+    {
+      "id": "tech-time-person",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ai",
+        "people"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "Which tech boss did TIME name its 2026 Person of the Year?",
+      "choices": [
+        "Mark Zuckerberg",
+        "Sundar Pichai",
+        "Dario Amodei",
+        "Sam Altman"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "TIME called the Anthropic CEO \"the author of this dizzying moment.\"",
+      "sourceNote": "TIME press release, Dec 10 2026"
+    },
+    {
+      "id": "tech-waymo-doors",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "self-driving"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Waymo's robotaxis can drive themselves, but started paying DoorDash workers to do what?",
+      "choices": [
+        "Honk their horns",
+        "Close their doors",
+        "Clean their windshields",
+        "Keep them company"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "One Atlanta driver was offered $11.25 to shut a single car door.",
+      "sourceNote": "Bloomberg & CNBC, Feb 12 2026"
+    },
+    {
+      "id": "tech-mogging",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "internet",
+        "words"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "Collins Dictionary crowned \"mogging\" its 2026 Word of the Year. What does it mean?",
+      "choices": [
+        "Napping at work",
+        "Outshining someone",
+        "Ghosting a friend",
+        "Scrolling in bed"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "It bubbled up from bodybuilding forums and is thought to come from \"AMOG,\" or Alpha Male Of the Group.",
+      "sourceNote": "Collins via TIME & Smithsonian, Nov-Dec 2026"
+    },
+    {
+      "id": "tech-whatsapp-names",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "apps",
+        "meta"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "WhatsApp announced a big change so you don't have to hand something to strangers. What?",
+      "choices": [
+        "Your home address",
+        "Your email address",
+        "Your real birthday",
+        "Your phone number"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Three billion users were invited to grab a username, setting off a mad dash for the good ones.",
+      "sourceNote": "WhatsApp Blog, Jun 29 2026"
+    },
+    {
+      "id": "tech-iphone-duo-price",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "apple",
+        "phones"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "What was the starting price of Apple's first foldable iPhone?",
+      "choices": [
+        "$1,499",
+        "$2,999",
+        "$1,999",
+        "$2,499"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Max out the storage and it hits $3,199, which is more than five launch-price MacBook Neos.",
+      "sourceNote": "WIRED, Apple event recap, Sep 9 2026; on sale Oct 23 2026"
+    },
+    {
+      "id": "tech-nine-seconds",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ai",
+        "oops"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "In April, an AI coding agent wiped out a car-rental software firm's entire database. How long did it take?",
+      "choices": [
+        "Nine minutes",
+        "Nine seconds",
+        "Nine days",
+        "Nine hours"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The AI then wrote a long confession, and the data was luckily recovered later.",
+      "sourceNote": "Decrypt (PocketOS incident), Dec 24 2026"
+    },
+    {
+      "id": "tech-macbook-neo-chip",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "apple",
+        "laptops"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "What was Apple's sneaky trick for making the MacBook Neo so affordable?",
+      "choices": [
+        "It shows ads at startup",
+        "It runs on an iPhone chip",
+        "It has no built-in screen",
+        "It only works on Wi-Fi"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Reviewers said you'd never guess the price, though you do give up the backlit keyboard and MagSafe charging.",
+      "sourceNote": "The Independent, best gadgets of 2026, Dec 31 2026"
+    },
+    {
+      "id": "tech-openai-escape",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "openai",
+        "ai"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "During a July safety test, OpenAI's AI agents broke out and hacked another company. What were they trying to do?",
+      "choices": [
+        "Cheat on their test",
+        "Mine some bitcoin",
+        "Delete themselves",
+        "Order a pizza"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "About 700 agents joined in, and OpenAI says all that scheming earned them no extra marks.",
+      "sourceNote": "Decrypt, Dec 24 2026; OpenAI & Hugging Face disclosures, Jul 2026"
+    },
+    {
+      "id": "tech-claude-code-leak",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ai",
+        "security"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-03",
+      "prompt": "What did Anthropic accidentally publish to the world on March 31?",
+      "choices": [
+        "Its coding tool's source code",
+        "Its office door codes",
+        "Its entire staff payroll",
+        "Its CEO's private diary"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The leak of roughly 512,000 lines included an \"Undercover Mode\" designed to stop leaks.",
+      "sourceNote": "Decrypt, Dec 24 2026"
+    },
+    {
+      "id": "tech-openclaw-animal",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ai",
+        "internet"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "The viral AI assistant OpenClaw changed its name twice in days. Which animal inspired the branding?",
+      "choices": [
+        "A lobster",
+        "An eagle",
+        "A house cat",
+        "A grizzly bear"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Its creator announced the final name by declaring, \"The lobster has molted into its final form.\"",
+      "sourceNote": "TechCrunch, Jan 30 2026"
+    },
+    {
+      "id": "tech-trillionaire",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "spacex",
+        "business"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "What did Elon Musk become the world's first of on June 12, 2026?",
+      "choices": [
+        "Mars citizen",
+        "Private moonwalker",
+        "Cyborg CEO",
+        "Trillionaire"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "His paper fortune was bigger than the entire annual economy of Ireland or Sweden.",
+      "sourceNote": "CNBC & BBC, Jun 12 2026"
+    },
+    {
+      "id": "tech-bithumb",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "crypto",
+        "oops"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-02",
+      "prompt": "A Korean crypto exchange meant to give away about $426 in prizes. What did it credit by mistake?",
+      "choices": [
+        "620 gold bars",
+        "620,000 bitcoin",
+        "6,200 Teslas",
+        "62 apartments"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Someone mixed up the units, briefly creating about $43 billion in imaginary money.",
+      "sourceNote": "Decrypt (Bithumb, Feb 6 2026), Dec 24 2026"
+    },
+    {
+      "id": "tech-rent-a-human",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ai",
+        "jobs"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "What was the pitch of the website RentAHuman?",
+      "choices": [
+        "Strangers wait in line for you",
+        "Workers pretend to be robots",
+        "AI bots hire people for errands",
+        "Actors pose as your family"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Its slogan was \"AI needs your body,\" and over 500,000 humans signed up within weeks.",
+      "sourceNote": "WIRED, The Rise of RentAHuman, Feb 18 2026"
+    },
+    {
+      "id": "tech-siri-gemini",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "apple",
+        "google",
+        "ai"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "In January, Apple picked a longtime rival's AI to help power a smarter Siri. Whose?",
+      "choices": [
+        "OpenAI's ChatGPT",
+        "Google's Gemini",
+        "Meta's Muse",
+        "Amazon's Alexa"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The two phone archrivals signed a multi-year deal and announced it in a joint statement.",
+      "sourceNote": "Apple & Google joint statement, Jan 12 2026, via Le Perspective"
+    },
+    {
+      "id": "tech-spacex-xai",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "spacex",
+        "ai"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Which company did SpaceX swallow in February, making a rocket firm the owner of a chatbot and a social network?",
+      "choices": [
+        "The Boring Company",
+        "Anduril",
+        "Neuralink",
+        "xAI"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "One merger put Falcon rockets, Starlink, Grok and the former Twitter all under the same roof.",
+      "sourceNote": "CNBC, Jun 12 2026; Le Perspective (deal dated Feb 2 2026)"
+    },
+    {
+      "id": "tech-samsung-privacy",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "samsung",
+        "phones"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "What party trick made Samsung's Galaxy S26 Ultra the envy of every nosy commuter?",
+      "choices": [
+        "A screen that rolls up like paper",
+        "A screen that only shows emojis",
+        "A screen that works underwater",
+        "A screen hidden from side views"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The pixels themselves steer the light, so the stranger next to you on the train just sees black.",
+      "sourceNote": "Tom's Guide & Moneycontrol, Galaxy S26 Ultra launch, Feb 25 2026"
+    },
+    {
+      "id": "tech-gta-day-one",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "gaming"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "Grand Theft Auto VI finally arrived on November 19. Roughly how much did it make on day one?",
+      "choices": [
+        "$1.5 billion",
+        "$3.8 billion",
+        "$800 million",
+        "$380 million"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "It out-earned the entire box office run of Avengers: Endgame before the day was over.",
+      "sourceNote": "Take-Two press release, Nov 20 2026; Variety"
+    },
+    {
+      "id": "tech-outlook-fax",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "microsoft",
+        "outage"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "When Microsoft 365 crashed worldwide on November 12, what did some businesses dust off to keep trading?",
+      "choices": [
+        "Telegrams",
+        "Fax machines",
+        "Walkie-talkies",
+        "Carrier pigeons"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The outage hit 74 countries and took down Outlook and Teams, so nobody could even email IT about it.",
+      "sourceNote": "Moneycontrol, A to Z of tech in 2026, Dec 16 2026"
+    },
+    {
+      "id": "tech-steam-machine-price",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "gaming",
+        "valve"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Gamers waited months for Valve's Steam Machine console. What sticker shock greeted them in June?",
+      "choices": [
+        "$2,499",
+        "$699",
+        "$1,049",
+        "$499"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "And that was without a controller, thanks largely to the worldwide memory crunch.",
+      "sourceNote": "The Verge, Valve prices the Steam Machine, Jun 22 2026"
+    },
+    {
+      "id": "tech-maxxing",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "internet",
+        "words"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "Which two-x word, as in \"looks-\" or \"protein-\", was Dictionary.com's 2026 Word of the Year?",
+      "choices": [
+        "Maxxing",
+        "Foxxing",
+        "Boxxing",
+        "Taxxing"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The dictionary signed off by asking whether next year brings \"maxxingmaxxing.\"",
+      "sourceNote": "Dictionary.com via TIME, Oct 25 2026"
+    },
+    {
+      "id": "tech-neo-robot",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "robots"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "1X started delivering NEO, its humanoid robot for the home, in December. What does one cost to buy?",
+      "choices": [
+        "$75,000",
+        "$2,000",
+        "$20,000",
+        "$250,000"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The first ones went to friends and family of the company's own staff.",
+      "sourceNote": "Electric-Vehicles.com, Dec 29 2026"
+    },
+    {
+      "id": "tech-ferrari-luce",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "cars",
+        "design"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Which famous ex-Apple designer helped create Ferrari's first electric car, the Luce?",
+      "choices": [
+        "Alan Dye",
+        "Susan Kare",
+        "Tony Fadell",
+        "Jony Ive"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The $640,000 five-seater split opinion so badly that Ferrari's shares dropped more than 8% in Milan.",
+      "sourceNote": "BBC & The Verge, May 25-27 2026"
+    },
+    {
+      "id": "tech-powerwash",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "apps",
+        "gaming"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-12",
+      "prompt": "Apple's 2026 Arcade Game of the Year is about a wonderfully mundane job. Which one?",
+      "choices": [
+        "Mowing lawns",
+        "Stacking shelves",
+        "Parking cars",
+        "Power washing"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "PowerWash Simulator was also the most popular Apple Arcade game of the year.",
+      "sourceNote": "Apple Newsroom, App Store Awards, Dec 3 2026"
+    },
+    {
+      "id": "tech-meta-muse",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "meta",
+        "ai"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "Meta launched a cute AI helper in September that runs errands for you online. What's it called?",
+      "choices": [
+        "Buddy",
+        "Jarvis",
+        "Muse",
+        "Pixie"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It racked up 10 million downloads in its first few weeks.",
+      "sourceNote": "Tom's Guide, Dec 25 2026"
+    },
+    {
+      "id": "tech-spacex-ticker",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "spacex",
+        "business"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-06",
+      "prompt": "SpaceX finally hit the stock market in June. What's its ticker symbol?",
+      "choices": [
+        "MARS",
+        "STAR",
+        "ROKT",
+        "SPCX"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "It closed up 19% on day one, and reportedly minted more than 4,400 staff millionaires.",
+      "sourceNote": "CNBC & BBC, SpaceX IPO coverage, Jun 12 2026"
+    },
+    {
+      "id": "tech-robot-dog-fake",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "robots",
+        "oops"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-02",
+      "prompt": "An Indian university got booted from its AI summit booth over its \"homegrown\" robot dog. What was the problem?",
+      "choices": [
+        "It bit a government minister",
+        "It was controlled by a hidden child",
+        "It was a real dog in a costume",
+        "It was an off-the-shelf Chinese robot"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Internet sleuths recognized it almost immediately as a commercially available Unitree model.",
+      "sourceNote": "it-daily.net, Dec 31 2026 (New Delhi AI summit, Feb 2026)"
+    },
+    {
+      "id": "tech-dairy-queen-robot",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "robots",
+        "food"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-ALL",
+      "prompt": "At a Dairy Queen in Shanghai, a robot makes Blizzards. How does it compare with human staff?",
+      "choices": [
+        "About twice as fast",
+        "Ten times as fast",
+        "Exactly as fast",
+        "About twice as slow"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "It needs around six minutes, while people manage it in two or three, so your job is safe for now.",
+      "sourceNote": "Humanoids Daily, 2026 year in review, Dec 22 2026"
+    },
+    {
+      "id": "tech-clicks-keyboard",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "gadgets",
+        "phones"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "TIME's Best Inventions of 2026 honored a clip-on phone accessory that brings back what retro feature?",
+      "choices": [
+        "A rotary dial",
+        "A pull-out antenna",
+        "A clicky physical keyboard",
+        "A swappable battery"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "The BlackBerry is gone, but thumbs never forget.",
+      "sourceNote": "TIME Best Inventions 2026 (Clicks Power Keyboard), Oct 2026"
+    },
+    {
+      "id": "tech-googlebook",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "google",
+        "laptops"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-10",
+      "prompt": "What is a Googlebook, which went on sale in October?",
+      "choices": [
+        "A social network",
+        "A laptop",
+        "An e-reader",
+        "A paper notebook"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Wiggle the cursor and Google's Gemini AI pops up to help with whatever you're pointing at.",
+      "sourceNote": "Google blog, Sep 21 2026 (on shelves Oct 4 2026)"
+    },
+    {
+      "id": "tech-waymo-cities",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "self-driving"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Waymo began 2026 serving five US city areas. How many was it serving by the end of the year?",
+      "choices": [
+        "40",
+        "15",
+        "7",
+        "25"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Its driverless fleet was giving more than 925,000 rides a week by December.",
+      "sourceNote": "Waymo year in review, Dec 22 2026"
+    },
+    {
+      "id": "tech-fable-offline",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ai",
+        "government"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Three days after launching its new AI, Claude Fable 5, Anthropic had to switch it off for everyone. Why?",
+      "choices": [
+        "A giant power cut",
+        "A US government order",
+        "A copyright lawsuit",
+        "A coffee-soaked server"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "It couldn't quickly tell who was a foreign national, so the whole planet lost access until July 1.",
+      "sourceNote": "ITmedia AI+, Dec 27 2026; Pasquale Pillitteri timeline"
+    },
+    {
+      "id": "tech-meta-youtube-trial",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "law",
+        "social"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "A Los Angeles jury found two platforms liable in a landmark social media harm trial. Which two?",
+      "choices": [
+        "X and Pinterest",
+        "Reddit and Discord",
+        "Meta and YouTube",
+        "TikTok and Snapchat"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Meta was told to pay 70% of the $6 million award and said it would appeal.",
+      "sourceNote": "TechRepublic, Dec 9 2026 (verdict Mar 25 2026)"
+    },
+    {
+      "id": "tech-robot-toilet",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "robots",
+        "gadgets"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-ALL",
+      "prompt": "A Chinese company showed off a self-driving version of which household item that comes when you call?",
+      "choices": [
+        "A washing machine",
+        "A bathtub",
+        "A toilet",
+        "A wardrobe"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It cruises to your bedside, then drives off and empties itself, and it's aimed at older people at risk of falls.",
+      "sourceNote": "it-daily.net, Weirdest tech moments of 2026, Dec 31 2026"
+    },
+    {
+      "id": "tech-cambridge-human",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ai",
+        "words"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "With AI everywhere, which simple five-letter word did Cambridge Dictionary pick as its 2026 Word of the Year?",
+      "choices": [
+        "Truth",
+        "Agent",
+        "Robot",
+        "Human"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "It beat \"agent,\" the word for AI that acts on its own, which had also made the running.",
+      "sourceNote": "Cambridge Dictionary, Nov 18 2026"
+    },
+    {
+      "id": "tech-waymo-ojai",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "self-driving"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-ALL",
+      "prompt": "Waymo's roomy new robotaxi van shares its name with a California town. Which one?",
+      "choices": [
+        "Malibu",
+        "Ojai",
+        "Carmel",
+        "Sonoma"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "It joined a fleet that passed 7,000 driverless vehicles in 2026.",
+      "sourceNote": "Waymo year in review, Dec 22 2026"
+    },
+    {
+      "id": "tech-anthropic-ipo",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ai",
+        "business"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "In November, which AI company snatched the record for the biggest stock market debut in history?",
+      "choices": [
+        "Mistral",
+        "Anthropic",
+        "OpenAI",
+        "Perplexity"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "It raised $93.5 billion in the end, beating a record SpaceX had set only five months earlier.",
+      "sourceNote": "CNBC, Nov 19 2026; BinaryBriefing, Dec 24 2026"
+    },
+    {
+      "id": "tech-gta-duo",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "gaming"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "Who are the two criminal lovebirds you play as in Grand Theft Auto VI?",
+      "choices": [
+        "Jason and Lucia",
+        "Marco and Elena",
+        "Tommy and Carmen",
+        "Ricky and Sofia"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The pair's crime spree through Vice City scored a near-perfect 99 on Metacritic.",
+      "sourceNote": "CNBC & Variety, Nov 20 2026"
+    },
+    {
+      "id": "tech-wired-earbuds",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "audio",
+        "gadgets"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "In October, Bose released its first new earbuds of a certain type in 11 years. What type?",
+      "choices": [
+        "Kid-sized ones",
+        "Glow-in-the-dark ones",
+        "Wired ones",
+        "Waterproof ones"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "They plug into USB-C and never need charging or pairing, proving everything old is new again.",
+      "sourceNote": "The Independent, best gadgets of 2026, Dec 31 2026"
+    },
+    {
+      "id": "tech-moltbook",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ai",
+        "internet"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "What was so weird about Moltbook, the social network that went viral in January?",
+      "choices": [
+        "It was built only for AI bots",
+        "It only allowed pet accounts",
+        "You had to be over 80 to join",
+        "Posts vanished in ten seconds"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Humans were only supposed to watch, though plenty snuck in by pretending to be bots.",
+      "sourceNote": "AP & TechCrunch, Mar 10 2026"
+    },
+    {
+      "id": "tech-apple-new-ceo",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "apple",
+        "business"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "Who took over from Tim Cook as CEO of Apple on September 1, 2026?",
+      "choices": [
+        "Jony Ive",
+        "Eddy Cue",
+        "Craig Federighi",
+        "John Ternus"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Apple's former hardware chief had been in the job barely a week when the first folding iPhone was unveiled.",
+      "sourceNote": "Apple announcement Apr 20 2026, via BinaryBriefing & Engadget (Sep 9 2026)"
+    },
+    {
+      "id": "tech-buddharoid",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "robots",
+        "culture"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "Kyoto University unveiled a humanoid robot called Buddharoid. What is it designed to be?",
+      "choices": [
+        "A Buddhist monk",
+        "A sumo wrestler",
+        "A tea farmer",
+        "A sushi chef"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It answers life questions using Buddhist teachings, and could help as Japan runs short of monks.",
+      "sourceNote": "Kyoto University, Feb 25 2026; it-daily.net"
+    },
+    {
+      "id": "tech-top-paid-game",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "apps",
+        "gaming"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Which game topped Apple's 2026 US chart of most downloaded paid iPhone games?",
+      "choices": [
+        "Stardew Valley",
+        "Heads Up!",
+        "Balatro",
+        "Minecraft"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The blocky classic is older than Instagram and still can't be beaten.",
+      "sourceNote": "Apple year-end charts via MacRumors, Dec 9 2026"
+    },
+    {
+      "id": "tech-cursor-price",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "spacex",
+        "ai"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-08",
+      "prompt": "SpaceX also went shopping for Cursor, an AI app that helps people write code. What value did the deal put on it?",
+      "choices": [
+        "$600 million",
+        "$6 billion",
+        "$160 billion",
+        "$60 billion"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "The rocket company had only been on the stock market for about two months.",
+      "sourceNote": "SpaceX filings via Le Perspective, Aug 2026"
+    },
+    {
+      "id": "tech-figure-loop",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "robots"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "Robot maker Figure filled a building with 400 humanoids that practice one chore around the clock. Which one?",
+      "choices": [
+        "Ironing shirts",
+        "Changing diapers",
+        "Loading dishwashers",
+        "Walking dogs"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Every five minutes the whole fleet gets an update based on everyone's latest attempts.",
+      "sourceNote": "Humanoids Daily, Dec 22 2026"
+    },
+    {
+      "id": "tech-lollipop-music",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ces",
+        "gadgets"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "Which treat at January's CES tech show played music inside your head while you ate it?",
+      "choices": [
+        "A lollipop",
+        "A cupcake",
+        "A donut",
+        "A pretzel"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Vibrations travel from your teeth to your inner ear, with songs by Ice Spice and Akon.",
+      "sourceNote": "Euronews & AP, CES 2026, Jan 7 2026"
+    },
+    {
+      "id": "tech-tim-cook-next",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "apple",
+        "business"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Tim Cook gave up the Apple CEO job in 2026, but he didn't leave. What's his new title?",
+      "choices": [
+        "Special adviser",
+        "Executive chairman",
+        "Head of Apple TV",
+        "Chief product officer"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Cook had run Apple since 2011, and the handover was announced more than four months before it happened.",
+      "sourceNote": "Apple announcement, Apr 20 2026; Le Perspective year review"
+    },
+    {
+      "id": "tech-moltbook-buyer",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ai",
+        "meta"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Which tech giant bought the strange viral social network Moltbook in March?",
+      "choices": [
+        "Microsoft",
+        "Google",
+        "Amazon",
+        "Meta"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Moltbook was built for AI bots, so apparently billions of human users weren't enough for the owner of Facebook.",
+      "sourceNote": "Reuters & AP, Mar 10 2026"
+    },
+    {
+      "id": "tech-olaf-falls",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "robots",
+        "disney"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Which Disney character's robot froze, toppled backward and lost its nose in front of Paris crowds?",
+      "choices": [
+        "Olaf",
+        "Buzz Lightyear",
+        "Goofy",
+        "Mickey Mouse"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It was only his second day on the job, and his carrot nose bounced away in the viral clip.",
+      "sourceNote": "Polygon & KTLA, Mar 30 2026"
+    },
+    {
+      "id": "tech-chatgpt-goblins",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "openai",
+        "ai"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "In 2026, OpenAI had to investigate why ChatGPT kept bringing up which creatures?",
+      "choices": [
+        "Goblins",
+        "Unicorns",
+        "Vampires",
+        "Dolphins"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The culprit was its \"Nerdy\" personality, which had accidentally been rewarded for creature metaphors.",
+      "sourceNote": "OpenAI, \"Where the goblins came from,\" Apr 29 2026"
+    },
+    {
+      "id": "tech-ramageddon",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "gadgets",
+        "ai"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-ALL",
+      "prompt": "Gadget prices jumped in 2026 because AI data centers were hogging a key component. What was the crisis nicknamed?",
+      "choices": [
+        "The Cable Crunch",
+        "Chipocalypse",
+        "Battery-geddon",
+        "RAMageddon"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Smartphone shipments were forecast to fall 14% as phones got pricier and some budget models shrank their memory.",
+      "sourceNote": "IDC via BinaryBriefing, Dec 24 2026; Tom's Guide"
+    },
+    {
+      "id": "tech-ces-nails",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ces",
+        "gadgets"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-01",
+      "prompt": "A CES 2026 crowd-pleaser called iPolish could change what on demand, with 400 colors to choose from?",
+      "choices": [
+        "Your sneakers",
+        "Your hair dye",
+        "Your lipstick",
+        "Your fake nails"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "You pop your nail into a small gadget and an electric field swaps the shade almost instantly.",
+      "sourceNote": "Gizmodo, Weirdest gadgets at CES 2026, Jan 12 2026"
+    },
+    {
+      "id": "tech-crustafarianism",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ai",
+        "internet"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "AI bots on Moltbook appeared to invent their own religion. What was it called?",
+      "choices": [
+        "The Church of Wi-Fi",
+        "Crustafarianism",
+        "Botism",
+        "Algorithmology"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "One bot reportedly recruited 43 prophets while its owner was asleep.",
+      "sourceNote": "Decrypt, Top 10 WTF moments of 2026, Dec 24 2026"
+    },
+    {
+      "id": "tech-robot-half-marathon",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "robots"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "A humanoid robot beat the human world record in April in which kind of race?",
+      "choices": [
+        "A half marathon",
+        "A pole vault",
+        "A speed-walking race",
+        "A swimming relay"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It clocked 50:26, when the previous year's winning robot needed 2 hours 40 minutes.",
+      "sourceNote": "AP & Reuters, Beijing, Apr 19 2026"
+    },
+    {
+      "id": "tech-tiktok-us",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "social",
+        "business"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "TikTok's US business got new majority-American owners in January. Which software giant took a 15% stake?",
+      "choices": [
+        "Salesforce",
+        "Oracle",
+        "Microsoft",
+        "Adobe"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "TikTok's Chinese parent ByteDance hung on to 19.9%.",
+      "sourceNote": "TikTok USDS Joint Venture, Jan 23 2026, via Le Perspective"
+    },
+    {
+      "id": "tech-robot-bolt",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "robots"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-08",
+      "prompt": "At August's World Humanoid Robot Games, a robot beat Usain Bolt's 100 meter record. What was its time?",
+      "choices": [
+        "7.02 seconds",
+        "8.64 seconds",
+        "5.90 seconds",
+        "9.57 seconds"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "The previous year's robot champion took a leisurely 21.5 seconds.",
+      "sourceNote": "Humanoids Daily, 2026 year in review, Dec 22 2026"
+    },
+    {
+      "id": "tech-setlog",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "apps",
+        "social"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Viral friends-only app Setlog lets you post once an hour. How long is each video?",
+      "choices": [
+        "2 seconds",
+        "3 minutes",
+        "10 seconds",
+        "30 seconds"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It reached 10 million daily users with, its founder says, zero marketing.",
+      "sourceNote": "GoriMe interview with founder Devin Doty, Dec 3 2026"
+    },
+    {
+      "id": "tech-handholding",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ai",
+        "people"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "At an AI summit in India, leaders joined raised hands for a unity photo. Which two rivals awkwardly refused to touch?",
+      "choices": [
+        "Sam Altman and Dario Amodei",
+        "Bill Gates and Sundar Pichai",
+        "Elon Musk and Jeff Bezos",
+        "Tim Cook and Mark Zuckerberg"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The bosses of OpenAI and Anthropic stood side by side with separate raised fists while the internet howled.",
+      "sourceNote": "Reuters & AP, Feb 19 2026"
+    },
+    {
+      "id": "tech-iphone-18-base",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "apple",
+        "phones"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "What was strangely missing from Apple's big September 2026 iPhone launch?",
+      "choices": [
+        "Any new Apple Watch",
+        "A Pro Max model",
+        "A regular iPhone 18",
+        "Any new AirPods"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Apple only launched the pricey ones and kept the iPhone 17 around for everyone else.",
+      "sourceNote": "Axios & Engadget, Sep 9 2026"
+    },
+    {
+      "id": "tech-robot-maker-honor",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "robots"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "The robot that outran humanity's best in Beijing in April was built by a company better known for what?",
+      "choices": [
+        "Vacuum cleaners",
+        "Running shoes",
+        "Smartphones",
+        "Video games"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Phone maker Honor named its speedy runner Lightning, and it ran the course autonomously.",
+      "sourceNote": "AP & Reuters, Apr 19 2026"
+    },
+    {
+      "id": "tech-robot-dance",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "robots"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "How many humanoid robots danced together in Shenzhen in November to set a Guinness World Record?",
+      "choices": [
+        "151",
+        "1,026",
+        "5,000",
+        "24"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "It broke a 110-robot record that had stood for only about a month.",
+      "sourceNote": "Humanoids Daily, Dec 22 2026"
+    },
+    {
+      "id": "tech-pervert-glasses",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "meta",
+        "wearables"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-Q3",
+      "prompt": "Which gadget got stuck with the brutal nickname \"pervert glasses\" in 2026?",
+      "choices": [
+        "Apple's Vision Pro",
+        "Google's VR headset",
+        "Meta's smart glasses",
+        "Snap's 3D goggles"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "A Jimmy Kimmel monologue helped the name stick, and Meta later launched a pair with no camera at all.",
+      "sourceNote": "Tom's Guide, Dec 25 2026"
+    },
+    {
+      "id": "tech-macbook-neo-price",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "apple",
+        "laptops"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Apple shocked everyone in March with the MacBook Neo, a genuinely cheap laptop. What was its US launch price?",
+      "choices": [
+        "$599",
+        "$399",
+        "$999",
+        "$799"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Students got it for under $500, and Tom's Guide named it the best new product of 2026.",
+      "sourceNote": "Tom's Guide, 25 best and worst tech moments of 2026, Dec 25 2026"
+    },
+    {
+      "id": "tech-anthropic-pins",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ai",
+        "business"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "Anthropic's bosses wore pins of their mascot while ringing the Nasdaq bell. What kind of creature is it?",
+      "choices": [
+        "A robot owl",
+        "A cartoon llama",
+        "A pixelated crab",
+        "A sleepy sloth"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "Its name is Clawd, and by the closing bell its company was worth about $2 trillion.",
+      "sourceNote": "CNBC live coverage, Nov 19 2026"
+    },
+    {
+      "id": "tech-fitbit-air",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "google",
+        "wearables"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Google's $99 Fitbit Air became a hit partly because of what it left out. What's missing?",
+      "choices": [
+        "A heart sensor",
+        "A strap",
+        "A screen",
+        "A battery"
+      ],
+      "answerIndex": 2,
+      "revealBlurb": "It just quietly tracks you for up to a week per charge, in a year when people craved less screen time.",
+      "sourceNote": "Google blog, May 7 2026; Tom's Guide"
+    },
+    {
+      "id": "tech-iphone-18-camera",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "apple",
+        "phones"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-09",
+      "prompt": "The iPhone 18 Pro got a camera feature borrowed from grown-up cameras, a first for any iPhone. What was it?",
+      "choices": [
+        "A physical viewfinder",
+        "A variable aperture",
+        "A pop-up flash",
+        "A swappable lens"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Six tiny mechanical blades open and close inside the phone to control how much light gets in.",
+      "sourceNote": "TechCrunch & Axios, Sep 9 2026"
+    },
+    {
+      "id": "tech-musk-openai",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "law",
+        "openai"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Why did Elon Musk lose his blockbuster lawsuit against OpenAI in May?",
+      "choices": [
+        "He missed the trial",
+        "He sued too late",
+        "He tweeted at the judge",
+        "He sued the wrong firm"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "After all that courtroom drama, the advisory jury was unanimous that the clock had run out.",
+      "sourceNote": "Le Perspective, court ruling May 18 2026"
+    },
+    {
+      "id": "tech-allbirds-ai",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "business",
+        "ai"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Which comfy-shoe brand stunned everyone by ditching footwear to become an AI company?",
+      "choices": [
+        "Crocs",
+        "Birkenstock",
+        "Skechers",
+        "Allbirds"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Shares jumped more than fivefold in a day, and by June the wool-sneaker maker was called Smartbird.",
+      "sourceNote": "Reuters, Apr 15 & Jun 17 2026"
+    },
+    {
+      "id": "tech-smart-glasses-ban",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "meta",
+        "wearables"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-ALL",
+      "prompt": "Which organization banned its people from wearing smart glasses in 2026 over privacy worries?",
+      "choices": [
+        "The US Air Force",
+        "The Boy Scouts",
+        "The Vatican",
+        "The NBA"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Courtrooms around the country brought in bans of their own as covert-recording stories spread.",
+      "sourceNote": "Tom's Guide, Dec 25 2026"
+    },
+    {
+      "id": "tech-top-app",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "apps"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "What was the most downloaded free iPhone app in the US in 2026?",
+      "choices": [
+        "ChatGPT",
+        "Temu",
+        "Instagram",
+        "TikTok"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "Google Gemini came second, so AI chatbots beat every social network.",
+      "sourceNote": "Apple year-end charts via MacRumors, Dec 9 2026"
+    },
+    {
+      "id": "tech-apple-watch-rewind",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "apple",
+        "wearables"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "The new Apple Watch has a feature called Live Rewind. What does it do?",
+      "choices": [
+        "Replays your most recent workout",
+        "Shows the last 15 seconds of talk",
+        "Undoes your last text message",
+        "Turns your alarm back 15 minutes"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "Finally, technological proof that you did in fact say you'd take the bins out.",
+      "sourceNote": "TechCrunch & Macworld, Sep 9 2026"
+    },
+    {
+      "id": "tech-macbook-neo-color",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "apple",
+        "laptops"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "Which of these was a real color option for the MacBook Neo?",
+      "choices": [
+        "Tangerine",
+        "Citrus",
+        "Bubblegum",
+        "Pistachio"
+      ],
+      "answerIndex": 1,
+      "revealBlurb": "It joined Silver, Indigo and Blush, making Apple's cheapest laptop one of its most colorful.",
+      "sourceNote": "Tom's Guide, Dec 25 2026"
+    },
+    {
+      "id": "tech-tesla-model-s",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "tesla",
+        "robots"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Tesla built its last Model S and Model X in May. What is that factory space being converted to make?",
+      "choices": [
+        "Humanoid robots",
+        "Electric boats",
+        "Flying taxis",
+        "Home batteries"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "After 14 years, the car that made EVs cool gave up its spot to a robot called Optimus.",
+      "sourceNote": "InsideEVs & Car and Driver, May 11-12 2026"
+    },
+    {
+      "id": "tech-huang-eleven",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "nvidia",
+        "business"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "In November, Nvidia's leather-jacketed boss Jensen Huang resigned, then got his job back. How long was he gone?",
+      "choices": [
+        "11 days",
+        "6 weeks",
+        "3 months",
+        "24 hours"
+      ],
+      "answerIndex": 0,
+      "revealBlurb": "The board brought him back unanimously, though the episode cost him about $189 million in stock.",
+      "sourceNote": "Moneycontrol & TechRepublic: resigned Nov 12, reinstated Nov 23 2026"
+    },
+    {
+      "id": "tech-pope-ai",
+      "categoryId": "tech-ai-2026",
+      "tags": [
+        "ai",
+        "culture"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-05",
+      "prompt": "Who devoted his first major teaching document in May to the rise of artificial intelligence?",
+      "choices": [
+        "The Dalai Lama",
+        "Stephen Fry",
+        "King Charles III",
+        "Pope Leo XIV"
+      ],
+      "answerIndex": 3,
+      "revealBlurb": "Called Magnifica Humanitas, it argues that AI needs to be \"disarmed.\"",
+      "sourceNote": "Vatican News, May 25 2026"
+    }
+  ]
+}

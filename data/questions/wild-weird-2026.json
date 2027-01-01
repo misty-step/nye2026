@@ -1,0 +1,1243 @@
+{
+  "categoryId": "wild-weird-2026",
+  "categoryName": "Wild & Weird 2026",
+  "accentIcon": "sparkles",
+  "tagline": "Runaway animals, questionable snacks and a very loud cat.",
+  "questions": [
+    {
+      "id": "wild-weird-2026-001",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "Where did Fort Wayne Zoo find its newly arrived runaway wildebeest?",
+      "choices": [
+        "The gift shop",
+        "The parking lot",
+        "The staff cafeteria",
+        "The next habitat"
+      ],
+      "revealBlurb": "It went on the shortest migration in Indiana.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/07/13/Fort-Wayne-Zoo-wildebeest-escape/5331783957914/",
+      "answerIndex": 3
+    },
+    {
+      "id": "wild-weird-2026-002",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "records"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-08",
+      "prompt": "How many toes put Wisconsin cat Erebus Anomaly in the August headlines?",
+      "choices": [
+        "32",
+        "24",
+        "38",
+        "29"
+      ],
+      "revealBlurb": "That’s a small fortune in tiny manicures.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/08/24/Guinness-World-Records-most-toes-cat/6971787582316/",
+      "answerIndex": 3
+    },
+    {
+      "id": "wild-weird-2026-003",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "oddities"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-10",
+      "prompt": "What giant inflatable blew off a North Carolina farm and rolled down the road in October?",
+      "choices": [
+        "A vampire",
+        "A pumpkin",
+        "A spider",
+        "A ghost"
+      ],
+      "revealBlurb": "The wind put the squash in the fast lane.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/10/14/inflatable-pumpkin-Cary-north-carolina/1681791997942/",
+      "answerIndex": 1
+    },
+    {
+      "id": "wild-weird-2026-004",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "oddities"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "Stoneham police wanted the owner of an eyeless, redheaded marionette dressed as what?",
+      "choices": [
+        "A bride",
+        "A sailor",
+        "A judge",
+        "A clown"
+      ],
+      "revealBlurb": "The police suggested you might recognize it from your nightmares.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/05/27/Stoneham-Massachusetts-creepy-puppet/7051779883178/",
+      "answerIndex": 3
+    },
+    {
+      "id": "wild-weird-2026-005",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "records"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "How many bottles of bubbly did Mirko Rainer saber in one minute in Italy?",
+      "choices": [
+        "118",
+        "63",
+        "91",
+        "42"
+      ],
+      "revealBlurb": "That’s more than one dramatic champagne entrance per second.",
+      "sourceNote": "https://www.guinnessworldrecords.com/world-records/most-champagne-bottles-sabered-in-one-minute",
+      "answerIndex": 2
+    },
+    {
+      "id": "wild-weird-2026-006",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "rescue"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "What did firefighters deploy to free a raccoon stuck in a metal grate?",
+      "choices": [
+        "A forklift",
+        "Jaws of Life",
+        "A demolition saw",
+        "An inflatable raft"
+      ],
+      "revealBlurb": "Somewhere a firefighter had to file paperwork for a trash panda extraction.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/07/07/raccoon-storm-drain-grate-jaws-of-life-Rostraver-Township-Fire-Department/5351783445266/",
+      "answerIndex": 1
+    },
+    {
+      "id": "wild-weird-2026-007",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "What did Dhaka’s viral albino buffalo have that inspired the name Donald Trump?",
+      "choices": [
+        "A red necktie",
+        "A golden bell",
+        "An orange muzzle",
+        "A blond tuft"
+      ],
+      "revealBlurb": "The zoo’s celebrity weighed in at about 700 kilos before hair product.",
+      "sourceNote": "https://apnews.com/article/bangladesh-buffalo-zoo-donald-trump-3827c4a7223b10bba68901df9260b88b",
+      "answerIndex": 3
+    },
+    {
+      "id": "wild-weird-2026-008",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "travel"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "Tourists flocked to Greece’s Atokos to swim alongside which unexpected locals?",
+      "choices": [
+        "Sheep",
+        "Horses",
+        "Goats",
+        "Pigs"
+      ],
+      "revealBlurb": "The Ionian Sea got a whole new meaning for beach hogs.",
+      "sourceNote": "https://www.france24.com/en/live-news/20260911-swimming-pigs-draw-tourists-to-greek-island",
+      "answerIndex": 3
+    },
+    {
+      "id": "wild-weird-2026-009",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "What earned Instagram cat Donut a Guinness headline in December?",
+      "choices": [
+        "Loudest meow",
+        "Longest whiskers",
+        "Fastest spin",
+        "Highest jump"
+      ],
+      "revealBlurb": "Donut is deaf but makes absolutely sure his humans can hear him.",
+      "sourceNote": "https://www.guinnessworldrecords.com/news/2026/12/instagram-star-donut-is-officially-the-loudest-cat-in-the-world-after-record-meow",
+      "answerIndex": 0
+    },
+    {
+      "id": "wild-weird-2026-010",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "drinks"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Which iced latte topped Starbucks’ own December list of viral drinks?",
+      "choices": [
+        "Graham Cracker",
+        "Banana Bread",
+        "Peanut Butter",
+        "Cinnamon Roll"
+      ],
+      "revealBlurb": "A caramel-lined cup and brown sugar foam did the work of a whole cookie tin.",
+      "sourceNote": "https://about.starbucks.com/stories/2026/starbucks-most-viral-drinks-of-2026/",
+      "answerIndex": 0
+    },
+    {
+      "id": "wild-weird-2026-011",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "records"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-08",
+      "prompt": "What did Amsterdam’s World Pride Music Festival release 186.74 kg of in a single minute?",
+      "choices": [
+        "Confetti",
+        "Flower petals",
+        "Soap bubbles",
+        "Colored powder"
+      ],
+      "revealBlurb": "A minute for the record and an eternity for the cleanup crew.",
+      "sourceNote": "https://www.guinnessworldrecords.com/world-records/784171-most-confetti-released-in-one-minute",
+      "answerIndex": 0
+    },
+    {
+      "id": "wild-weird-2026-012",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-10",
+      "prompt": "Where did a North Carolina deer crash into a customer on security video in October?",
+      "choices": [
+        "A laundromat",
+        "A pharmacy",
+        "A nail salon",
+        "A bowling alley"
+      ],
+      "revealBlurb": "Nobody was expecting a buck in the middle of the spin cycle.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/10/29/deer-crashes-though-laundromat-winston-salem/5961793290016/",
+      "answerIndex": 0
+    },
+    {
+      "id": "wild-weird-2026-013",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "food"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "What did 100 Italian chefs stretch to a record 1,445 feet in London?",
+      "choices": [
+        "Focaccia",
+        "Lasagna",
+        "Tiramisu",
+        "Cannoli"
+      ],
+      "revealBlurb": "Imagine asking for an end piece and getting sent on a five-minute walk.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/04/27/Guinness-World-Records-longest-tiramisu/1561777316735/",
+      "answerIndex": 2
+    },
+    {
+      "id": "wild-weird-2026-014",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-03",
+      "prompt": "Which famously slow truant got a surprising distance from a Georgia high school?",
+      "choices": [
+        "A tortoise",
+        "A sloth",
+        "A snail",
+        "A box turtle"
+      ],
+      "revealBlurb": "Georgia police needed muscle rather than speed for this pursuit.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/03/09/Hinesville-Police-Department-Georgia-tortoise-escape/2321773062845/",
+      "answerIndex": 0
+    },
+    {
+      "id": "wild-weird-2026-015",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "records"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-09",
+      "prompt": "How many dogs attended the record-setting We Love Doodles pool party in Vegas?",
+      "choices": [
+        "296",
+        "696",
+        "496",
+        "156"
+      ],
+      "revealBlurb": "What happens in Vegas gets shaken all over the patio.",
+      "sourceNote": "https://www.guinnessworldrecords.com/world-records/782686-most-dogs-attending-a-dog-pool-party",
+      "answerIndex": 0
+    },
+    {
+      "id": "wild-weird-2026-016",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "records"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-11",
+      "prompt": "Guinness lists a 9,624 km bicycle food delivery from London to which city?",
+      "choices": [
+        "Mumbai",
+        "Tokyo",
+        "Nairobi",
+        "Almaty"
+      ],
+      "revealBlurb": "The 207-day delivery was a pack of Yorkshire Tea bags, so at least nobody had to keep it hot.",
+      "sourceNote": "https://www.guinnessworldrecords.com/world-records/540185-longest-food-delivery-by-bicycle",
+      "answerIndex": 3
+    },
+    {
+      "id": "wild-weird-2026-017",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "Which notorious island got a surprise swimmer when a coyote did a reverse prison break?",
+      "choices": [
+        "Alcatraz",
+        "Nantucket",
+        "Ellis Island",
+        "Coney Island"
+      ],
+      "revealBlurb": "Someone finally went to all that trouble to get IN.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/01/21/coyote-Alcatraz-Island-coyote/2781769011644/",
+      "answerIndex": 0
+    },
+    {
+      "id": "wild-weird-2026-018",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "food"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "What replaced pasta sheets in the steamed TikTok lasagna on Canadian Grocer’s year-end list?",
+      "choices": [
+        "Dumpling wrappers",
+        "Rice crackers",
+        "Cabbage leaves",
+        "Scallion pancakes"
+      ],
+      "revealBlurb": "Broth took over for béchamel and the whole thing went in a steamer.",
+      "sourceNote": "https://canadiangrocer.com/most-viral-tiktok-food-trends-2026",
+      "answerIndex": 0
+    },
+    {
+      "id": "wild-weird-2026-019",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "records"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "How old was Maine’s Gertie when Guinness named her the oldest living chicken?",
+      "choices": [
+        "31",
+        "15",
+        "22",
+        "9"
+      ],
+      "revealBlurb": "Fifteen years and a hundred days is a lot of mornings to put up with a rooster.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/04/15/Guinness-World-Records-oldest-chicken/6751776275517/",
+      "answerIndex": 1
+    },
+    {
+      "id": "wild-weird-2026-020",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-05",
+      "prompt": "What filled a fox’s mouth when Alberta police investigated stolen barbecue supplies?",
+      "choices": [
+        "Hot dogs",
+        "Burger buns",
+        "Corn cobs",
+        "Pork chops"
+      ],
+      "revealBlurb": "The suspect was in no position to answer questions.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/05/15/canada-Crowsnest-Pass-Alberta-fox-hot-dogs/8031778865878/",
+      "answerIndex": 0
+    },
+    {
+      "id": "wild-weird-2026-021",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "How high was the barrier a Wisconsin petting zoo kangaroo cleared before a three-day vacation?",
+      "choices": [
+        "12 feet",
+        "8 feet",
+        "4 feet",
+        "16 feet"
+      ],
+      "revealBlurb": "Somebody bought a fence and accidentally built a qualifying round.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/03/30/escaped-kangaroo-Sunshine-Farm-Chesney/3461774877498/",
+      "answerIndex": 1
+    },
+    {
+      "id": "wild-weird-2026-022",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "travel"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Austin’s airport warned against TikTok advice to arrive just how long before a flight?",
+      "choices": [
+        "75 minutes",
+        "30 minutes",
+        "120 minutes",
+        "90 minutes"
+      ],
+      "revealBlurb": "The hottest holiday destination turned out to be the rebooking desk.",
+      "sourceNote": "https://www.mysanantonio.com/news/austin/article/austin-bergstrom-airport-22593182.php",
+      "answerIndex": 1
+    },
+    {
+      "id": "wild-weird-2026-023",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "records"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "What did Andre Ortolf use to lift 49 ping-pong balls from cocktail glasses in a minute?",
+      "choices": [
+        "His tongue",
+        "His toes",
+        "His ears",
+        "His elbows"
+      ],
+      "revealBlurb": "That’s a very strange reason to ask the bartender for a clean glass.",
+      "sourceNote": "https://www.guinnessworldrecords.com/world-records/778887-most-table-tennis-balls-removed-from-cocktail-glasses-with-the-tongue-in-one-minu",
+      "answerIndex": 0
+    },
+    {
+      "id": "wild-weird-2026-024",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "records"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "How did Palina Glebova pop 38 balloons above her head in a minute in Hamburg?",
+      "choices": [
+        "Dart throws",
+        "High-heel kicks",
+        "Violin bow thrusts",
+        "Umbrella jabs"
+      ],
+      "revealBlurb": "Finally, a world record where sensible shoes are a competitive disadvantage.",
+      "sourceNote": "https://www.guinnessworldrecords.com/world-records/773701-most-balloons-burst-by-high-heel-kicks-above-the-head-in-one-minute",
+      "answerIndex": 1
+    },
+    {
+      "id": "wild-weird-2026-025",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "competitions"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-05",
+      "prompt": "What cheese did YouTuber Tom Kopke chase to a third straight first-race win on Cooper’s Hill?",
+      "choices": [
+        "Stilton",
+        "Red Leicester",
+        "Double Gloucester",
+        "Wensleydale"
+      ],
+      "revealBlurb": "A seven-pound wheel can hit 70 mph, which feels excessive for dairy.",
+      "sourceNote": "https://www.bbc.co.uk/news/articles/c98rrde2d9no",
+      "answerIndex": 2
+    },
+    {
+      "id": "wild-weird-2026-026",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "tech"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-10",
+      "prompt": "Swiss researchers compared their October walking robot to Thing from The Addams Family. What was walking?",
+      "choices": [
+        "A hand",
+        "A foot",
+        "An ear",
+        "A head"
+      ],
+      "revealBlurb": "Somebody in Switzerland clearly wants to hire Thing.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/10/30/switzerland-eth-zurich-robot-hand-walk/8121793382351/",
+      "answerIndex": 0
+    },
+    {
+      "id": "wild-weird-2026-027",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "records"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "How fast did Finnish chef Tomi Kotilainen down half a liter of orange soda for Guinness?",
+      "choices": [
+        "7.16 seconds",
+        "15.16 seconds",
+        "11.16 seconds",
+        "3.16 seconds"
+      ],
+      "revealBlurb": "The burp probably lasted longer than the event.",
+      "sourceNote": "https://www.guinnessworldrecords.com/news/2026/10/chef-chugs-500-ml-of-his-favourite-orange-soda-in-just-a-few-seconds-to-claim-record",
+      "answerIndex": 3
+    },
+    {
+      "id": "wild-weird-2026-028",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "rescue"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Which hefty marine mammal needed a lift out of a Florida storm drain in February?",
+      "choices": [
+        "A dolphin",
+        "A sea lion",
+        "A walrus",
+        "A manatee"
+      ],
+      "revealBlurb": "Several agencies teamed up for one very large plumbing problem.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/02/10/manatee-storm-drain-Melbourne-Beach-Florida-rescue/1581770735473/",
+      "answerIndex": 3
+    },
+    {
+      "id": "wild-weird-2026-029",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "Who was the garage burglar Florida police unmasked in November?",
+      "choices": [
+        "A loose llama",
+        "A stray goat",
+        "A runaway pig",
+        "A lost pony"
+      ],
+      "revealBlurb": "This little piggy went to the wrong home.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/11/20/casselberry-police-pig-bacon/8891795199569/",
+      "answerIndex": 2
+    },
+    {
+      "id": "wild-weird-2026-030",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "fashion"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "What unexpected models divided the crowd at Vogue World Milano?",
+      "choices": [
+        "Ponies",
+        "Robots",
+        "Puppets",
+        "Holograms"
+      ],
+      "revealBlurb": "At least nobody had to remind them to keep a straight face.",
+      "sourceNote": "https://www.cosmopolitan.com/style-beauty/fashion/a73852564/vogue-world-robots/",
+      "answerIndex": 1
+    },
+    {
+      "id": "wild-weird-2026-031",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "rescue"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-04",
+      "prompt": "Which baby bird did animal services officers bring back with CPR in April?",
+      "choices": [
+        "A turkey",
+        "A penguin",
+        "A flamingo",
+        "A swan"
+      ],
+      "revealBlurb": "That’s one little gobbler with a very good reason to give thanks.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/04/28/San-Joaquin-County-California-baby-turkeys-CPR/8561777381421/",
+      "answerIndex": 0
+    },
+    {
+      "id": "wild-weird-2026-032",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "food"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "Which snack brand made a meat stick longer than the Great Pyramid is tall?",
+      "choices": [
+        "Slim Jim",
+        "Jack Link’s",
+        "Chomps",
+        "Oberto"
+      ],
+      "revealBlurb": "Conagra finally found a unit of measurement that works for both archaeology and gas stations.",
+      "sourceNote": "https://www.guinnessworldrecords.com/news/2026/9/colossal-slim-jim-taller-than-pyramid-of-giza-takes-record-as-longest-meat-stick-ever",
+      "answerIndex": 0
+    },
+    {
+      "id": "wild-weird-2026-033",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "Where did a Minnesota buck get tangled up trying out for the big leagues?",
+      "choices": [
+        "A tennis court",
+        "A hockey goal",
+        "A batting cage",
+        "A volleyball net"
+      ],
+      "revealBlurb": "The deputies had to come in as relief pitchers.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/02/12/Ramsey-County-Sheriffs-Office-batting-cage-buck/6871770924681/",
+      "answerIndex": 2
+    },
+    {
+      "id": "wild-weird-2026-034",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-01",
+      "prompt": "Where did South Carolina rescuers fish out a runaway wallaby in January?",
+      "choices": [
+        "A golf course pond",
+        "A hotel fountain",
+        "A backyard pool",
+        "A water park slide"
+      ],
+      "revealBlurb": "The hop to the deep end went considerably better than the hop out.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/01/08/loose-wallaby-Summerville-South-Carolina-pool/7001767887458/",
+      "answerIndex": 2
+    },
+    {
+      "id": "wild-weird-2026-035",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-04",
+      "prompt": "What made Cape Cod’s April lobster a reported one-in-50-million catch?",
+      "choices": [
+        "An extra tail",
+        "A spotted shell",
+        "Split coloring",
+        "Transparent claws"
+      ],
+      "revealBlurb": "The Timothy Michael pulled up a lobster dressed for two different parties.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/04/24/Wellfleet-Shellfish-split-color-lobster/1891777047682/",
+      "answerIndex": 2
+    },
+    {
+      "id": "wild-weird-2026-036",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "records"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-11",
+      "prompt": "Georgia donkey Hope lost her longest-ears crown but bounced back with the longest what?",
+      "choices": [
+        "Eyelashes",
+        "Tail",
+        "Tongue",
+        "Mane"
+      ],
+      "revealBlurb": "Hope switched ends and won a new title with a 19.97-inch tail.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/11/25/guinness-world-records-longest-tail-donkey/9861795625258/",
+      "answerIndex": 1
+    },
+    {
+      "id": "wild-weird-2026-037",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "rescue"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-02",
+      "prompt": "What did Australian rescuers have to hoist a horse out of in February?",
+      "choices": [
+        "A motel pool",
+        "A wine vat",
+        "A septic tank",
+        "A grain silo"
+      ],
+      "revealBlurb": "That horse went straight to the top of the bath queue.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/02/24/australia-New-South-Wales-horse-septic-tank-rescue/3591771951360/",
+      "answerIndex": 2
+    },
+    {
+      "id": "wild-weird-2026-038",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "records"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-07",
+      "prompt": "What lava-style dish did Motokichi Yukimura make in Singapore weighing just over two kilos?",
+      "choices": [
+        "Soufflé",
+        "Cheese tart",
+        "Chocolate cake",
+        "Omelette"
+      ],
+      "revealBlurb": "At 70 the chef was still making breakfast erupt.",
+      "sourceNote": "https://www.guinnessworldrecords.com/world-records/783999-largest-lava-style-omelette",
+      "answerIndex": 3
+    },
+    {
+      "id": "wild-weird-2026-039",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "travel"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-09",
+      "prompt": "Which city embraced canal shark Bukangi as an honorary mascot in September?",
+      "choices": [
+        "Pohang",
+        "Busan",
+        "Ulsan",
+        "Incheon"
+      ],
+      "revealBlurb": "Thousands came to see one very large tourist who couldn’t find the exit.",
+      "sourceNote": "https://apnews.com/article/south-korea-busan-shark-trapped-canal-bukangi-9cef42a21f1ce2888c13c95cbfb0b117",
+      "answerIndex": 1
+    },
+    {
+      "id": "wild-weird-2026-040",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-06",
+      "prompt": "Who had already called shotgun when a Colorado man opened his truck in June?",
+      "choices": [
+        "A bobcat",
+        "A bear",
+        "A mountain goat",
+        "A moose"
+      ],
+      "revealBlurb": "Good luck explaining the carpool lane to that passenger.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/06/29/bear-truck-Steamboat-Springs-Colorado/5051782756048/",
+      "answerIndex": 1
+    },
+    {
+      "id": "wild-weird-2026-041",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "records"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-03",
+      "prompt": "What did Java the Labrador attach eight of in a minute for her record?",
+      "choices": [
+        "Fridge magnets",
+        "Leash clips",
+        "Clothespins",
+        "Bow ties"
+      ],
+      "revealBlurb": "The dog is doing laundry and your roommate still hasn’t figured it out.",
+      "sourceNote": "https://www.guinnessworldrecords.com/news/2026/11/clever-pup-javas-service-dog-training-leads-to-world-record-glory-with-very-unique-trick",
+      "answerIndex": 2
+    },
+    {
+      "id": "wild-weird-2026-042",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "What did a New Jersey man film swimming down a flooded neighborhood road?",
+      "choices": [
+        "A sea turtle",
+        "A dolphin",
+        "A seal",
+        "A shark"
+      ],
+      "revealBlurb": "Suddenly the speed bumps look suspiciously like fins.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/09/30/shark-flooded-road-Surf-City-new-jersey/2471790789410/",
+      "answerIndex": 3
+    },
+    {
+      "id": "wild-weird-2026-043",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Gracie turned up four miles from her Texas ranch after days missing. What was she?",
+      "choices": [
+        "A zebra",
+        "A camel",
+        "A giraffe",
+        "An ostrich"
+      ],
+      "revealBlurb": "Four miles is practically next door when your legs are that long.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/06/26/giraffe-Gracie-escape-found-Real-County-Texas/9301782502259/",
+      "answerIndex": 2
+    },
+    {
+      "id": "wild-weird-2026-044",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "travel"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-02",
+      "prompt": "February’s zoo queues in Japan were for Punch and his IKEA plush what?",
+      "choices": [
+        "Elephant",
+        "Orangutan",
+        "Shark",
+        "Panda"
+      ],
+      "revealBlurb": "The hottest duo outside Tokyo included one Swedish soft toy.",
+      "sourceNote": "https://www.usatoday.com/story/pets-animals/wildlife/zoo-aquarium/2026/02/26/punch-the-monkey-japan-zoo-fans-lining-up/88877682007/",
+      "answerIndex": 1
+    },
+    {
+      "id": "wild-weird-2026-045",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "food"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "Which cookie joined coffee and yogurt in Canadian Grocer’s viral tiramisu roundup?",
+      "choices": [
+        "Nilla Wafer",
+        "Chips Ahoy!",
+        "Oreo",
+        "Lotus Biscoff"
+      ],
+      "revealBlurb": "The yogurt aisle apparently has a very persuasive Italian publicist.",
+      "sourceNote": "https://canadiangrocer.com/most-viral-tiktok-food-trends-2026",
+      "answerIndex": 3
+    },
+    {
+      "id": "wild-weird-2026-046",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "drinks"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "What color was the viral Starbucks Cotton Candy Refresher with toasted coconut foam?",
+      "choices": [
+        "Pink",
+        "Purple",
+        "Green",
+        "Blue"
+      ],
+      "revealBlurb": "It looked like a carnival had a layover in the tropics.",
+      "sourceNote": "https://about.starbucks.com/stories/2026/starbucks-most-viral-drinks-of-2026/",
+      "answerIndex": 3
+    },
+    {
+      "id": "wild-weird-2026-047",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "oddities"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-08",
+      "prompt": "How did an escaped python start a Virginia middle school fire?",
+      "choices": [
+        "Shorted a toaster",
+        "Crushed a battery",
+        "Tipped a heat lamp",
+        "Hit a stove switch"
+      ],
+      "revealBlurb": "Firefighters arrived to find an eight-foot suspect with no fingerprints.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/08/14/Forest-Middle-School-Virginia-escaped-python-fire/4111786720713/",
+      "answerIndex": 2
+    },
+    {
+      "id": "wild-weird-2026-048",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "rescue"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-12",
+      "prompt": "What helped locate a runaway Missouri monkey captured on Christmas Day?",
+      "choices": [
+        "A police horse",
+        "A trail of cookies",
+        "A drone",
+        "A thermal balloon"
+      ],
+      "revealBlurb": "Santa wasn’t the only one doing aerial surveillance.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/12/29/escaped-monkey-ripley-county-missouri/2011798550750/",
+      "answerIndex": 2
+    },
+    {
+      "id": "wild-weird-2026-049",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "records"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "Brandon Hemsworth ate 160.5 grams of what in one minute in Ohio?",
+      "choices": [
+        "Raw garlic",
+        "Hot mustard",
+        "Horseradish",
+        "Wasabi peas"
+      ],
+      "revealBlurb": "Somewhere in Ohio a sinus is still filing a complaint.",
+      "sourceNote": "https://www.guinnessworldrecords.com/world-records/102765-most-horseradish-eaten-in-one-minute",
+      "answerIndex": 2
+    },
+    {
+      "id": "wild-weird-2026-050",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-03",
+      "prompt": "What escaped zoo animal did a dog walker spot chilling by England’s River Itchen?",
+      "choices": [
+        "A wombat",
+        "A meerkat",
+        "A red panda",
+        "A capybara"
+      ],
+      "revealBlurb": "The fugitive was doing a remarkably convincing impression of someone on holiday.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/03/23/Marwall-Zoo-escaped-capybara-spotted/7361774279980/",
+      "answerIndex": 3
+    },
+    {
+      "id": "wild-weird-2026-051",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "food"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-12",
+      "prompt": "What did a bird steal from a Frisco, Texas, H-E-B seafood case in a New Year’s Eve report?",
+      "choices": [
+        "A clam",
+        "A shrimp",
+        "A crab leg",
+        "A scallop"
+      ],
+      "revealBlurb": "The self-checkout line has officially gone too far.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/12/31/bird-H-E-B-store-frisco-texas/1591798727052/",
+      "answerIndex": 1
+    },
+    {
+      "id": "wild-weird-2026-052",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "food"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-08",
+      "prompt": "What seafood spilled from a truck and shut a Rhode Island intersection for eight hours?",
+      "choices": [
+        "Sardines",
+        "Squid",
+        "Shrimp",
+        "Oysters"
+      ],
+      "revealBlurb": "A tractor-trailer served the entire intersection family style.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/08/19/squid-spill-Narragansett-Rhode-Island/7401787155685/",
+      "answerIndex": 1
+    },
+    {
+      "id": "wild-weird-2026-053",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "records"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-01",
+      "prompt": "Minnie, January’s decidedly un-mini tallest female dog, belongs to which breed?",
+      "choices": [
+        "Newfoundland",
+        "Great Dane",
+        "Saint Bernard",
+        "Irish wolfhound"
+      ],
+      "revealBlurb": "She measured three feet two and that’s just to the shoulders.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/01/13/Guinness-World-Records-tallest-dog/8171768318506/",
+      "answerIndex": 1
+    },
+    {
+      "id": "wild-weird-2026-054",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "fashion"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-11",
+      "prompt": "In November’s viral airport exchange, friends surprised each other with ugly what?",
+      "choices": [
+        "Pants",
+        "Neck pillows",
+        "Sun hats",
+        "Suitcases"
+      ],
+      "revealBlurb": "The real baggage was finding out what your friends thought you should wear.",
+      "sourceNote": "https://abcnews.com/video/138494154/",
+      "answerIndex": 0
+    },
+    {
+      "id": "wild-weird-2026-055",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-09",
+      "prompt": "Which flightless bird won a roadside wrestling match against a man in Devon?",
+      "choices": [
+        "Emu",
+        "Penguin",
+        "Kiwi",
+        "Cassowary"
+      ],
+      "revealBlurb": "A passing driver filmed a very convincing argument for leaving wildlife alone.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/09/28/escaped-emu-wrestling-Devon-England/1651790611221/",
+      "answerIndex": 0
+    },
+    {
+      "id": "wild-weird-2026-056",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "records"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-08",
+      "prompt": "What did David Rush balance 254 of on his head to break his own record?",
+      "choices": [
+        "Kitchen sponges",
+        "Paper coffee cups",
+        "Toilet paper rolls",
+        "Empty pizza boxes"
+      ],
+      "revealBlurb": "The emergency bathroom supply is now a load-bearing hat.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/08/31/Guinness-World-Records-toilet-paper-balanced-254/8661788191506/",
+      "answerIndex": 2
+    },
+    {
+      "id": "wild-weird-2026-057",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "rescue"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-05",
+      "prompt": "What had coated the great horned owl released in May after feather surgery?",
+      "choices": [
+        "Roof tar",
+        "House paint",
+        "Concrete",
+        "Maple syrup"
+      ],
+      "revealBlurb": "A bird briefly qualified as a load-bearing structure.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/05/19/concrete-covered-owl-returns-wild/1081779202865/",
+      "answerIndex": 2
+    },
+    {
+      "id": "wild-weird-2026-058",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "travel"
+      ],
+      "difficulty": "easy",
+      "month2026": "2026-04",
+      "prompt": "Which Oscar Mayer ride took Kansas high schoolers to prom?",
+      "choices": [
+        "The Bologna Buggy",
+        "The Pickle Express",
+        "The Wienermobile",
+        "The Bacon Bus"
+      ],
+      "revealBlurb": "Nothing says formalwear like arriving inside a giant hot dog.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/04/20/Wienermobile-Seaman-High-School-prom-Topeka/8251776695987/",
+      "answerIndex": 2
+    },
+    {
+      "id": "wild-weird-2026-059",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "food"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "Searches for which fermented ingredient jumped 457% year over year on Waitrose.com by September?",
+      "choices": [
+        "Kefir",
+        "Kimchi",
+        "Tempeh",
+        "Miso"
+      ],
+      "revealBlurb": "Even margaritas weren’t safe from the umami treatment.",
+      "sourceNote": "https://www.theguardian.com/lifeandstyle/2026/dec/03/food-fads-of-2026-dotcakes-cold-foam-and-boy-kibble",
+      "answerIndex": 3
+    },
+    {
+      "id": "wild-weird-2026-060",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "records"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-09",
+      "prompt": "What did stuntman Filip Kržišnik hold for 47 seconds while on fire?",
+      "choices": [
+        "A split",
+        "A handstand",
+        "A backbend",
+        "A plank"
+      ],
+      "revealBlurb": "The world’s most stressful yoga class lasted less than a minute.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/09/30/austria-guinness-world-records-handstand-full-body-burn/2261790782974/",
+      "answerIndex": 1
+    },
+    {
+      "id": "wild-weird-2026-061",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "animals"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "What live present did an Oklahoma dog carry into the family home?",
+      "choices": [
+        "A skunk",
+        "A snapping turtle",
+        "A porcupine",
+        "An armadillo"
+      ],
+      "revealBlurb": "Fetch is getting complicated now that the ball has armor.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/06/19/dog-carries-armadillo-into-Oklahoma-house/1241781886056/",
+      "answerIndex": 3
+    },
+    {
+      "id": "wild-weird-2026-062",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "food"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-06",
+      "prompt": "How much was the dot cake that had New Yorkers lining up at Butterfield Market from 6 a.m.?",
+      "choices": [
+        "$4",
+        "$19",
+        "$32",
+        "$11"
+      ],
+      "revealBlurb": "The cake-frosting-sprinkles formula even inspired manicures.",
+      "sourceNote": "https://www.theguardian.com/lifeandstyle/2026/dec/03/food-fads-of-2026-dotcakes-cold-foam-and-boy-kibble",
+      "answerIndex": 3
+    },
+    {
+      "id": "wild-weird-2026-063",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "oddities"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-09",
+      "prompt": "What turned up over 18 miles from its old spot in British Columbia’s Williston Reservoir?",
+      "choices": [
+        "A tree-covered island",
+        "A stone lighthouse",
+        "A concrete dam",
+        "A submerged church"
+      ],
+      "revealBlurb": "Even the land was getting restless.",
+      "sourceNote": "https://www.upi.com/Odd_News/2026/09/02/canada-mysterious-island-Williston-Reservoir-returns/4251788367327/",
+      "answerIndex": 0
+    },
+    {
+      "id": "wild-weird-2026-064",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "records"
+      ],
+      "difficulty": "spicy",
+      "month2026": "2026-02",
+      "prompt": "What was Yigox’s one-minute mouse click count in Istanbul?",
+      "choices": [
+        "960",
+        "460",
+        "1,260",
+        "760"
+      ],
+      "revealBlurb": "That’s over a dozen clicks a second and still no concert tickets.",
+      "sourceNote": "https://www.guinnessworldrecords.com/world-records/781836-most-mouse-clicks-in-one-minute",
+      "answerIndex": 3
+    },
+    {
+      "id": "wild-weird-2026-065",
+      "categoryId": "wild-weird-2026",
+      "tags": [
+        "travel"
+      ],
+      "difficulty": "medium",
+      "month2026": "2026-06",
+      "prompt": "Where did Neil the one-ton elephant seal make his June return to beach-town life?",
+      "choices": [
+        "Bali",
+        "Tasmania",
+        "Hawaii",
+        "Fiji"
+      ],
+      "revealBlurb": "Neil brought fame, fans and the parking needs of a small car.",
+      "sourceNote": "https://apnews.com/article/neil-elephant-seal-tasmania-australia-dd46ef42400dc85b92c103d5f10718ef",
+      "answerIndex": 1
+    }
+  ]
+}
